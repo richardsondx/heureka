@@ -2,8 +2,6 @@
 
 Repeatable workflows for finding new ideas, taken from how the people who built mathematics actually found theirs.
 
-**Author: Richardson Dackam**
-
 Named for Archimedes' word at the moment of discovery: heureka, I have found it. Built with Steward, an agent coordination method that separates proposer, grader, and judge. This repo was previously called Discovery Skills.
 
 ## Status, stated plainly
@@ -12,6 +10,8 @@ This repo contains two different things, and they have different evidence behind
 
 1. **A library of discovery moves** (in `skills/`): structured workflows extracted from named historical breakthroughs. As guidance material for an AI agent, these moves were tested repeatedly against a plain baseline and did **not** beat it. The negative record is in `eval/`.
 2. **H3N, a tested hybrid procedure** (in `eval/steward-skill-2/`): a short reasoning procedure built from the failure evidence. It uses a locked default, a two-step check in a mechanically defined band, and specific rules for specific task pockets. H3N passed a controlled internal evaluation, described below.
+
+Two source rules hold throughout: a move counts as historical only when it rests on real, named breakthroughs, and an invented move is always marked as a candidate. Failures are published in `eval/` alongside the wins, in `eval/FAILURES.md` and the result files.
 
 **What is not claimed:** Heureka has not solved, or produced a proof of, any open problem. The scored runs used synthetic checker-graded tasks. They do not show that the library or H3N solves real research problems.
 
@@ -70,23 +70,16 @@ The testing in this repo adds one rule to that loop: a move earns a place in the
 
 ## The growth rule
 
-Historical moves are the seed set. An agent may combine, reorder, transfer, invert, or remove steps to invent new workflows, logged back as candidates in the same schema. See `INNOVATE.md`. A candidate is promoted only by the evaluation standard, never by sounding plausible.
+Historical moves are the seed set. New workflows may be invented and logged as candidates, per `INNOVATE.md`. A candidate is promoted only by beating the baseline under the evaluation standard above.
 
 ## Sciences
 
-The repo is built to grow science by science, and the moves are shared across all of them. The full plug-in procedure is in `ADDING-A-SCIENCE.md`.
-
-- Mathematics: the first covered science. The foundation map is `coverage/COVERAGE-MATH.md`. It maps 87 breakthroughs. There are 17 full skills in total across the repo.
-- Physics: 62 breakthrough entries are mapped to skills in `coverage/COVERAGE-PHYSICS.md`.
-- Astrophysics, chemistry, biology: scaffolded. Starter files in `sciences/` list each field's foundational areas and the landmark breakthroughs queued for mapping.
-
-## The honesty rule
-
-No skill counts as a historical move unless it has real source breakthroughs: names, dates, and the actual stuck problem each discoverer faced. Invented moves are welcome, and they must be marked as candidates with their parent moves named, per `INNOVATE.md`. Presenting an invented move as a historical one, or a tested failure as a win, is not allowed. The failure library is part of the repo on purpose: `eval/FAILURES.md`, the attempts format in `eval/SELF-LEARNING.md`, and every results file in `eval/`, positive and negative.
+- Covered: mathematics. The coverage map is `coverage/COVERAGE-MATH.md`: 87 breakthroughs mapped to the skills in `skills/`.
+- Mapped: physics. `coverage/COVERAGE-PHYSICS.md` is a breakthrough coverage map: 62 entries, each mapped to the skill it used. It is a map, nothing more.
 
 ## Layout
 
-The root holds only the entry files. Everything else sits in one of six folders.
+The root holds only the entry files. Everything else sits in one of five folders.
 
 - `README.md`: this file
 - `SCHEMA.md`: the exact skill format, including the candidate fields for invented skills
@@ -95,14 +88,16 @@ The root holds only the entry files. Everything else sits in one of six folders.
 - `PARENT-HUB.md`: the meta-patterns across all moves, and how to choose a move from a stuck state
 - `INDEX.md`: the human-readable skill index
 - `index.json`: the machine-readable index of every skill and coverage item
-- `ADDING-A-SCIENCE.md`: the repeatable procedure for plugging in a new science
 - `skills/`: one file per discovery skill
-- `sciences/`: one starter file per science not yet fully mapped
 - `coverage/`: the mathematics and physics coverage maps, the discovery ledger, and the sequence record
 - `engine/`: the general simulation engine, its generators, its checkers, and its sample and mathematics run records
 - `eval/`: the evaluation record that supports the claims in this README, including both steward runs, the result summaries, the failure library, and the attempt log format
-- `design/`: the architecture, direction, proof plan, utilization guide, independent reviews, and the general design review panel
+- `design/`: the architecture, the utilization guide, the independent review summary, and the design review syntheses
 
 ## Author
 
-Richardson Dackam. Heureka is his project: the design, the decision to test the skills against a baseline before believing them, and the call to publish the failures alongside the win are his. The runs were executed with AI agents under his direction.
+**Richardson Dackam**
+
+- X: [x.com/richardsondx](https://x.com/richardsondx)
+- GitHub: [github.com/richardsondx](https://github.com/richardsondx)
+- LinkedIn: [linkedin.com/in/richardsondx](https://www.linkedin.com/in/richardsondx)

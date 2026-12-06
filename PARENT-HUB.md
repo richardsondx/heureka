@@ -116,7 +116,7 @@ Intuition, here, has a concrete meaning: choosing the right move on the first tr
 
 ## How cross-science instances change the hub
 
-The sequence and pair tables above were built from mathematics instances. Physics instances have now joined the skill files and the index, and the section "Counts with physics included" above gives the combined counts where they change the picture; astrophysics, chemistry, and biology remain scaffolded in `sciences/`. As those sciences are mapped per `ADDING-A-SCIENCE.md`, their breakthroughs join the existing skills as instances, and that changes what the hub can claim.
+The sequence and pair tables above were built from mathematics instances. Physics instances have now joined the skill files and the index, and the section "Counts with physics included" above gives the combined counts where they change the picture; No other science is part of this repo. If another science is mapped later, its breakthroughs would join the existing skills as instances, and that would change what the hub can claim.
 
 A move seen in one science is a habit of that science. A move seen in three sciences, with a different surface form in each, is stronger evidence that the move is a real discovery pattern and not a local custom. Anomaly hunting is the early example to watch: a paradox in logic, a null result in physics, a contaminated plate in biology. If the core holds across all three, the hub can recommend it on a stuck state in a fourth science with a straight face.
 

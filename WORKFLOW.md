@@ -15,6 +15,8 @@ Look for what does not fit: a case the standard approach cannot handle, two resu
 Output: one tension, stated in one or two sentences, with the concrete case that shows it.
 
 ### 3. Pick the move by trigger
+
+Start from the plain default approach and state it first. A move is picked only when the tension gives a named reason to leave the default. The testing in `eval/` showed why: material loaded before the choice tends to talk an agent off a working default, so the default is the committed starting point and the move must earn its place against it.
 Go through `INDEX.md`. For each skill, compare its trigger signs and its stuck-state against the tension from step 2. Pick the one skill whose stuck-state matches best. If two match, pick the one whose invention step creates the kind of thing the problem is missing: a missing object, a missing representation, a missing question.
 
 Output: the chosen skill id, and the trigger sign that matched, written out.
@@ -60,21 +62,6 @@ No single open problem is built into this runtime file. A worked loop belongs in
 
 ## Workflow Innovation: creating new workflows
 
-The loop above reuses known moves. This section is how an agent creates a new one. Run it when the loop stalls twice on the same kind of problem, or when the log shows two moves repeatedly producing partial results that neither finishes.
+The loop above reuses known moves. A new workflow is created by one mutation at a time: combine two moves, reorder a chain, transfer a move to a new domain, invert one step, or remove a step everyone assumes is needed. The full recording rules are in `INNOVATE.md`.
 
-### Steps
-
-1. Combine: pick two or more known moves that have never been combined in this repo. Check `INDEX.md` and the next-skills fields: if a pairing is already listed as a handoff, it is known, not new. An unlisted pairing is a candidate combination.
-2. Reorder: or take a known chain and run it in a new order, where the order is the experiment. Running invention before mapping, for example, is a different workflow from the loop above, and on some problems it is the right one: build the object first, then discover what map it belongs to.
-3. Transfer: or take a move from one domain and apply it to a stuck problem in another. State the source domain, the target domain, and what carries over: the move's steps, with its objects replaced by the target domain's objects.
-4. Invert: or pick one step in an existing workflow and reverse it. Swap what is fixed and what varies. Start from the wanted object and work backward to what would produce it. Assume the conclusion and explore the world where it holds, or where it fails.
-5. Remove: or delete a step everyone assumes is needed, and run the workflow without it. If the workflow still produces something, the step was a habit, not a necessity, and the shorter workflow is the invention.
-6. Name it: give the new workflow a name that says what it does, per `INNOVATE.md`.
-7. State its target stuck-state: the kind of stuck it is for, in the same terms SCHEMA field 5 uses.
-8. Run it on the real problem that prompted it, and log it as a candidate in `candidates/`, in the full schema, with parents, mutation type, and first-use result, per `INNOVATE.md`.
-
-### Rules
-
-- One mutation at a time. A workflow that combines, inverts, and removes in a single invention cannot teach anyone which change did the work.
-- The candidate runs on a real stuck problem before it is recorded. Thought-up combinations with no run are notes, not candidates.
-- A failed candidate is still recorded. Its first-use result field says where it stalled. That record is how the next agent avoids repeating the same invention and calling it new.
+A new workflow is a candidate, nothing more. It is promoted only by the tested rule: beat the plain baseline on fresh, checker-graded tasks under a bar fixed before the run, with the result in `eval/`. A candidate that has not passed that test stays marked as a candidate, and a failed candidate is still recorded, because its failure tells the next agent where that combination breaks.

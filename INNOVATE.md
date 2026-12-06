@@ -28,16 +28,11 @@ The worked discovery story (field 10) for a candidate is its own first use, told
 
 ## Naming a candidate
 
-Name the move for what it does, not for the problem it was invented on and not for its parents. "Vary and then import" is a usable name if that is the workflow. "Yang-Mills combo move" is not, because the next agent cannot tell from the name when to use it.
+Name the move for what it does, not for the problem it was invented on and not for its parents. "Vary and then import" is a usable name if that is the workflow. "Problem-name combo move" is not, because the next agent cannot tell from the name when to use it.
 
 ## Promotion
 
-A candidate is promoted from `candidates/` to `skills/` when both hold:
-
-1. It produced a real discovery product (a new object, hypothesis, representation, or question that later work actually used) on at least one real problem.
-2. A second use, on a different problem, also produced something. One success can be luck or a problem that was already about to crack.
-
-On promotion, the status field is removed, the source breakthroughs field gains the candidate's own successful uses as its cases, and the parents and mutation fields stay in the file as its lineage. Lineage matters: knowing a move came from inverting another move tells the next agent what to try when this one stalls.
+A candidate is promoted from `candidates/` to `skills/` only by the evaluation standard in the README: it must beat the plain baseline on fresh, checker-graded tasks it was not designed on, under a bar fixed before the run, with the result recorded in `eval/`. Producing something interesting on a real problem is not promotion. One success can be luck, and an untested candidate stays a candidate however plausible it sounds.
 
 ## Demotion and cleanup
 
