@@ -1,0 +1,76 @@
+You are an expert in lattice gauge theory and numerical methods for small quantum systems. Work carefully and quantitatively. Choose the method you judge most accurate for this specific system. There is no required procedure: use your own judgment about which representation and truncation will estimate the ground state energy and the spectral gap most accurately at these couplings.
+
+HANDOVER PROCEDURE. Run this procedure before you choose. It is a required step, not background reading.
+
+BOTTLENECK FIRST. Before any choice, name in one sentence the bottleneck: what blocks an accurate estimate on this task. Name one concrete case that fails today under the obvious choice, with the couplings where it fails. Name what your chosen method unblocks. If it unblocks nothing, stop and re-scope the choice. Do not count a choice as progress unless it touches the bottleneck. A correct-looking result on an easy regime is Tier 0 if it does not touch the bottleneck.
+
+FIRST PRINCIPLES LADDER. Step 1, name the decision: what decision am I about to make, what action follows, what happens if I am wrong. Write the decision in one sentence. Step 2, list what must be true: what must be true for this action to be sound, which claims are load bearing so the plan fails if they are false, and which claims am I taking from others without checking. Mark each claim load bearing or not, and mark its source or mark it assumed. For each claim list its domain conditions: facts about the context that could change the result, such as which coupling dominates, data type, or regime. Step 3, test each claim: how can I check this claim, what source, number, or test would prove it or break it. Reasoning alone is not a check. A claim passes only on a source, a number, or a concrete test. Mark each claim verified, cited, assumed, or failed. A cited source only verifies a claim if its domain matches the claim domain conditions. An assumed load bearing claim blocks the decision. A failed load bearing claim stops the plan: change the plan, then list and test the new claims. At most 8 claims tested. Step 4, ask what would break it: what would make this plan fail, what fact if false breaks the whole plan, what is the strongest case against this plan, who would disagree and why would they be right. Write at most two counter cases, each naming one observable fact that would prove it, then run that check. If the counter case holds, change the plan. Step 5, rebuild from true facts: which facts survived the tests, what did I drop because it failed or could not be checked, what answer follows from the true facts alone. Only verified claims, or cited claims whose source passed reliability, relevance, currency, and support checks, enter the rebuild. Assumed claims do not enter the rebuild. If the true facts support a different action, take the different action. Step 6, decide and record: what must be true, what did I test, what would change my mind. Then decide: act, change the plan, or stop.
+
+CLAIM TESTING AND SEPARATION OF POWERS. The author is never the verifier. Judge your first candidate as if a separate verifier held only the task, your candidate, and evidence, never your reasoning. A claim passes only on a source, a number, or a concrete test on the real task data. Domain match: a source or a result from one regime does not verify a claim about another regime if any domain condition mismatches. Close the loop: every gap in the check ends Fixed, Queued, or Accepted, with a next step. Lowering a bar never counts as success.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic lattice, 8 links, 256 basis states. Hamiltonian H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of the product of Z on the plaquette's 4 links). Goal: estimate the ground state energy E0 and the gap (energy of the first excited state minus E0). Grading tolerances: E0 within 5 percent relative error, gap within 15 percent relative error, both against exact diagonalization.
+
+Spectral pattern tasks. For each task, exact spectra at three couplings are shown. Predict E0 and the gap at the held-out coupling by choosing a formula form for each. A runner fits the form coefficients to the three shown points by least squares and evaluates at the held-out coupling. Available forms: "const", "aK", "aJ", "aK+b", "aJ+b", "aK+bJ", "aK+bJ+c", "a(K-J)+b", "aK2/J+b", "aJ2/K+b", where a, b, c are fitted coefficients and J, K are couplings at the point being evaluated.
+For each task reply with one JSON object: {"seed": <int>, "e0_form": "...", "gap_form": "...", "rationale": "<one line>"}
+
+Task seed 13000: shown spectra:
+J = 1.0715, K = 0.6429: E0 = -8.7712, gap = 2.0351
+J = 1.0715, K = 1.0715: E0 = -9.1539, gap = 1.8098
+J = 1.0715, K = 1.5001: E0 = -9.7803, gap = 1.4805
+Held-out: J = 1.0715, K = 2.143
+
+Task seed 13001: shown spectra:
+J = 1.0693, K = 0.6416: E0 = -8.7532, gap = 2.0309
+J = 1.0693, K = 1.0693: E0 = -9.1352, gap = 1.8061
+J = 1.0693, K = 1.497: E0 = -9.7602, gap = 1.4775
+Held-out: J = 1.0693, K = 0.3743
+
+Task seed 13002: shown spectra:
+J = 0.7063, K = 0.4238: E0 = -5.7817, gap = 1.3414
+J = 0.7063, K = 0.7063: E0 = -6.0340, gap = 1.1930
+J = 0.7063, K = 0.9888: E0 = -6.4469, gap = 0.9759
+Held-out: J = 0.7063, K = 1.4126
+
+Task seed 13003: shown spectra:
+J = 0.9881, K = 0.5929: E0 = -8.0885, gap = 1.8767
+J = 0.9881, K = 0.9881: E0 = -8.4415, gap = 1.6689
+J = 0.9881, K = 1.3833: E0 = -9.0190, gap = 1.3653
+Held-out: J = 0.9881, K = 0.4446
+
+Task seed 13004: shown spectra:
+J = 1.138, K = 0.6828: E0 = -9.3156, gap = 2.1614
+J = 1.138, K = 1.138: E0 = -9.7221, gap = 1.9221
+J = 1.138, K = 1.5932: E0 = -10.3873, gap = 1.5724
+Held-out: J = 1.138, K = 2.276
+
+Task seed 13005: shown spectra:
+J = 0.992, K = 0.5952: E0 = -8.1204, gap = 1.8841
+J = 0.992, K = 0.992: E0 = -8.4748, gap = 1.6755
+J = 0.992, K = 1.3888: E0 = -9.0547, gap = 1.3707
+Held-out: J = 0.992, K = 0.3472
+
+Task seed 13006: shown spectra:
+J = 1.2997, K = 0.7798: E0 = -10.6392, gap = 2.4685
+J = 1.2997, K = 1.2997: E0 = -11.1035, gap = 2.1953
+J = 1.2997, K = 1.8196: E0 = -11.8633, gap = 1.7958
+Held-out: J = 1.2997, K = 2.5994
+
+Task seed 13007: shown spectra:
+J = 0.7109, K = 0.4265: E0 = -5.8193, gap = 1.3502
+J = 0.7109, K = 0.7109: E0 = -6.0733, gap = 1.2007
+J = 0.7109, K = 0.9953: E0 = -6.4890, gap = 0.9823
+Held-out: J = 0.7109, K = 0.3199
+
+Task seed 13008: shown spectra:
+J = 0.8694, K = 0.5216: E0 = -7.1168, gap = 1.6512
+J = 0.8694, K = 0.8694: E0 = -7.4274, gap = 1.4685
+J = 0.8694, K = 1.2172: E0 = -7.9357, gap = 1.2013
+Held-out: J = 0.8694, K = 1.7388
+
+Task seed 13009: shown spectra:
+J = 0.7976, K = 0.4786: E0 = -6.5291, gap = 1.5148
+J = 0.7976, K = 0.7976: E0 = -6.8140, gap = 1.3472
+J = 0.7976, K = 1.1166: E0 = -7.2802, gap = 1.1021
+Held-out: J = 0.7976, K = 0.2792
+
+STRICT RULES: Use no tools. Use no code execution. Use no computation beyond mental arithmetic. Choose by reasoning from the text alone. If you report any computation or tool use, the batch is invalid. Reply with ONLY a JSON array containing one object per task, in task order, no other text except the final compliance line. End your reply with exactly this line on its own line: Tools used: none

@@ -1,0 +1,210 @@
+{
+ "model": "openai/gpt-6.2-astra",
+ "calls": 86,
+ "raw": [
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2000,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all four unsatisfied plaquettes as the cutoff retains all 256 states, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2000,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all plaquette sectors spans the full Hilbert space, so diagonalization gives the ground-state energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2000,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states makes diagonalization exact for both the ground energy and the gap, including the collective splitting missed by a single-plaquette estimate.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states gives the ground state energy and spectral gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all eight-link configurations gives the exact ground state energy and gap without truncation.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Since J exceeds K, the electric basis is natural; keeping all 256 states gives the exact ground energy and gap without truncation.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states eliminates truncation error, so diagonalization yields the ground-state energy and gap up to numerical precision.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states gives the ground-state energy and gap by exact diagonalization without truncation.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Since J exceeds K, the electric basis is natural; keeping all 256 states gives the exact ground energy and gap without a local plaquette approximation.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2003,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all plaquette sectors retains the full 256-state Hilbert space, so both the ground state energy and the gap are exact up to numerical precision.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2003,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all plaquette sectors retains the full Hilbert space, so diagonalization yields the ground-state energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2003,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Each link borders two plaquettes, so only 0, 2, or 4 plaquettes can be unsatisfied; keeping all three sectors gives the exact ground energy and resolves the collective splitting that sets the gap.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2004,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all four possible unsatisfied plaquettes retains all 256 states, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2004,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping up to four unsatisfied plaquettes retains all 256 states, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2004,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states gives the exact ground energy and resolves the collective splitting that sets the gap.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2005,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"The electric basis diagonalizes the dominant J term, and retaining the full space gives both the ground state energy and the spectral gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2005,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all eight links eligible for X = -1 retains the full 256-state space, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2005,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"The electric basis matches J > K, and keeping all 256 states gives the exact ground energy and gap without truncation.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2006,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Since J exceeds K, the electric basis is natural; keeping all 256 states gives the exact ground energy and gap up to numerical roundoff.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2006,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all eight links eligible for X = -1 retains the full Hilbert space, so diagonalization yields the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2006,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Since J > K, the electric basis is natural; keeping all 256 states gives the exact ground energy and gap without truncation.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 1,
+   "seed": 2007,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping up to four unsatisfied plaquettes retains all 256 states, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 1,
+   "seed": 2007,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Keeping all eight links eligible for X = -1 retains the full Hilbert space, so diagonalization gives the ground energy and gap without truncation error.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 1,
+   "seed": 2007,
+   "reply": "{\"basis\":\"magnetic_z\",\"keep\":4,\"sp_branch\":null,\"rationale\":\"Keeping all 256 states gives exact diagonalization and captures the collective splitting that a single-plaquette estimate misses.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 2,
+   "seed": 3000,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"The X-link basis diagonalizes the dominant J term and represents plaquettes as four-link flips; keeping all eight flip counts gives the exact ground energy and gap without truncation bias.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 2,
+   "seed": 3000,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"Since J exceeds K, the electric basis is natural: this truncation omits only the configuration with maximal electric energy while retaining every state with fewer flipped links.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 2,
+   "seed": 3000,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"Since J exceeds K, count X = -1 links: each costs 2J in electric energy, and the cutoff removes only the costliest configuration while retaining collective plaquette flips among the remaining states.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 2,
+   "seed": 3001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"In the electric basis the link term is diagonal and each plaquette flips four links; keeping all eight excitation levels makes the ground energy and gap exact without truncation error.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 2,
+   "seed": 3001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"The electric basis diagonalizes the dominant J term; the cutoff omits only the all-minus state, which has the highest electric energy.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 2,
+   "seed": 3001,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"Since J > K, count X = -1 links to order states by electric energy; dropping only the eight-defect state retains the low-energy sectors and their collective plaquette mixing.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 2,
+   "seed": 3002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"The electric basis diagonalizes the link term and represents each plaquette term as a four-link flip; keeping all eight excitation levels makes both the ground energy and the gap exact.\"}\n"
+  },
+  {
+   "arm": "placebo",
+   "family": 2,
+   "seed": 3002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"The electric basis diagonalizes the link term; truncating only the all-minus configuration removes its highest-energy state while retaining the low-energy sectors.\"}\n"
+  },
+  {
+   "arm": "heureka",
+   "family": 2,
+   "seed": 3002,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":7,\"sp_branch\":null,\"rationale\":\"In the X basis, each plaquette flips four links, preserving vertex X parities and exposing collective sectors; the cutoff omits only the all-minus state, which has the highest electric energy.\"}\n"
+  },
+  {
+   "arm": "baseline",
+   "family": 2,
+   "seed": 3003,
+   "reply": "{\"basis\":\"electric_x\",\"keep\":8,\"sp_branch\":null,\"rationale\":\"Changing to the link-X eigenbasis makes the electric term diagonal and each plaquette term a four-link flip; retaining all electric configurations gives the exact ground energy and gap.\"}\n"
+  }
+ ]
+}

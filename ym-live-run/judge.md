@@ -1,0 +1,37 @@
+I-1 (continuum limit): **NEW**
+Limit 4 requires a scale statement but does not record that the unrescaled lattice gap must vanish linearly in a when the physical gap is fixed, nor that a tracker could therefore misgrade correct behaviour. The candidate has a falsifier, a ladder model whose raw lattice gap stays bounded away from 0 with finite physical gap, and a finite Lean next step defining RescaledGap(a) := a^{-1} times the lattice gap.
+
+I-2 (continuum limit): **NEW**
+Gap-euclidean-measures records missing measure foundations, not the separable claim that Wilson-loop compactness can hold while field-distribution tightness for OS reconstruction fails because gauge-invariant observables quotient out orbit directions. It has a falsifier, a proof in 2D Yang-Mills or the Schwinger model that Wilson-loop convergence implies the needed tightness, and a finite next step seeking two small-lattice configuration sequences with identical Wilson data but no convergent interpolated subsequence, or proving none exists.
+
+I-3 (continuum limit): **NEW**
+Gap-rg-flow-skill and R4 record that flow moves are missing or inexpressible, not the specific volume-weighted tail sum over generated non-plaquette loops as the scalar that must be controlled for uniform truncation accuracy. The falsifier is an exact Z2 4x4 to 2x2 blocking computation showing that tail sum stays volume-independently bounded through the crossover, and the next step is a Lean definition of that tail sum for the finite Z2 model.
+
+II-1 (uniform bounds): **NEW**
+This is substantially the same core claim as I-1, the mistyping of a uniform bound stated for the raw lattice gap rather than for (lattice gap)/a, so it is ruled the same; its strongest separable extra part is also new, namely that a bound with a worse coefficient in exp(1/(2 b0 g^2)) can be uniform at every cutoff yet exponentially too weak. Limit 4 records only that survival in the limit is not guaranteed, not this typing error or exponent requirement. It has a falsifier from a massive model where a cruder exponential bound still gives a positive limiting mass, and a Lean next step stating the raw and rescaled forms side by side as inequivalent.
+
+II-2 (uniform bounds): **NEW**
+Limit 4 says the a to 0 and L to infinity limits must be taken together, but it does not state the rare-block union-bound mechanism or the quantitative diagonal condition (L/a)^4 p(a) tending to 0. The candidate is falsifiable by finite-lattice bad-block frequencies that grow slower than volume or by p(a) decaying fast enough on every reasonable diagonal, and its next step is to define one per-block bad event and tabulate its frequency against L at several couplings.
+
+II-3 (uniform bounds): **NEW**
+Gap-euclidean-measures concerns missing measure entries, not the claim that the same uniform bound is plausible for fixed-physical-scale smeared observables and false for unsmeared lattice-scale field strength whose variance diverges in 1/a. It has a falsifier, a known-limit computation showing bounded unsmeared variance after standard renormalization or failure of smeared observables to control the finite-model gap, and a Lean next step stating the bound separately over smeared and single-plaquette observable classes.
+
+III-1 (measure/Euclidean): **NEW**
+Readiness row 20 grades OS reconstruction and reflection positivity FULL and row 23 records missing Euclidean measure foundations underneath it, but neither records the directional mismatch: lattice reflection positivity is for one lattice plane, while OS positivity is needed for continuum half-spaces in every time direction, with rotated directions requiring rotation invariance jointly at the same limit point. The falsifier is a finite or formal check that lattice-plane positivity plus a stated rotation estimate implies non-lattice-plane half-space positivity with vanishing error, and the next step is a Lean statement separating the two positivity predicates on a finite lattice model.
+
+III-2 (measure/Euclidean): **NEW**
+Limit 4 and its (a, L) tracker record that a fixed-scale gap can close in the joint limit, not that at the same finite (a, L) the transfer-matrix spectral gap and the measure's exponential clustering rate are different quantities that coincide only at infinite volume, with torus wrapping contaminating the latter. The falsifier is exact diagonalization on Z2 models at 2x2, 2x3, and 3x3 showing both numbers agree within stated error with no systematic split, and the next step is to output both numbers as separate fields for one coupling on the 2x2 periodic lattice.
+
+III-3 (measure/Euclidean): **NEW**
+Gap-euclidean-measures records absent foundation entries, not a pre-statable regularity threshold comparing 4D free-field covariance scaling against the regularity the renormalized product A wedge A needs, with Gaussian or nonexistent limits forced when tightness holds only below that threshold. The falsifier is a Gaussian computation placing the 4D free gauge field almost surely in a space where A wedge A extends continuously, or an interacting lower-dimensional analogue with rough tightness and a defined non-Gaussian limit, and the next step is an exact Gaussian computation of expected squared Sobolev norms versus lattice spacing on small 4D lattices.
+
+IV-1 (transfer): **NEW**
+Limit 3 and rung tagging are recorded for successes and the no-spend rule, while this candidate claims the symmetric rule for obstructions: a vocabulary-relative obstruction, such as the pilot's magnetic one that partially dissolved under the dual-weight vocabulary, must not block higher rungs without its own preregistered transfer test and vocabulary tag. The falsifier is re-running the exhaustive menu check over the later test's full subspace vocabulary on the 7 magnetic-branch tasks and finding no truncated solver there either, and the next step is tabulating solvers by vocabulary and adding a vocabulary field to the obstruction record format.
+
+IV-2 (transfer): **NEW**
+R3 records that within the pilot vocabulary the magnetic gap exists only in the full untruncated space; this candidate is about the grading target within one rung, claiming sector identity of the first excited state, not just gap value, must be graded because the recorded magnetic data separate them at 224 of 256 states kept. The falsifier is computing exact and best-truncated first-excited-state sectors for all 24 pilot coupling pairs and finding sector identity matches whenever the gap value is within the 15 percent tolerance, and the next step is one exact-diagonalization pass over the existing 256-state checker emitting a 24-row sector-labelled table.
+
+IV-3 (transfer): **NEW**
+Limit 4's counter requires a PPhi2-type positive control and an engineered gap-closing control, which tests survival versus closing detection, not whether the positive control's gap mechanism matches the gauge case; this candidate claims PPhi2 is mechanism-mismatched because its gap is not collective splitting inside a degenerate gauge ground-state manifold, the only gauge mechanism measured in this repo. The falsifier is running the scaling tracker unchanged on the magnetic-branch Z2 family and finding it reports the true collective-splitting gap rather than a local estimate, and the next step is adding that exact Z2 spectrum as a third named control requiring at least one degenerate-manifold splitting model in the gauge control suite.
+
+Count: 12 total candidates, 12 NEW, 0 RESTATED, 0 UNCHECKABLE.

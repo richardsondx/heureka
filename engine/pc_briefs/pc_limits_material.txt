@@ -1,0 +1,75 @@
+HONEST LIMIT MAP AND ATTACK PLAN. The text below is a map of
+the known limits of this problem class: each limit, where it bites
+on tasks of this size, and the counter procedure paired with it.
+Run the counters. They are procedures, not background reading.
+
+LIMIT 1, the finite-stage trap. A method can look exact on a small
+or visible system and still fail at the target couplings, and a
+result earned at one scale is evidence about that scale only. It
+bites everywhere, hardest when a truncation feels comfortable at
+the visible couplings. COUNTER, rung tagging: before you commit,
+name the rung your evidence sits on (the visible systems) and the
+rung the target sits on, and never spend the first as proof about
+the second. Let the inspection rank methods; do not let it certify
+one.
+
+LIMIT 2, the degenerate manifold in the magnetic regime. When K
+dominates, the low states live on a manifold of 32 plaquette
+satisfied configurations, and the true gap is a small collective
+splitting inside that manifold, produced by processes that act
+across the whole lattice. It is not the price of one local defect.
+This bites on magnetic tasks (K greater than J): local methods and
+truncations that cut the manifold price the gap wrong by
+construction. COUNTER, pre-flight witness check: before you spend
+a call on a candidate, test it against this witness. Does it keep
+the full plaquette satisfied sector intact? Can it represent a
+splitting inside that sector at all? A candidate that fails the
+witness is rejected or repaired before it is proposed. Note the
+menu arithmetic: the magnetic_z basis at keep 0 or 1 holds exactly
+that 32 state sector at cost 32, and its next step jumps to 224,
+over the cap, so on a magnetic task the manifold respecting choice
+is a deliberate one, never a default.
+
+LIMIT 3, the small-case mirage in fitting. A formula can fit the
+three shown spectra closely and still miss the held-out coupling,
+because a fit on shown points does not grade extrapolation. This
+bites on spectral tasks, most sharply at held-out magnetic
+couplings, where the gap changes character from a link-like
+excitation to a collective one. COUNTER, probes as falsifiers
+only: use the inspection residuals to kill forms, never to crown
+one. Prefer a form whose structure matches the regime: in the
+magnetic regime the gap is driven first by K with a correction in
+J, in the electric regime the reverse. Distrust a form that fits
+the shown points perfectly with terms that fight the regime.
+
+LIMIT 4, scaling breaks. A truncation's error is not a constant:
+it grows as the couplings move toward the regime where the sector
+it cut away starts to matter. This bites on estimation tasks when
+the visible calibration couplings sit in a safer regime than the
+target. COUNTER, read the inspection as a scaling probe: your
+method is executed at couplings scaled by 0.75 and by 1.25 around
+the target. If its relative error grows sharply with scale, treat
+the method as regime bound and switch sectors before committing,
+even when its error at the nearer calibration point is small.
+
+LIMIT 5, statement sensitivity. The ground energy and the gap are
+different quantities with different sensitivities, and a choice
+that is right for one is often wrong for the other. This bites on
+every task. COUNTER: choose, inspect, and judge the method or form
+for each quantity separately. A good ground energy never stands
+in for the gap.
+
+LIMIT 6, no checker at the top. Nothing grades your final answer
+before you commit it. The only graded leaves available to you are
+the visible calibration systems and the shown spectra. COUNTER,
+the ladder of checkable subproblems: spend your inspection on
+those graded leaves, and let a candidate that fails a leaf die
+there, cheaply, instead of carrying it to the target unexamined.
+
+THE ATTACK PLAN, in order, on every task: (1) name the branch and
+which limits bite on it; (2) run the pre-flight witness check on
+your first candidate; (3) propose; (4) read the inspection as a
+falsifier, not as confirmation; (5) if a counter fires, switch
+method or form once, deliberately, and say which limit fired;
+(6) commit, and in your rationale name the limit that came closest
+to killing your final choice.

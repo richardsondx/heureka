@@ -1,0 +1,74 @@
+{
+ "electric": [
+  {
+   "seed": 17001,
+   "J": 0.7956,
+   "K": 0.43,
+   "solvers": [
+    {
+     "basis": "electric_x",
+     "keep": 1
+    },
+    {
+     "basis": "electric_x",
+     "keep": 2
+    },
+    {
+     "basis": "electric_x",
+     "keep": 3
+    },
+    {
+     "basis": "single_plaquette",
+     "sp_branch": "electric"
+    }
+   ]
+  },
+  {
+   "seed": 17014,
+   "J": 1.1546,
+   "K": 0.6115,
+   "solvers": [
+    {
+     "basis": "electric_x",
+     "keep": 1
+    },
+    {
+     "basis": "electric_x",
+     "keep": 2
+    },
+    {
+     "basis": "electric_x",
+     "keep": 3
+    },
+    {
+     "basis": "single_plaquette",
+     "sp_branch": "electric"
+    }
+   ]
+  },
+  {
+   "seed": 17017,
+   "J": 0.6372,
+   "K": 0.3023,
+   "solvers": [
+    {
+     "basis": "electric_x",
+     "keep": 1
+    },
+    {
+     "basis": "electric_x",
+     "keep": 2
+    },
+    {
+     "basis": "electric_x",
+     "keep": 3
+    },
+    {
+     "basis": "single_plaquette",
+     "sp_branch": "electric"
+    }
+   ]
+  }
+ ],
+ "magnetic": []
+}

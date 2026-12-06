@@ -1,0 +1,16 @@
+Yang-Mills adjacent pilot, machinery run, 2026-12-04
+Proposers: scripted strategies (baseline, placebo, heureka). Not an LLM agent result.
+Tasks: 24 seeded coupling pairs, Z2 gauge theory, 2x2 periodic lattice, 8 links, 256 states.
+Checker: independent exact diagonalization (ym_checker.py). Solved = E0 within 5 percent and gap within 15 percent.
+
+baseline: solved 13 of 24, mean rel err E0 0.118, mean rel err gap 0.900, failures {"wrong-move": 11}
+placebo: solved 0 of 24, mean rel err E0 0.125, mean rel err gap 2.573, failures {"flat-imitation": 24}
+heureka: solved 14 of 24, mean rel err E0 0.060, mean rel err gap 4.253, failures {"small-case-mirage": 10}
+
+heureka electric branch: solved 14 of 14
+heureka magnetic branch: solved 0 of 10
+Obstruction found: on the magnetic side the true gap is a collective effect inside a
+degenerate ground manifold, far below the local estimate 4K - 2J. The single-plaquette
+pattern carries the ground energy roughly and the gap not at all there. See EXPERIMENT-YANG-MILLS.md.
+
+Records: 72 lines in ym_sample_log.jsonl, attempts format, one per arm per task.

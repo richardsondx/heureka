@@ -1,0 +1,1686 @@
+{
+ "estimation": [
+  {
+   "seed": 70002,
+   "J": 1.3185,
+   "K": 1.4242,
+   "ratio": 1.0801668562760711,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70016,
+   "J": 0.9241,
+   "K": 0.9969,
+   "ratio": 1.078779352883887,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70050,
+   "J": 1.3064,
+   "K": 1.2933,
+   "ratio": 0.9899724433557868,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70063,
+   "J": 0.662,
+   "K": 0.6519,
+   "ratio": 0.9847432024169185,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70079,
+   "J": 1.3205,
+   "K": 1.2332,
+   "ratio": 0.9338886785308596,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70084,
+   "J": 0.7378,
+   "K": 0.7543,
+   "ratio": 1.0223637842233666,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70105,
+   "J": 0.9696,
+   "K": 0.9415,
+   "ratio": 0.9710189768976898,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70120,
+   "J": 1.2534,
+   "K": 1.3371,
+   "ratio": 1.0667783628530396,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70136,
+   "J": 1.1344,
+   "K": 1.1559,
+   "ratio": 1.0189527503526092,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70157,
+   "J": 0.6697,
+   "K": 0.7172,
+   "ratio": 1.0709272808720323,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70170,
+   "J": 1.1455,
+   "K": 1.2276,
+   "ratio": 1.0716717590571803,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70184,
+   "J": 0.9675,
+   "K": 0.9866,
+   "ratio": 1.0197416020671835,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70221,
+   "J": 1.3258,
+   "K": 1.3434,
+   "ratio": 1.0132750037713079,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70238,
+   "J": 1.2732,
+   "K": 1.3397,
+   "ratio": 1.0522306000628336,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70067,
+   "J": 0.7007,
+   "K": 0.5826,
+   "ratio": 0.8314542600256887,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70111,
+   "J": 0.7209,
+   "K": 0.6208,
+   "ratio": 0.8611457899847413,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70171,
+   "J": 0.8289,
+   "K": 0.6775,
+   "ratio": 0.8173482929183256,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70009,
+   "J": 1.3563,
+   "K": 0.6849,
+   "ratio": 0.5049767750497677,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  },
+  {
+   "seed": 70012,
+   "J": 0.7221,
+   "K": 0.4347,
+   "ratio": 0.601994183631076,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  },
+  {
+   "seed": 70021,
+   "J": 0.9232,
+   "K": 0.4807,
+   "ratio": 0.5206889081455806,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  }
+ ],
+ "spectral": [
+  {
+   "seed": 71000,
+   "J": 0.9962,
+   "shown": [
+    {
+     "J": 0.9962,
+     "K": 0.2989,
+     "E0": -8.014817258253625,
+     "gap": 1.9692430039824078
+    },
+    {
+     "J": 0.9962,
+     "K": 0.9962,
+     "E0": -8.510652976362378,
+     "gap": 1.6826302576219065
+    },
+    {
+     "J": 0.9962,
+     "K": 1.9924,
+     "E0": -10.412784204878804,
+     "gap": 0.7926260015344617
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.2913,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71002,
+   "J": 1.1584,
+   "shown": [
+    {
+     "J": 1.1584,
+     "K": 0.3475,
+     "E0": -9.319759185565967,
+     "gap": 2.289883235028354
+    },
+    {
+     "J": 1.1584,
+     "K": 1.1584,
+     "E0": -9.896346524611682,
+     "gap": 1.9565939474294298
+    },
+    {
+     "J": 1.1584,
+     "K": 2.3168,
+     "E0": -12.108180308102366,
+     "gap": 0.9216803454904259
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.6643,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71004,
+   "J": 1.2983,
+   "shown": [
+    {
+     "J": 1.2983,
+     "K": 0.3895,
+     "E0": -10.445316646982203,
+     "gap": 2.5664273195651894
+    },
+    {
+     "J": 1.2983,
+     "K": 1.2983,
+     "E0": -11.091528567768782,
+     "gap": 2.1928918525100265
+    },
+    {
+     "J": 1.2983,
+     "K": 2.5966,
+     "E0": -13.570485578391947,
+     "gap": 1.0329917062759844
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.9861,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71006,
+   "J": 1.2408,
+   "shown": [
+    {
+     "J": 1.2408,
+     "K": 0.3722,
+     "E0": -9.98269219096898,
+     "gap": 2.4527715423810026
+    },
+    {
+     "J": 1.2408,
+     "K": 1.2408,
+     "E0": -10.600299350602716,
+     "gap": 2.095771555568408
+    },
+    {
+     "J": 1.2408,
+     "K": 2.4816,
+     "E0": -12.96946661454885,
+     "gap": 0.9872418617787027
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.8538,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71008,
+   "J": 0.9963,
+   "shown": [
+    {
+     "J": 0.9963,
+     "K": 0.2989,
+     "E0": -8.015612644667153,
+     "gap": 1.9694454718776155
+    },
+    {
+     "J": 0.9963,
+     "K": 0.9963,
+     "E0": -8.511507288044376,
+     "gap": 1.6827991624861243
+    },
+    {
+     "J": 0.9963,
+     "K": 1.9926,
+     "E0": -10.41382945525065,
+     "gap": 0.792705566481418
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.2915,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71010,
+   "J": 0.7236,
+   "shown": [
+    {
+     "J": 0.7236,
+     "K": 0.2171,
+     "E0": -5.821641253249761,
+     "gap": 1.4303811267409907
+    },
+    {
+     "J": 0.7236,
+     "K": 0.7236,
+     "E0": -6.181799331154182,
+     "gap": 1.222195597686393
+    },
+    {
+     "J": 0.7236,
+     "K": 1.4472,
+     "E0": -7.563431691076336,
+     "gap": 0.575731956143656
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 1.6643,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71012,
+   "J": 0.832,
+   "shown": [
+    {
+     "J": 0.832,
+     "K": 0.2496,
+     "E0": -6.693754072636806,
+     "gap": 1.644665222749282
+    },
+    {
+     "J": 0.832,
+     "K": 0.832,
+     "E0": -7.107873194472494,
+     "gap": 1.4052884705294373
+    },
+    {
+     "J": 0.832,
+     "K": 1.664,
+     "E0": -8.696483094217166,
+     "gap": 0.6619803586395037
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 1.9136,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71014,
+   "J": 1.0991,
+   "shown": [
+    {
+     "J": 1.0991,
+     "K": 0.3297,
+     "E0": -8.842665250407656,
+     "gap": 2.172662899658209
+    },
+    {
+     "J": 1.0991,
+     "K": 1.0991,
+     "E0": -9.389739697169135,
+     "gap": 1.8564333629313863
+    },
+    {
+     "J": 1.0991,
+     "K": 2.1982,
+     "E0": -11.48834683756501,
+     "gap": 0.8744983319479296
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.5279,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71016,
+   "J": 1.0161,
+   "shown": [
+    {
+     "J": 1.0161,
+     "K": 0.3048,
+     "E0": -8.174898918677323,
+     "gap": 2.0085917295804077
+    },
+    {
+     "J": 1.0161,
+     "K": 1.0161,
+     "E0": -8.680661001085905,
+     "gap": 1.7162423256068964
+    },
+    {
+     "J": 1.0161,
+     "K": 2.0322,
+     "E0": -10.620789028887087,
+     "gap": 0.8084594259778743
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.337,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71100,
+   "J": 0.7723,
+   "shown": [
+    {
+     "J": 0.7723,
+     "K": 0.4634,
+     "E0": -6.322001265453555,
+     "gap": 1.4667985885209331
+    },
+    {
+     "J": 0.7723,
+     "K": 0.7723,
+     "E0": -6.597849120301825,
+     "gap": 1.3044522665743958
+    },
+    {
+     "J": 0.7723,
+     "K": 1.0812,
+     "E0": -7.049296739799921,
+     "gap": 1.0671383026246835
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 1.5446,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71102,
+   "J": 1.1369,
+   "shown": [
+    {
+     "J": 1.1369,
+     "K": 0.6821,
+     "E0": -9.306550528271366,
+     "gap": 2.159294270624712
+    },
+    {
+     "J": 1.1369,
+     "K": 1.1369,
+     "E0": -9.712669512975687,
+     "gap": 1.9202794016164892
+    },
+    {
+     "J": 1.1369,
+     "K": 1.5917,
+     "E0": -10.377366599967635,
+     "gap": 1.5708737867151719
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.2738,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71104,
+   "J": 0.8908,
+   "shown": [
+    {
+     "J": 0.8908,
+     "K": 0.5345,
+     "E0": -7.292033164476784,
+     "gap": 1.6918620368644728
+    },
+    {
+     "J": 0.8908,
+     "K": 0.8908,
+     "E0": -7.610208463504912,
+     "gap": 1.504604530706258
+    },
+    {
+     "J": 0.8908,
+     "K": 1.2471,
+     "E0": -8.130930627199929,
+     "gap": 1.2308751370268816
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 1.7816,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71106,
+   "J": 0.9842,
+   "shown": [
+    {
+     "J": 0.9842,
+     "K": 0.5905,
+     "E0": -8.056572833882425,
+     "gap": 1.8692684741425696
+    },
+    {
+     "J": 0.9842,
+     "K": 0.9842,
+     "E0": -8.40813557451903,
+     "gap": 1.6623616739123452
+    },
+    {
+     "J": 0.9842,
+     "K": 1.3779,
+     "E0": -8.983529617970918,
+     "gap": 1.3598975592034588
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 1.9684,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71108,
+   "J": 0.9679,
+   "shown": [
+    {
+     "J": 0.9679,
+     "K": 0.5807,
+     "E0": -7.923129507811139,
+     "gap": 1.8383177071068832
+    },
+    {
+     "J": 0.9679,
+     "K": 0.9679,
+     "E0": -8.268882770348464,
+     "gap": 1.6348301810401926
+    },
+    {
+     "J": 0.9679,
+     "K": 1.3551,
+     "E0": -8.834783250118436,
+     "gap": 1.3373588076937413
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 1.9358,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71110,
+   "J": 1.0355,
+   "shown": [
+    {
+     "J": 1.0355,
+     "K": 0.6213,
+     "E0": -8.476523472413028,
+     "gap": 1.96669367706279
+    },
+    {
+     "J": 1.0355,
+     "K": 1.0355,
+     "E0": -8.846397467399369,
+     "gap": 1.7490098692707239
+    },
+    {
+     "J": 1.0355,
+     "K": 1.4497,
+     "E0": -9.451745911035399,
+     "gap": 1.4307974010398308
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.071,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71112,
+   "J": 1.1655,
+   "shown": [
+    {
+     "J": 1.1655,
+     "K": 0.6993,
+     "E0": -9.540693488264024,
+     "gap": 2.213598725849062
+    },
+    {
+     "J": 1.1655,
+     "K": 1.1655,
+     "E0": -9.95700265403565,
+     "gap": 1.968586192790898
+    },
+    {
+     "J": 1.1655,
+     "K": 1.6317,
+     "E0": -10.638348487988214,
+     "gap": 1.610424307978704
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.331,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71114,
+   "J": 0.9247,
+   "shown": [
+    {
+     "J": 0.9247,
+     "K": 0.5548,
+     "E0": -7.569510403566194,
+     "gap": 1.7562619325725626
+    },
+    {
+     "J": 0.9247,
+     "K": 0.9247,
+     "E0": -7.899820123712373,
+     "gap": 1.5618632796857481
+    },
+    {
+     "J": 0.9247,
+     "K": 1.2946,
+     "E0": -8.44043074623194,
+     "gap": 1.2776837056429118
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 1.8494,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 71116,
+   "J": 1.1699,
+   "shown": [
+    {
+     "J": 1.1699,
+     "K": 0.7019,
+     "E0": -9.576685993809946,
+     "gap": 2.2219701676397454
+    },
+    {
+     "J": 1.1699,
+     "K": 1.1699,
+     "E0": -9.994592368044891,
+     "gap": 1.976018006817755
+    },
+    {
+     "J": 1.1699,
+     "K": 1.6379,
+     "E0": -10.678581100240411,
+     "gap": 1.6164713861690192
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.3398,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  }
+ ]
+}

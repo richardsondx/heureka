@@ -1,0 +1,392 @@
+===== SEED 10011 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.719, K = 0.692 (seed 10011).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10036 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.8604, K = 0.8549 (seed 10036).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10003 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.2987, K = 0.394 (seed 10003).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10002 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.9119, K = 0.35 (seed 10002).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10005 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.24, K = 1.2677 (seed 10005).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10014 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.936, K = 1.0041 (seed 10014).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10024 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.7227, K = 0.2259 (seed 10024).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10048 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.1083, K = 1.0076 (seed 10048).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+

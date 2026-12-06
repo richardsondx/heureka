@@ -1,0 +1,16 @@
+You are designing guidance material for an agent that chooses a numerical method for one task. Your material will be tested against a baseline on fresh held-out tasks you will never see. Do not ask for the tasks. Write material that generalises.
+
+THE SETTING. Z2 lattice gauge theory, 2 by 2 periodic lattice, 8 links, 256 states. Hamiltonian H = -J*(sum over links of X_l) - K*(sum over 4 plaquettes of the product of Z on the plaquette's 4 links). The agent picks ONE method from a menu, a runner executes it, an exact checker grades E0 within 5 percent and gap within 15 percent. Cost cap 100 states, full space banned. Menu: (1) electric_x, diagonalisation in the X eigenbasis truncated to at most keep links in X=-1, keep 0..8, costs 1,9,37,93,163,219,247,255,256; (2) magnetic_z, diagonalisation in the original basis truncated to at most keep unsatisfied plaquettes, keep 0..4, costs 32,32,224,224,256; (3) single_plaquette, solves one plaquette exactly and scales to the lattice, branch electric or magnetic, cost 16.
+
+WHAT IS KNOWN FROM GRADED RUNS (exact checker, independent single-task calls, 20 hard near-balanced tasks where J and K were within about 10 percent and exactly one menu method solved each task):
+- Baseline instruction alone (be an expert, use your judgment): 14 of 20.
+- Baseline plus a long reasoning procedure (bottleneck naming, a first-principles claim ladder, counter-cases, separation of powers): 10 of 20.
+- Baseline plus the claim ladder only: 8 of 20.
+- The unique solving method on all 20 hard tasks was single_plaquette with the electric branch.
+- Winning baseline rationales often named a concrete mechanism: the electric_x truncation at keep 3 cannot couple the ground state to its 4-link plaquette-flip partner, and magnetic_z at keep 1 cannot move by a single link flip, so both capped truncations are disconnected from the leading process at near-balanced couplings, while the single plaquette keeps both terms.
+- Losing choices were usually the biggest truncated basis under the cap (electric_x keep 3) chosen on a largest-space-is-safest argument, or single_plaquette with the magnetic branch.
+- Long procedural material hurt: it appears to displace concrete mechanism reasoning with process language.
+
+YOUR JOB. Write a guidance text of at most 1200 characters that will be added to the baseline instruction. It must help on tasks across all coupling regimes, not only near-balanced ones: deep electric (J much larger than K), deep magnetic (K much larger than J), and near-balanced. It must state decision rules in terms of J, K, the menu, and mechanisms, with no process steps, no claim ladders, no paperwork. Where a rule depends on a ratio or a comparison, give the comparison in plain words an agent can apply from the numbers in the task. End with one line that says what to do when no rule clearly fires.
+
+Reply with ONLY the guidance text, at most 1200 characters, no introduction, no commentary.

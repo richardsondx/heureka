@@ -1,0 +1,12 @@
+Yang-Mills adjacent one-card LLM test, 2026-12-04
+Proposer: openai/gpt-6.2-astra via OpenRouter (LLM, not scripted). Calls spent including credit check and retries: 50 of 60 cap.
+Design under test: one card (invent-a-representation, 6-field), two-call runner (draft, inspect on visible single-plaquette systems, commit), no router, no runtime referee, offline exact grading.
+Tasks: 12 seeded coupling pairs, Z2 gauge theory, 2x2 periodic lattice, 256 states; 6 electric branch (J>=K), 6 magnetic branch (K>J).
+Artifact: a subspace choice (electric_weight, dual_weight, plaquette_sector, sector_and_weight), dim cap 170, graded by Rayleigh-Ritz estimates vs exact diagonalization. Solved = E0 within 5 percent and gap within 15 percent.
+
+card: solved 8 of 12 (electric 5 of 6, magnetic 3 of 6), mean rel err E0 0.019, mean rel err gap 0.274, failures {"small-case-mirage": 4}
+generic: solved 8 of 12 (electric 5 of 6, magnetic 3 of 6), mean rel err E0 0.013, mean rel err gap 0.385, failures {"wrong-move": 4}
+placebo: solved 5 of 12 (electric 3 of 6, magnetic 2 of 6), mean rel err E0 0.014, mean rel err gap 0.156, failures {"wrong-move": 1, "flat-imitation": 6}
+
+Records: 36 lines in ym_card_log.jsonl, attempts format, one per arm per task.
+

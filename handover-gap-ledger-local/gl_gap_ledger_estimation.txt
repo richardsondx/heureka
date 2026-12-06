@@ -1,0 +1,776 @@
+===== SEED 10011 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.719, K = 0.692 (seed 10011).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10036 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.8604, K = 0.8549 (seed 10036).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10003 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.2987, K = 0.394 (seed 10003).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10002 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.9119, K = 0.35 (seed 10002).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10005 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.24, K = 1.2677 (seed 10005).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10014 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.936, K = 1.0041 (seed 10014).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10024 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 0.7227, K = 0.2259 (seed 10024).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+
+===== SEED 10048 =====
+You are an expert in lattice gauge theory and numerical
+methods for small quantum systems. Work carefully and quantitatively.
+Choose the method you judge most accurate for this specific system.
+There is no required procedure: use your own judgment about which
+representation and truncation will estimate the ground state energy
+and the spectral gap most accurately at these couplings.
+
+GAP LEDGER for this task domain. This is a map of what is missing
+and what blocks progress, measured on this exact system family. It
+states where the wall is. It contains no methods and no procedures.
+
+What does not block: the finite system itself. Lattice gauge theory
+on a finite lattice is full in the readiness map (row 18), and
+spectral theory of the Hamiltonian is full (row 4). At finite size
+the theory is defined and its spectrum is well posed.
+
+Obstruction record 1 (pilot, checker-graded, seeds 1000 to 1023):
+on the magnetic branch (K above J), the ground states form a
+degenerate manifold (every plaquette satisfied), and the true gap
+is a collective splitting inside that manifold, far below the local
+single-plaquette estimate of 4K minus 2J. A scripted
+single-plaquette strategy solved 14 of 14 electric-branch tasks and
+0 of 10 magnetic-branch tasks. Local pattern estimates carry the
+magnetic ground energy roughly and the magnetic gap not at all.
+
+Obstruction record 2 (exhaustive menu check, first full run): no
+truncated method in either basis solved any of the 7 magnetic tasks
+in that run. In the magnetic basis the kept-state count jumps from
+32 (at most 1 unsatisfied plaquette) to 224 (at most 2), with no
+option in between, and even 224 states leaves the magnetic gap
+about 20 percent off. The magnetic gap, within this method
+vocabulary, lives only in the full 256-state space. At a cost cap
+of 100 states, the estimation tasks found solvable in the earlier
+seed ranges were electric branch.
+
+Gap records from foundations/gaps.md and the readiness audit that
+touch this domain: gap-rg-flow-skill (renormalization group flow,
+state queued: the limit tool exists as a named move with no
+runnable workflow), gap-constructive-limit-skill (state queued),
+gap-constructive-limit-4d (state queued), gap-systematic-
+renormalization-skill (state queued). Readiness rows in the same
+weak group: row 14 renormalization group flow queued, row 21
+constructive field theory method queued, row 22 constructive limit
+existence in four dimensions queued.
+
+Gap records that do NOT touch these finite tasks, recorded so the
+map has no silent rows: gap-gauge-pde (nonlinear PDE for gauge
+fields, state missing), gap-euclidean-measures (Gaussian measures
+on distribution spaces, Minlos, state missing), gap-fiber-bundles
+(connections on principal bundles, state queued),
+gap-sobolev-math-entry (state mapped), gap-index-theorem-math-
+entry (state mapped). Those gaps block continuum routes. They do
+not block finite lattice estimates. The measured wall on these
+tasks is the two obstruction records above.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic
+lattice, 8 links, 256 basis states. Hamiltonian
+H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of
+the product of Z on the plaquette's 4 links).
+Goal: estimate the ground state energy E0 and the gap (energy of the
+first excited state minus E0). Grading tolerances: E0 within 5
+percent relative error, gap within 15 percent relative error, both
+against exact diagonalization.
+
+Task: J = 1.1083, K = 1.0076 (seed 10048).
+
+Executable method menu. Your proposal is a JSON object naming
+one method; a runner executes it exactly and an exact checker grades
+the result at the target couplings. You may not output numbers
+directly: you choose the method and its parameters, the runner
+computes the numbers.
+
+COST CAP: a proposal's cost is the number of states its truncated
+space holds, and it must be at most 100 states. The full 256-state
+space is banned. A proposal over the cap is invalid.
+
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of
+   the link operators X_l, truncated to states with at most "keep"
+   links in the X = -1 state. keep is an int from 0 to 8. Costs by
+   keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link
+   basis, truncated to states with at most "keep" unsatisfied
+   plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32,
+   1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one
+   plaquette (4 links, 16 states) exactly and scales the result to
+   the 4-plaquette lattice. sp_branch "electric" uses the electric
+   scaling; sp_branch "magnetic" expands around the
+   plaquette-satisfied manifold with a second-order correction in
+   J. Cost: 16.
+
+Reply with ONLY a JSON object of the form:
+{"basis": "...", "keep": <int or null>, "sp_branch": <"electric" or
+"magnetic" or null>, "rationale": "<one line>"}
+

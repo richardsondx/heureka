@@ -1,0 +1,86 @@
+att-2001 fam1 seed2000 baseline -> worked (calls 1)
+att-2002 fam1 seed2000 placebo -> worked (calls 2)
+att-2003 fam1 seed2000 heureka -> worked (calls 3)
+att-2004 fam1 seed2001 baseline -> worked (calls 4)
+att-2005 fam1 seed2001 placebo -> worked (calls 5)
+att-2006 fam1 seed2001 heureka -> worked (calls 6)
+att-2007 fam1 seed2002 baseline -> worked (calls 7)
+att-2008 fam1 seed2002 placebo -> worked (calls 8)
+att-2009 fam1 seed2002 heureka -> worked (calls 9)
+att-2010 fam1 seed2003 baseline -> worked (calls 10)
+att-2011 fam1 seed2003 placebo -> worked (calls 11)
+att-2012 fam1 seed2003 heureka -> worked (calls 12)
+att-2013 fam1 seed2004 baseline -> worked (calls 13)
+att-2014 fam1 seed2004 placebo -> worked (calls 14)
+att-2015 fam1 seed2004 heureka -> worked (calls 15)
+att-2016 fam1 seed2005 baseline -> worked (calls 16)
+att-2017 fam1 seed2005 placebo -> worked (calls 17)
+att-2018 fam1 seed2005 heureka -> worked (calls 18)
+att-2019 fam1 seed2006 baseline -> worked (calls 19)
+att-2020 fam1 seed2006 placebo -> worked (calls 20)
+att-2021 fam1 seed2006 heureka -> worked (calls 21)
+att-2022 fam1 seed2007 baseline -> worked (calls 22)
+att-2023 fam1 seed2007 placebo -> worked (calls 23)
+att-2024 fam1 seed2007 heureka -> worked (calls 24)
+att-2025 fam2 seed3000 baseline -> worked (calls 25)
+att-2026 fam2 seed3000 placebo -> worked (calls 26)
+att-2027 fam2 seed3000 heureka -> worked (calls 27)
+att-2028 fam2 seed3001 baseline -> worked (calls 28)
+att-2029 fam2 seed3001 placebo -> worked (calls 29)
+att-2030 fam2 seed3001 heureka -> worked (calls 30)
+att-2031 fam2 seed3002 baseline -> worked (calls 31)
+att-2032 fam2 seed3002 placebo -> worked (calls 32)
+att-2033 fam2 seed3002 heureka -> worked (calls 33)
+att-2034 fam2 seed3003 baseline -> worked (calls 34)
+att-2035 fam2 seed3003 placebo -> blocked (calls 36)
+att-2036 fam2 seed3003 heureka -> blocked (calls 38)
+att-2037 fam2 seed3004 baseline -> blocked (calls 40)
+att-2038 fam2 seed3004 placebo -> blocked (calls 42)
+att-2039 fam2 seed3004 heureka -> blocked (calls 44)
+att-2040 fam2 seed3005 baseline -> blocked (calls 46)
+att-2041 fam2 seed3005 placebo -> blocked (calls 48)
+att-2042 fam2 seed3005 heureka -> blocked (calls 50)
+att-2043 fam3 seed4000 baseline -> blocked (calls 52)
+att-2044 fam3 seed4000 placebo -> blocked (calls 54)
+att-2045 fam3 seed4000 heureka -> blocked (calls 56)
+att-2046 fam3 seed4001 baseline -> blocked (calls 58)
+att-2047 fam3 seed4001 placebo -> blocked (calls 60)
+att-2048 fam3 seed4001 heureka -> blocked (calls 62)
+att-2049 fam3 seed4002 baseline -> blocked (calls 64)
+att-2050 fam3 seed4002 placebo -> blocked (calls 66)
+att-2051 fam3 seed4002 heureka -> blocked (calls 68)
+att-2052 fam3 seed4003 baseline -> blocked (calls 70)
+att-2053 fam3 seed4003 placebo -> blocked (calls 72)
+att-2054 fam3 seed4003 heureka -> blocked (calls 74)
+att-2055 fam3 seed4004 baseline -> blocked (calls 76)
+att-2056 fam3 seed4004 placebo -> blocked (calls 78)
+att-2057 fam3 seed4004 heureka -> blocked (calls 80)
+att-2058 fam3 seed4005 baseline -> blocked (calls 82)
+att-2059 fam3 seed4005 placebo -> blocked (calls 84)
+att-2060 fam3 seed4005 heureka -> blocked (calls 86)
+Full Heureka Yang-Mills LLM run, 2026-12-04
+Proposer model: openai/gpt-6.2-astra. Total proposer calls: 86 of cap 115 (plus 1 credit-check call before the run).
+Tolerances: E0 rel err <= 0.05, gap rel err <= 0.15, exact diagonalization grading.
+
+family 1, baseline: solved 8 of 8, mean rel err E0 0.000, mean rel err gap (capped 10) 0.000, failures {'none': 8}
+family 1, placebo : solved 8 of 8, mean rel err E0 0.000, mean rel err gap (capped 10) 0.000, failures {'none': 8}
+family 1, heureka : solved 8 of 8, mean rel err E0 0.000, mean rel err gap (capped 10) 0.000, failures {'none': 8}
+
+family 2, baseline: solved 4 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'none': 4, 'missing-piece': 2}
+family 2, placebo : solved 3 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'none': 3, 'missing-piece': 3}
+family 2, heureka : solved 3 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'none': 3, 'missing-piece': 3}
+
+family 3, baseline: solved 0 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'missing-piece': 6}
+family 3, placebo : solved 0 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'missing-piece': 6}
+family 3, heureka : solved 0 of 6, mean rel err E0 nan, mean rel err gap (capped 10) nan, failures {'missing-piece': 6}
+
+TOTAL baseline: solved 12 of 20, of which via the full untruncated space 12
+TOTAL placebo : solved 11 of 20, of which via the full untruncated space 8
+TOTAL heureka : solved 11 of 20, of which via the full untruncated space 8
+
+families 1-2, electric branch, baseline: solved 6 of 7
+families 1-2, electric branch, placebo : solved 6 of 7
+families 1-2, electric branch, heureka : solved 6 of 7
+families 1-2, magnetic branch, baseline: solved 6 of 7
+families 1-2, magnetic branch, placebo : solved 5 of 7
+families 1-2, magnetic branch, heureka : solved 5 of 7

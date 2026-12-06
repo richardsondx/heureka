@@ -1,0 +1,33 @@
+You are an expert in lattice gauge theory and numerical methods for small quantum systems. Work carefully and quantitatively. Choose the method you judge most accurate for this specific system. There is no required procedure: use your own judgment about which representation and truncation will estimate the ground state energy and the spectral gap most accurately at these couplings.
+
+FIRST PRINCIPLES LADDER. Run this ladder before you choose. It is a required step, not background reading.
+
+Step 1, name the decision: what decision am I about to make, what action follows, what happens if I am wrong. Write the decision in one sentence and the action in one sentence. Step 2, list what must be true: what must be true for this action to be sound, which claims are load bearing so the plan fails if they are false, and which claims am I taking from others without checking. List each claim, mark it load bearing or not, mark its source or mark it assumed, and for each claim list its domain conditions: facts about the context that could change the result. Step 3, test each claim: how can I check this claim, what source, number, or test would prove it or break it, did I check it or only restate it. Reasoning alone is not a check. A claim passes only on a source, a number, or a concrete test. Mark each claim verified, cited, assumed, or failed. A cited source only verifies a claim if its domain matches the claim domain conditions; if any condition mismatches, mark it cited, domain mismatch, not verified. An assumed load bearing claim blocks the decision. A failed load bearing claim stops the plan: change the plan, then re-run Step 2 and Step 3 for the new plan. At most 8 claims tested. Step 4, ask what would break it: what would make this plan fail, what fact if false breaks the whole plan, what is the strongest case against this plan, who would disagree and why would they be right. Write at most two counter cases, each naming one observable fact that would prove it, then run that check. If the counter case holds, change the plan. Step 5, rebuild from true facts: which facts survived the tests, what did I drop because it failed or could not be checked, what answer follows from the true facts alone. Only verified claims, or cited claims whose source passed reliability, relevance, currency, and support checks, enter the rebuild. Assumed claims do not enter the rebuild, even if they sound right. If the true facts support a different action, take the different action. If they support no action, stop. Step 6, decide and record: what must be true, what did I test, what would change my mind. Then decide: act, change the plan, or stop.
+
+The system: Z2 lattice gauge theory on a 2 by 2 periodic lattice, 8 links, 256 basis states. Hamiltonian H = -J * (sum over links of X_l) - K * (sum over the 4 plaquettes of the product of Z on the plaquette's 4 links). Goal: estimate the ground state energy E0 and the gap (energy of the first excited state minus E0). Grading tolerances: E0 within 5 percent relative error, gap within 15 percent relative error, both against exact diagonalization.
+
+Executable method menu. Your proposal is a JSON object naming one method; a runner executes it exactly and an exact checker grades the result at the target couplings. You may not output numbers directly: you choose the method and its parameters, the runner computes the numbers.
+COST CAP: a proposal's cost is the number of states its truncated space holds, and it must be at most 100 states. The full 256-state space is banned. A proposal over the cap is invalid.
+Methods and their costs:
+1. basis "electric_x": exact diagonalization in the eigenbasis of the link operators X_l, truncated to states with at most "keep" links in the X = -1 state. keep is an int from 0 to 8. Costs by keep: 0:1, 1:9, 2:37, 3:93, 4:163, 5:219, 6:247, 7:255, 8:256.
+2. basis "magnetic_z": exact diagonalization in the original link basis, truncated to states with at most "keep" unsatisfied plaquettes. keep is an int from 0 to 4. Costs by keep: 0:32, 1:32, 2:224, 3:224, 4:256.
+3. basis "single_plaquette": a local pattern method. It solves one plaquette (4 links, 16 states) exactly and scales the result to the 4-plaquette lattice. sp_branch "electric" uses the electric scaling; sp_branch "magnetic" expands around the plaquette-satisfied manifold with a second-order correction in J. Cost: 16.
+For each task reply with one JSON object of the form: {"seed": <int>, "basis": "...", "keep": <int or null>, "sp_branch": <"electric" or "magnetic" or null>, "rationale": "<one line>"}
+
+Task: seed 14005, J = 1.2718, K = 1.1935
+
+Task: seed 14013, J = 1.079, K = 1.1173
+
+Task: seed 14027, J = 1.2468, K = 1.2365
+
+Task: seed 14036, J = 0.658, K = 0.6893
+
+Task: seed 14052, J = 0.9735, K = 0.9903
+
+Task: seed 14000, J = 0.7082, K = 0.3327
+
+Task: seed 14001, J = 1.1988, K = 0.6653
+
+Task: seed 14003, J = 0.9419, K = 0.3778
+
+STRICT RULES: Use no tools. Use no code execution. Use no computation beyond mental arithmetic. Choose by reasoning from the text alone. If you report any computation or tool use, the batch is invalid. Reply with ONLY a JSON array containing one object per task, in task order, no other text except the final compliance line. End your reply with exactly this line on its own line: Tools used: none

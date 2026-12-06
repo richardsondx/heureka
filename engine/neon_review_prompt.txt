@@ -1,0 +1,18 @@
+You are a hostile reviewer. Review the analysis below from a controlled test on Z2 lattice gauge theory tasks (2x2 lattice, exact checker grading, E0 within 5 percent, gap within 15 percent). Do not be polite. Find what is wrong, what is overclaimed, and whether the proposed fix path is sound.
+
+THE TEST: 18 fresh tasks per arm (10 spectral pattern, 8 cost-capped estimation, cap 100 states, full space banned). Three arms, one Muse subagent batch per arm per family, no tools, no computation, one round, no inspection feedback. Baseline: competent generic instruction, 384 chars. Handover arm: baseline plus bottleneck-first rule, full First Principles ladder, claim testing, counter-case step, separation of powers, extracted from the Handover skill, 3538 chars total. Ladder arm: baseline plus the First Principles ladder only, 2660 chars total. Pre-registered rule: a material is worse if it solves 3 fewer than baseline of 18, helps if 3 more, else no proven effect.
+
+RESULTS: Baseline 13 of 18. Handover 13 of 18, choices identical to baseline on all 18 tasks. Ladder 18 of 18. Spectral: all arms 10 of 10, same form pair on every task. Estimation: baseline 3 of 8, Handover 3 of 8, ladder 8 of 8. The 5 divergences were all near-balanced estimation tasks (J and K within about 7 percent) where baseline and Handover chose a truncated basis matching the slightly dominant coupling (electric_x keep 3 or magnetic_z keep 1) and missed, and the ladder chose single_plaquette electric, the unique solving method in the cap-100 menu for those 5 tasks, and solved.
+
+THE ANALYSIS UNDER REVIEW:
+1. Handover changed nothing and left no trace: no rationale used bottleneck, ladder, or counter-case language.
+2. Claimed cause: Handover's extra machinery cannot run in a one-shot choice. Bottleneck-first wants a failing file and line example, separation of powers wants a second agent, claim testing wants sources and tests not available. So the agent silently drops the procedure and falls back to the regime rule (dominant coupling picks the basis).
+3. Ladder won because Step 4 (counter-case: strongest case against the plan) and Step 2 (load-bearing claims) attack the regime rule on near-balanced tasks, where neither regime claim is load bearing. Evidence: one rationale names the counter-case directly, others use load-bearing or coarse-truncation language, one has no ladder language and was labelled speculative.
+4. Proposed path: use ladder alone for method choices; force one counter-case line against the regime-default choice per task; replicate on fresh estimation-heavy seeds with several batches per arm and the same plus-3 bar; test a Handover light-check arm (Step 1 plus Step 4 only); treat a near-balanced domain rule as new material needing its own test.
+
+Answer these, in plain language, short sections:
+A. Is the claimed cause in point 2 proven, plausible, or unsupported? What alternative explanations fit the same data (for example prompt length, ordering, one batch per arm, proposer variation)?
+B. Is the ladder win in point 3 real evidence or could it be one lucky batch? What number would settle it?
+C. Is the proposed path in point 4 the right next test, and what is the single most important change you would make to it?
+D. If you had to fix the Handover skill itself based only on this evidence, what is the smallest change you would make, and what change would you refuse to make yet?
+E. One verdict line: does Handover have a real gap here, yes or no, and in one sentence why.

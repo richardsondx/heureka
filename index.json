@@ -1,0 +1,4622 @@
+{
+ "version": "1.3",
+ "generated_for": "agent skill selection by stuck-state",
+ "skills": [
+  {
+   "id": "analogy-transfer",
+   "name": "Analogy Transfer",
+   "domain": "all domains",
+   "triggers": [
+    "The problem's structure matches a known structure in another field"
+   ],
+   "stuck_state": "Direct attacks fail in the same place and the missing piece is a viewpoint",
+   "output_type": "new representation",
+   "file": "skills/analogy-transfer.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "anomaly-hunting",
+   "name": "Anomaly Hunting",
+   "domain": "all domains",
+   "triggers": [
+    "A case keeps giving the wrong-looking answer and the field calls it noise"
+   ],
+   "stuck_state": "A result that should not happen under the current picture",
+   "output_type": "new question",
+   "file": "skills/anomaly-hunting.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "contradiction-as-exploration",
+   "name": "Contradiction As Exploration",
+   "domain": "logic, number theory, geometry",
+   "triggers": [
+    "The negation is a concrete, workable assumption"
+   ],
+   "stuck_state": "Direct construction is blocked but the opposite assumption gives objects",
+   "output_type": "new hypothesis",
+   "file": "skills/contradiction-as-exploration.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "diagonal-invention",
+   "name": "Diagonal Invention",
+   "domain": "set theory, logic, computation",
+   "triggers": [
+    "A claim says a list or system handles all cases"
+   ],
+   "stuck_state": "A framework is believed complete and closed",
+   "output_type": "new object",
+   "file": "skills/diagonal-invention.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "extremal-play",
+   "name": "Extremal Play",
+   "domain": "combinatorics, geometry, analysis",
+   "triggers": [
+    "A size or quality parameter can be pushed to its limit"
+   ],
+   "stuck_state": "The claim's range of validity is unknown",
+   "output_type": "new object",
+   "file": "skills/extremal-play.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "invariance-hunting",
+   "name": "Invariance Hunting",
+   "domain": "algebra, geometry, topology",
+   "triggers": [
+    "Objects transform repeatedly and reachability is in question"
+   ],
+   "stuck_state": "Many outcomes are possible and which are reachable is unknown",
+   "output_type": "new object",
+   "file": "skills/invariance-hunting.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "invent-a-new-object",
+   "name": "Invent A New Object",
+   "domain": "algebra, number theory, analysis",
+   "triggers": [
+    "A needed property keeps failing for the existing objects"
+   ],
+   "stuck_state": "Practitioners use a fiction the definitions refuse to admit",
+   "output_type": "new object",
+   "file": "skills/invent-a-new-object.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "invent-a-representation",
+   "name": "Invent A Representation",
+   "domain": "geometry, combinatorics, analysis",
+   "triggers": [
+    "The pattern is suspected but the current notation hides it"
+   ],
+   "stuck_state": "Calculations work but show no pattern in the current encoding",
+   "output_type": "new representation",
+   "file": "skills/invent-a-representation.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "small-cases-pattern-hunting",
+   "name": "Small Cases Pattern Hunting",
+   "domain": "number theory, combinatorics",
+   "triggers": [
+    "A size parameter n exists and small cases are computable"
+   ],
+   "stuck_state": "No conjecture exists yet to test",
+   "output_type": "new hypothesis",
+   "file": "skills/small-cases-pattern-hunting.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "thought-experiment",
+   "name": "Thought Experiment",
+   "domain": "foundations, physics bridge",
+   "triggers": [
+    "A principle has never been tested in a case built to stress it"
+   ],
+   "stuck_state": "No experiment can reach the question yet",
+   "output_type": "new hypothesis",
+   "file": "skills/thought-experiment.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "unify-two-fields",
+   "name": "Unify Two Fields",
+   "domain": "all domains",
+   "triggers": [
+    "Parallel results and vocabulary in two fields, same examples"
+   ],
+   "stuck_state": "Two fields study one structure under two names",
+   "output_type": "new representation",
+   "file": "skills/unify-two-fields.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "vary-a-sacred-assumption",
+   "name": "Vary A Sacred Assumption",
+   "domain": "logic, geometry, foundations",
+   "triggers": [
+    "All attacks share one premise nobody states or defends"
+   ],
+   "stuck_state": "A long stall where every approach uses the same unexamined assumption",
+   "output_type": "new object",
+   "file": "skills/vary-a-sacred-assumption.md",
+   "status": "full",
+   "kind": "skill",
+   "science": "mathematics"
+  },
+  {
+   "id": "renormalization-group-flow",
+   "name": "Renormalization Group Flow",
+   "domain": "Thermodynamics and statistical mechanics; Quantum field theory",
+   "triggers": [
+    "coarse-grain, rescale, and follow the flow of the couplings to its fixed points"
+   ],
+   "stuck_state": "Many scales coupled at once, and different systems sharing exponents with no shared mechanism",
+   "output_type": "new representation (the flow and its fixed points)",
+   "file": "skills/renormalization-group-flow.md",
+   "prerequisites": [
+    "invent-a-representation",
+    "invariance-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "status": "full",
+   "kind": "skill",
+   "science": "physics"
+  },
+  {
+   "id": "systematic-renormalization",
+   "name": "Systematic Renormalization",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "subtract the divergence systematically, and let measured values fix the constants"
+   ],
+   "stuck_state": "A theory whose computations diverge term by term, with divergences that repeat and nest in structured ways",
+   "output_type": "new procedure (a subtraction scheme)",
+   "file": "skills/systematic-renormalization.md",
+   "prerequisites": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "status": "full",
+   "kind": "skill",
+   "science": "physics"
+  },
+  {
+   "id": "constructive-limit",
+   "name": "Constructive Limit",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "build the theory with cutoffs in place, then remove the cutoffs under uniform estimates"
+   ],
+   "stuck_state": "The target theory exists only as a limit of cutoff versions, and every good property might depend on the cutoff",
+   "output_type": "new object (the limit object, with its uniform estimates)",
+   "file": "skills/constructive-limit.md",
+   "prerequisites": [
+    "small-cases-pattern-hunting",
+    "invent-a-new-object",
+    "renormalization-group-flow"
+   ],
+   "status": "full",
+   "kind": "skill",
+   "science": "physics"
+  },
+  {
+   "id": "constructive-limit-existence",
+   "name": "Constructive Limit Existence",
+   "domain": "Functional analysis and PDE for fields; Probability",
+   "triggers": [
+    "prove the limit object exists: tightness first, identification second"
+   ],
+   "stuck_state": "A limit object everyone reasons about, whose existence as a mathematical object had never been proved",
+   "output_type": "new object (the limit, with what existence does not settle stated)",
+   "file": "skills/constructive-limit-existence.md",
+   "prerequisites": [
+    "constructive-limit",
+    "invent-a-new-object"
+   ],
+   "status": "full",
+   "kind": "skill",
+   "science": "physics"
+  },
+  {
+   "id": "limit-from-structure",
+   "name": "Limit from Structure",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "prove a limit from the structure of the representation itself"
+   ],
+   "stuck_state": "A trade-off every method hits, believed as a slogan but not proved from the structure of the representation",
+   "output_type": "new result (a proved boundary, with its equality cases)",
+   "file": "skills/limit-from-structure.md",
+   "prerequisites": [
+    "invent-a-representation",
+    "invariance-hunting",
+    "contradiction-as-exploration"
+   ],
+   "status": "full",
+   "kind": "skill",
+   "science": "physics"
+  }
+ ],
+ "coverage": [
+  {
+   "id": "cov-axiomatic-deduction-from-stated-postulates",
+   "name": "Axiomatic deduction from stated postulates",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "state assumptions, vary one to test it"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Axiomatic deduction from stated postulates (Euclid, about 300 BCE)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "state assumptions, vary one to test it",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Euclid, about 300 BCE",
+   "science": "mathematics",
+   "discoverer": "Euclid",
+   "year": "about 300 BCE",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-infinitude-of-primes",
+   "name": "Infinitude of primes",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "assume the opposite world and build its flagship object"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Infinitude of primes (Euclid, about 300 BCE)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "assume the opposite world and build its flagship object",
+   "closest_skill": "contradiction-as-exploration",
+   "source": "Euclid, about 300 BCE",
+   "science": "mathematics",
+   "discoverer": "Euclid",
+   "year": "about 300 BCE",
+   "skills_used": [
+    "contradiction-as-exploration",
+    "invent-a-new-object",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-formal-symbolic-logic",
+   "name": "Formal symbolic logic",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "invent a notation where reasoning itself is visible"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Formal symbolic logic (Frege, 1879)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a notation where reasoning itself is visible",
+   "closest_skill": "invent-a-representation",
+   "source": "Frege, 1879",
+   "science": "mathematics",
+   "discoverer": "Frege",
+   "year": "1879",
+   "skills_used": [
+    "invent-a-representation",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-russell-s-paradox-breaks-naive-set-theory",
+   "name": "Russell's paradox breaks naive set theory",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "find the object the system cannot handle"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Russell's paradox breaks naive set theory (Russell, 1901)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the object the system cannot handle",
+   "closest_skill": "diagonal-invention",
+   "source": "Russell, 1901",
+   "science": "mathematics",
+   "discoverer": "Russell",
+   "year": "1901",
+   "skills_used": [
+    "diagonal-invention",
+    "anomaly-hunting",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-incompleteness-theorems",
+   "name": "Incompleteness theorems",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "build a statement that escapes the system"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Incompleteness theorems (Godel, 1931)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build a statement that escapes the system",
+   "closest_skill": "diagonal-invention",
+   "source": "Godel, 1931",
+   "science": "mathematics",
+   "discoverer": "Godel",
+   "year": "1931",
+   "skills_used": [
+    "diagonal-invention",
+    "invent-a-representation",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-independence-of-the-continuum-hypothesis",
+   "name": "Independence of the continuum hypothesis",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "build models where the statement differs"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Independence of the continuum hypothesis (Godel, 1940; Cohen, 1963)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build models where the statement differs",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Godel, 1940; Cohen, 1963",
+   "science": "mathematics",
+   "discoverer": "Godel and Cohen",
+   "year": "1940 and 1963",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-forcing-as-a-general-independence-method",
+   "name": "Forcing as a general independence method",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "construct a model with prescribed truths"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Forcing as a general independence method (Cohen, 1963)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "construct a model with prescribed truths",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Cohen, 1963",
+   "science": "mathematics",
+   "discoverer": "Cohen",
+   "year": "1963",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-reverse-mathematics-calibrating-axiom-strength",
+   "name": "Reverse mathematics: calibrating axiom strength",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "vary axioms and record what each theorem needs"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Reverse mathematics: calibrating axiom strength (Friedman, Simpson, 1970s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "vary axioms and record what each theorem needs",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Friedman, Simpson, 1970s",
+   "science": "mathematics",
+   "discoverer": "Friedman and Simpson",
+   "year": "1970s",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-machine-checked-proof-at-research-scale",
+   "name": "Machine checked proof at research scale",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "restate a field in a checkable representation"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Machine checked proof at research scale (Gonthier, 2005; Lean Liquid Tensor team, 2022)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "restate a field in a checkable representation",
+   "closest_skill": "invent-a-representation",
+   "source": "Gonthier, 2005; Lean Liquid Tensor team, 2022",
+   "science": "mathematics",
+   "discoverer": "Gonthier and the Liquid Tensor team",
+   "year": "2005 and 2022",
+   "skills_used": [
+    "invent-a-representation",
+    "invent-a-new-object",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-univalent-foundations",
+   "name": "Univalent foundations",
+   "domain": "1. Logic and foundations",
+   "triggers": [
+    "transfer homotopy intuition into logic"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Univalent foundations (Voevodsky, 2006 onward)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer homotopy intuition into logic",
+   "closest_skill": "analogy-transfer",
+   "source": "Voevodsky, 2006 onward",
+   "science": "mathematics",
+   "discoverer": "Voevodsky",
+   "year": "2006 onward",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-representation",
+    "unify-two-fields"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-comparing-infinite-sets-by-bijection",
+   "name": "Comparing infinite sets by bijection",
+   "domain": "2. Set theory",
+   "triggers": [
+    "define sameness by a pairing structure"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Comparing infinite sets by bijection (Cantor, 1874)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "define sameness by a pairing structure",
+   "closest_skill": "invent-a-new-object",
+   "source": "Cantor, 1874",
+   "science": "mathematics",
+   "discoverer": "Cantor",
+   "year": "1874",
+   "skills_used": [
+    "invent-a-new-object",
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-diagonal-argument-reals-uncountable",
+   "name": "Diagonal argument, reals uncountable",
+   "domain": "2. Set theory",
+   "triggers": [
+    "build the escaping object"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Diagonal argument, reals uncountable (Cantor, 1891)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the escaping object",
+   "closest_skill": "diagonal-invention",
+   "source": "Cantor, 1891",
+   "science": "mathematics",
+   "discoverer": "Cantor",
+   "year": "1891",
+   "skills_used": [
+    "diagonal-invention",
+    "contradiction-as-exploration",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-cardinal-and-ordinal-numbers",
+   "name": "Cardinal and ordinal numbers",
+   "domain": "2. Set theory",
+   "triggers": [
+    "invent objects for sizes and order types"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Cardinal and ordinal numbers (Cantor, 1883 to 1897)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent objects for sizes and order types",
+   "closest_skill": "invent-a-new-object",
+   "source": "Cantor, 1883 to 1897",
+   "science": "mathematics",
+   "discoverer": "Cantor",
+   "year": "1883 to 1897",
+   "skills_used": [
+    "invent-a-new-object",
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-well-ordering-and-the-axiom-of-choice-debate",
+   "name": "Well-ordering and the axiom of choice debate",
+   "domain": "2. Set theory",
+   "triggers": [
+    "make a hidden assumption explicit and vary it"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Well-ordering and the axiom of choice debate (Zermelo, 1904)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "make a hidden assumption explicit and vary it",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Zermelo, 1904",
+   "science": "mathematics",
+   "discoverer": "Zermelo",
+   "year": "1904",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "anomaly-hunting",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-banach-tarski-paradox",
+   "name": "Banach-Tarski paradox",
+   "domain": "2. Set theory",
+   "triggers": [
+    "explore the assumed world until it shows its strangest object"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Banach-Tarski paradox (Banach and Tarski, 1924)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "explore the assumed world until it shows its strangest object",
+   "closest_skill": "contradiction-as-exploration",
+   "source": "Banach and Tarski, 1924",
+   "science": "mathematics",
+   "discoverer": "Banach and Tarski",
+   "year": "1924",
+   "skills_used": [
+    "contradiction-as-exploration",
+    "vary-a-sacred-assumption",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-large-cardinals-and-inner-models",
+   "name": "Large cardinals and inner models",
+   "domain": "2. Set theory",
+   "triggers": [
+    "invent a hierarchy of stronger objects"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Large cardinals and inner models (Godel, 1938; many after)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "invent a hierarchy of stronger objects",
+   "closest_skill": "invent-a-new-object",
+   "source": "Godel, 1938; many after",
+   "science": "mathematics",
+   "discoverer": "Godel and many after",
+   "year": "1938 onward",
+   "skills_used": [
+    "invent-a-new-object",
+    "vary-a-sacred-assumption",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-euclidean-algorithm",
+   "name": "Euclidean algorithm",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "replace a pair by a smaller pair with the same invariant"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Euclidean algorithm (Euclid, about 300 BCE)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "replace a pair by a smaller pair with the same invariant",
+   "closest_skill": "invariance-hunting",
+   "source": "Euclid, about 300 BCE",
+   "science": "mathematics",
+   "discoverer": "Euclid",
+   "year": "about 300 BCE",
+   "skills_used": [
+    "invariance-hunting",
+    "small-cases-pattern-hunting",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-infinite-descent",
+   "name": "Infinite descent",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "smallest counterexample, pushed down forever"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Infinite descent (Fermat, 17th century)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "smallest counterexample, pushed down forever",
+   "closest_skill": "extremal-play",
+   "source": "Fermat, 17th century",
+   "science": "mathematics",
+   "discoverer": "Fermat",
+   "year": "17th century",
+   "skills_used": [
+    "extremal-play",
+    "contradiction-as-exploration",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-modular-arithmetic-as-a-system",
+   "name": "Modular arithmetic as a system",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "invent a representation where equality means same remainder"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Modular arithmetic as a system (Gauss, 1801)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a representation where equality means same remainder",
+   "closest_skill": "invent-a-representation",
+   "source": "Gauss, 1801",
+   "science": "mathematics",
+   "discoverer": "Gauss",
+   "year": "1801",
+   "skills_used": [
+    "invent-a-representation",
+    "invent-a-new-object",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-quadratic-reciprocity",
+   "name": "Quadratic reciprocity",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "find the pairing symmetry between two primes"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Quadratic reciprocity (Gauss, 1796)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the pairing symmetry between two primes",
+   "closest_skill": "invariance-hunting",
+   "source": "Gauss, 1796",
+   "science": "mathematics",
+   "discoverer": "Gauss",
+   "year": "1796",
+   "skills_used": [
+    "invariance-hunting",
+    "small-cases-pattern-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-unique-factorization-fails-ideals-invented",
+   "name": "Unique factorization fails, ideals invented",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "invent the missing object"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Unique factorization fails, ideals invented (Kummer, 1840s; Dedekind, 1871)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the missing object",
+   "closest_skill": "invent-a-new-object",
+   "source": "Kummer, 1840s; Dedekind, 1871",
+   "science": "mathematics",
+   "discoverer": "Kummer and Dedekind",
+   "year": "1840s and 1871",
+   "skills_used": [
+    "invent-a-new-object",
+    "anomaly-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-zeta-function-links-primes-to-analysis",
+   "name": "Zeta function links primes to analysis",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "unify two fields through one function"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Zeta function links primes to analysis (Riemann, 1859)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify two fields through one function",
+   "closest_skill": "unify-two-fields",
+   "source": "Riemann, 1859",
+   "science": "mathematics",
+   "discoverer": "Riemann",
+   "year": "1859",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "invent-a-representation"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-prime-number-theorem",
+   "name": "Prime number theorem",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "transfer analytic control into counting"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Prime number theorem (Hadamard and de la Vallee Poussin, 1896)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer analytic control into counting",
+   "closest_skill": "analogy-transfer",
+   "source": "Hadamard and de la Vallee Poussin, 1896",
+   "science": "mathematics",
+   "discoverer": "Hadamard and de la Vallee Poussin",
+   "year": "1896",
+   "skills_used": [
+    "analogy-transfer",
+    "unify-two-fields",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-local-global-principle",
+   "name": "Local-global principle",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "check every local world, then ask what glues them"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Local-global principle (Hasse, 1920s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "check every local world, then ask what glues them",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Hasse, 1920s",
+   "science": "mathematics",
+   "discoverer": "Hasse",
+   "year": "1920s",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "anomaly-hunting",
+    "unify-two-fields"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-transcendence-of-e-and-pi",
+   "name": "Transcendence of e and pi",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "build an integer that must be both zero and nonzero sized"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Transcendence of e and pi (Hermite, 1873; Lindemann, 1882)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build an integer that must be both zero and nonzero sized",
+   "closest_skill": "contradiction-as-exploration",
+   "source": "Hermite, 1873; Lindemann, 1882",
+   "science": "mathematics",
+   "discoverer": "Hermite and Lindemann",
+   "year": "1873 and 1882",
+   "skills_used": [
+    "contradiction-as-exploration",
+    "invent-a-new-object",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-fermat-s-last-theorem-via-modularity",
+   "name": "Fermat's Last Theorem via modularity",
+   "domain": "3. Arithmetic and number theory",
+   "triggers": [
+    "unify elliptic curves with modular forms"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Fermat's Last Theorem via modularity (Wiles, 1994 to 1995)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify elliptic curves with modular forms",
+   "closest_skill": "unify-two-fields",
+   "source": "Wiles, 1994 to 1995",
+   "science": "mathematics",
+   "discoverer": "Wiles",
+   "year": "1994 to 1995",
+   "skills_used": [
+    "unify-two-fields",
+    "anomaly-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-impossibility-of-solving-the-general-quintic-by-radicals",
+   "name": "Impossibility of solving the general quintic by radicals",
+   "domain": "4. Algebra",
+   "triggers": [
+    "hunt the invariant that radicals preserve"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Impossibility of solving the general quintic by radicals (Abel, 1824; Ruffini, 1799)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "hunt the invariant that radicals preserve",
+   "closest_skill": "invariance-hunting",
+   "source": "Abel, 1824; Ruffini, 1799",
+   "science": "mathematics",
+   "discoverer": "Abel and Ruffini",
+   "year": "1799 and 1824",
+   "skills_used": [
+    "invariance-hunting",
+    "extremal-play",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-group-concept-from-equation-symmetry",
+   "name": "Group concept from equation symmetry",
+   "domain": "4. Algebra",
+   "triggers": [
+    "invent the object that captures symmetry"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Group concept from equation symmetry (Galois, 1830 to 1832)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the object that captures symmetry",
+   "closest_skill": "invent-a-new-object",
+   "source": "Galois, 1830 to 1832",
+   "science": "mathematics",
+   "discoverer": "Galois",
+   "year": "1830 to 1832",
+   "skills_used": [
+    "invent-a-new-object",
+    "analogy-transfer",
+    "invariance-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-quaternions",
+   "name": "Quaternions",
+   "domain": "4. Algebra",
+   "triggers": [
+    "transfer complex numbers up a dimension, drop commutativity"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Quaternions (Hamilton, 1843)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer complex numbers up a dimension, drop commutativity",
+   "closest_skill": "analogy-transfer",
+   "source": "Hamilton, 1843",
+   "science": "mathematics",
+   "discoverer": "Hamilton",
+   "year": "1843",
+   "skills_used": [
+    "analogy-transfer",
+    "vary-a-sacred-assumption",
+    "invent-a-new-object"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-abstract-algebra-structures-as-objects",
+   "name": "Abstract algebra: structures as objects",
+   "domain": "4. Algebra",
+   "triggers": [
+    "define the object by its laws, not its elements"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Abstract algebra: structures as objects (Noether, 1920s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "define the object by its laws, not its elements",
+   "closest_skill": "invent-a-new-object",
+   "source": "Noether, 1920s",
+   "science": "mathematics",
+   "discoverer": "Noether",
+   "year": "1920s",
+   "skills_used": [
+    "invent-a-new-object",
+    "vary-a-sacred-assumption",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-linear-algebra-as-a-standalone-subject",
+   "name": "Linear algebra as a standalone subject",
+   "domain": "4. Algebra",
+   "triggers": [
+    "invent a representation for magnitude with direction"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Linear algebra as a standalone subject (Grassmann, 1844; Peano, 1888)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a representation for magnitude with direction",
+   "closest_skill": "invent-a-representation",
+   "source": "Grassmann, 1844; Peano, 1888",
+   "science": "mathematics",
+   "discoverer": "Grassmann and Peano",
+   "year": "1844 and 1888",
+   "skills_used": [
+    "invent-a-representation",
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-representation-theory",
+   "name": "Representation theory",
+   "domain": "4. Algebra",
+   "triggers": [
+    "translate a group into matrices where it can be computed"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Representation theory (Frobenius, 1896)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "translate a group into matrices where it can be computed",
+   "closest_skill": "analogy-transfer",
+   "source": "Frobenius, 1896",
+   "science": "mathematics",
+   "discoverer": "Frobenius",
+   "year": "1896",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-category-theory",
+   "name": "Category theory",
+   "domain": "4. Algebra",
+   "triggers": [
+    "define sameness by maps and transfer whole theories by functors"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Category theory (Eilenberg and Mac Lane, 1945)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "define sameness by maps and transfer whole theories by functors",
+   "closest_skill": "unify-two-fields",
+   "source": "Eilenberg and Mac Lane, 1945",
+   "science": "mathematics",
+   "discoverer": "Eilenberg and Mac Lane",
+   "year": "1945",
+   "skills_used": [
+    "unify-two-fields",
+    "anomaly-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-schemes-and-modern-algebraic-geometry-foundations",
+   "name": "Schemes and modern algebraic geometry foundations",
+   "domain": "4. Algebra",
+   "triggers": [
+    "rebuild the objects so the blocked arguments run"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Schemes and modern algebraic geometry foundations (Grothendieck, 1960s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "rebuild the objects so the blocked arguments run",
+   "closest_skill": "invent-a-new-object",
+   "source": "Grothendieck, 1960s",
+   "science": "mathematics",
+   "discoverer": "Grothendieck",
+   "year": "1960s",
+   "skills_used": [
+    "invent-a-new-object",
+    "vary-a-sacred-assumption",
+    "unify-two-fields"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-analytic-geometry",
+   "name": "Analytic geometry",
+   "domain": "5. Geometry",
+   "triggers": [
+    "invent coordinates, geometry becomes algebra"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Analytic geometry (Descartes, 1637)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent coordinates, geometry becomes algebra",
+   "closest_skill": "invent-a-representation",
+   "source": "Descartes, 1637",
+   "science": "mathematics",
+   "discoverer": "Descartes",
+   "year": "1637",
+   "skills_used": [
+    "invent-a-representation",
+    "unify-two-fields",
+    "analogy-transfer"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-non-euclidean-geometry",
+   "name": "Non-Euclidean geometry",
+   "domain": "5. Geometry",
+   "triggers": [
+    "vary the sacred postulate"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Non-Euclidean geometry (Lobachevsky, 1829; Bolyai, 1832)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the sacred postulate",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Lobachevsky, 1829; Bolyai, 1832",
+   "science": "mathematics",
+   "discoverer": "Lobachevsky and Bolyai",
+   "year": "1829 and 1832",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-projective-duality",
+   "name": "Projective duality",
+   "domain": "5. Geometry",
+   "triggers": [
+    "swap points and lines, transfer every theorem"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Projective duality (Poncelet, 1822)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "swap points and lines, transfer every theorem",
+   "closest_skill": "analogy-transfer",
+   "source": "Poncelet, 1822",
+   "science": "mathematics",
+   "discoverer": "Poncelet",
+   "year": "1822",
+   "skills_used": [
+    "analogy-transfer",
+    "invariance-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-erlangen-program",
+   "name": "Erlangen Program",
+   "domain": "5. Geometry",
+   "triggers": [
+    "classify by what transformations leave unchanged"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Erlangen Program (Klein, 1872)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "classify by what transformations leave unchanged",
+   "closest_skill": "invariance-hunting",
+   "source": "Klein, 1872",
+   "science": "mathematics",
+   "discoverer": "Klein",
+   "year": "1872",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object",
+    "unify-two-fields"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-theorema-egregium-intrinsic-curvature",
+   "name": "Theorema Egregium, intrinsic curvature",
+   "domain": "5. Geometry",
+   "triggers": [
+    "find the quantity measurable from inside the surface"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Theorema Egregium, intrinsic curvature (Gauss, 1827)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the quantity measurable from inside the surface",
+   "closest_skill": "invariance-hunting",
+   "source": "Gauss, 1827",
+   "science": "mathematics",
+   "discoverer": "Gauss",
+   "year": "1827",
+   "skills_used": [
+    "invariance-hunting",
+    "small-cases-pattern-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-riemannian-geometry",
+   "name": "Riemannian geometry",
+   "domain": "5. Geometry",
+   "triggers": [
+    "vary the metric assumption, invent the general space"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Riemannian geometry (Riemann, 1854)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the metric assumption, invent the general space",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Riemann, 1854",
+   "science": "mathematics",
+   "discoverer": "Riemann",
+   "year": "1854",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object",
+    "invent-a-representation"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-sylvester-gallai-theorem",
+   "name": "Sylvester-Gallai theorem",
+   "domain": "5. Geometry",
+   "triggers": [
+    "play the smallest distance pair"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Sylvester-Gallai theorem (Sylvester, 1893 problem; Gallai, Kelly proofs, 1940s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "play the smallest distance pair",
+   "closest_skill": "extremal-play",
+   "source": "Sylvester, 1893 problem; Gallai, Kelly proofs, 1940s",
+   "science": "mathematics",
+   "discoverer": "Sylvester, Gallai and Kelly",
+   "year": "1893 and 1940s",
+   "skills_used": [
+    "extremal-play",
+    "invariance-hunting",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-fractal-geometry-and-hausdorff-dimension",
+   "name": "Fractal geometry and Hausdorff dimension",
+   "domain": "5. Geometry",
+   "triggers": [
+    "invent an object for dimensions between integers"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Fractal geometry and Hausdorff dimension (Hausdorff, 1918; Mandelbrot, 1975)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent an object for dimensions between integers",
+   "closest_skill": "invent-a-new-object",
+   "source": "Hausdorff, 1918; Mandelbrot, 1975",
+   "science": "mathematics",
+   "discoverer": "Hausdorff and Mandelbrot",
+   "year": "1918 and 1975",
+   "skills_used": [
+    "invent-a-new-object",
+    "anomaly-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-calculus-independently-twice",
+   "name": "Calculus, independently twice",
+   "domain": "6. Analysis",
+   "triggers": [
+    "invent notation for change, Leibniz's version made it computable"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Calculus, independently twice (Newton, 1665 to 1666; Leibniz, 1675)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent notation for change, Leibniz's version made it computable",
+   "closest_skill": "invent-a-representation",
+   "source": "Newton, 1665 to 1666; Leibniz, 1675",
+   "science": "mathematics",
+   "discoverer": "Newton and Leibniz",
+   "year": "1665 to 1675",
+   "skills_used": [
+    "invent-a-representation",
+    "unify-two-fields",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-basel-problem-sum-of-inverse-squares",
+   "name": "Basel problem, sum of inverse squares",
+   "domain": "6. Analysis",
+   "triggers": [
+    "compute numerically, recognize pi squared over 6"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Basel problem, sum of inverse squares (Euler, 1734)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "compute numerically, recognize pi squared over 6",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Euler, 1734",
+   "science": "mathematics",
+   "discoverer": "Euler",
+   "year": "1734",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "anomaly-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-rigorous-limits-epsilon-and-delta",
+   "name": "Rigorous limits, epsilon and delta",
+   "domain": "6. Analysis",
+   "triggers": [
+    "define the object the intuition was using"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Rigorous limits, epsilon and delta (Cauchy, 1821; Weierstrass, 1860s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "define the object the intuition was using",
+   "closest_skill": "invent-a-new-object",
+   "source": "Cauchy, 1821; Weierstrass, 1860s",
+   "science": "mathematics",
+   "discoverer": "Cauchy and Weierstrass",
+   "year": "1821 and 1860s",
+   "skills_used": [
+    "invent-a-new-object",
+    "anomaly-hunting",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-fourier-series",
+   "name": "Fourier series",
+   "domain": "6. Analysis",
+   "triggers": [
+    "represent any function as a sum of waves"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Fourier series (Fourier, 1822)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "represent any function as a sum of waves",
+   "closest_skill": "invent-a-representation",
+   "source": "Fourier, 1822",
+   "science": "mathematics",
+   "discoverer": "Fourier",
+   "year": "1822",
+   "skills_used": [
+    "invent-a-representation",
+    "vary-a-sacred-assumption",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-continuous-nowhere-differentiable-function",
+   "name": "Continuous nowhere differentiable function",
+   "domain": "6. Analysis",
+   "triggers": [
+    "build the object intuition said could not exist"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Continuous nowhere differentiable function (Weierstrass, 1872)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the object intuition said could not exist",
+   "closest_skill": "anomaly-hunting",
+   "source": "Weierstrass, 1872",
+   "science": "mathematics",
+   "discoverer": "Weierstrass",
+   "year": "1872",
+   "skills_used": [
+    "anomaly-hunting",
+    "invent-a-new-object",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-lebesgue-integration",
+   "name": "Lebesgue integration",
+   "domain": "6. Analysis",
+   "triggers": [
+    "invent the object that repairs Riemann integration's failures"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Lebesgue integration (Lebesgue, 1902)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the object that repairs Riemann integration's failures",
+   "closest_skill": "invent-a-new-object",
+   "source": "Lebesgue, 1902",
+   "science": "mathematics",
+   "discoverer": "Lebesgue",
+   "year": "1902",
+   "skills_used": [
+    "invent-a-new-object",
+    "anomaly-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-functional-analysis-functions-as-points",
+   "name": "Functional analysis: functions as points",
+   "domain": "6. Analysis",
+   "triggers": [
+    "transfer geometry into function spaces"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Functional analysis: functions as points (Banach, 1922; Hilbert, earlier)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer geometry into function spaces",
+   "closest_skill": "analogy-transfer",
+   "source": "Banach, 1922; Hilbert, earlier",
+   "science": "mathematics",
+   "discoverer": "Banach and Hilbert",
+   "year": "1922 and earlier",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-new-object",
+    "invariance-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-distributions",
+   "name": "Distributions",
+   "domain": "6. Analysis",
+   "triggers": [
+    "invent the object physics was already using"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Distributions (Schwartz, 1945)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the object physics was already using",
+   "closest_skill": "invent-a-new-object",
+   "source": "Schwartz, 1945",
+   "science": "mathematics",
+   "discoverer": "Schwartz",
+   "year": "1945",
+   "skills_used": [
+    "invent-a-new-object",
+    "anomaly-hunting",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-fixed-point-theorems",
+   "name": "Fixed point theorems",
+   "domain": "6. Analysis",
+   "triggers": [
+    "find what a transformation must leave still"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Fixed point theorems (Brouwer, 1911; Banach, 1922)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find what a transformation must leave still",
+   "closest_skill": "invariance-hunting",
+   "source": "Brouwer, 1911; Banach, 1922",
+   "science": "mathematics",
+   "discoverer": "Brouwer and Banach",
+   "year": "1911 and 1922",
+   "skills_used": [
+    "invariance-hunting",
+    "analogy-transfer",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-euler-characteristic",
+   "name": "Euler characteristic",
+   "domain": "7. Topology",
+   "triggers": [
+    "hunt the count that deformation cannot change"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Euler characteristic (Euler, 1758)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "hunt the count that deformation cannot change",
+   "closest_skill": "invariance-hunting",
+   "source": "Euler, 1758",
+   "science": "mathematics",
+   "discoverer": "Euler",
+   "year": "1758",
+   "skills_used": [
+    "invariance-hunting",
+    "small-cases-pattern-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-konigsberg-bridges-graph-theory-begins",
+   "name": "Konigsberg bridges, graph theory begins",
+   "domain": "7. Topology",
+   "triggers": [
+    "strip a problem to its structure and redraw it"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Konigsberg bridges, graph theory begins (Euler, 1736)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "strip a problem to its structure and redraw it",
+   "closest_skill": "invent-a-representation",
+   "source": "Euler, 1736",
+   "science": "mathematics",
+   "discoverer": "Euler",
+   "year": "1736",
+   "skills_used": [
+    "invent-a-representation",
+    "anomaly-hunting",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-analysis-situs-algebraic-topology-founded",
+   "name": "Analysis Situs, algebraic topology founded",
+   "domain": "7. Topology",
+   "triggers": [
+    "translate shapes into algebra that can be computed"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Analysis Situs, algebraic topology founded (Poincare, 1895)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "translate shapes into algebra that can be computed",
+   "closest_skill": "unify-two-fields",
+   "source": "Poincare, 1895",
+   "science": "mathematics",
+   "discoverer": "Poincare",
+   "year": "1895",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-brouwer-s-fixed-point-and-degree-theory",
+   "name": "Brouwer's fixed point and degree theory",
+   "domain": "7. Topology",
+   "triggers": [
+    "extremal and invariance arguments on continuous maps"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Brouwer's fixed point and degree theory (Brouwer, 1911)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "extremal and invariance arguments on continuous maps",
+   "closest_skill": "invariance-hunting",
+   "source": "Brouwer, 1911",
+   "science": "mathematics",
+   "discoverer": "Brouwer",
+   "year": "1911",
+   "skills_used": [
+    "invariance-hunting",
+    "extremal-play",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-homology-and-cohomology-theories",
+   "name": "Homology and cohomology theories",
+   "domain": "7. Topology",
+   "triggers": [
+    "state the laws the invariant must obey, then build to the laws"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Homology and cohomology theories (Eilenberg and Steenrod, 1945 axiomatization)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "state the laws the invariant must obey, then build to the laws",
+   "closest_skill": "invariance-hunting",
+   "source": "Eilenberg and Steenrod, 1945 axiomatization",
+   "science": "mathematics",
+   "discoverer": "Eilenberg and Steenrod",
+   "year": "1945",
+   "skills_used": [
+    "invariance-hunting",
+    "vary-a-sacred-assumption",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-poincare-conjecture-proved-by-ricci-flow",
+   "name": "Poincare conjecture proved by Ricci flow",
+   "domain": "7. Topology",
+   "triggers": [
+    "let the object flow to its extreme, canonical form"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Poincare conjecture proved by Ricci flow (Perelman, 2002 to 2003)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "let the object flow to its extreme, canonical form",
+   "closest_skill": "extremal-play",
+   "source": "Perelman, 2002 to 2003",
+   "science": "mathematics",
+   "discoverer": "Perelman",
+   "year": "2002 to 2003",
+   "skills_used": [
+    "extremal-play",
+    "analogy-transfer",
+    "invariance-hunting"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-handshaking-lemma",
+   "name": "Handshaking lemma",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "count the same pairs from both ends"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Handshaking lemma (Euler, 1736)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "count the same pairs from both ends",
+   "closest_skill": "double counting is queued as its own skill, closest full is invariance-hunting",
+   "source": "Euler, 1736",
+   "science": "mathematics",
+   "discoverer": "Euler",
+   "year": "1736",
+   "skills_used": [
+    "invariance-hunting",
+    "small-cases-pattern-hunting",
+    "invent-a-representation"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-partition-identities-by-generating-functions",
+   "name": "Partition identities by generating functions",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "encode the whole count in one product"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Partition identities by generating functions (Euler, 1748)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "encode the whole count in one product",
+   "closest_skill": "invent-a-representation",
+   "source": "Euler, 1748",
+   "science": "mathematics",
+   "discoverer": "Euler",
+   "year": "1748",
+   "skills_used": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-pigeonhole-principle-as-an-existence-engine",
+   "name": "Pigeonhole principle as an existence engine",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "worst case forces a collision"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Pigeonhole principle as an existence engine (Dirichlet, 1834)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "worst case forces a collision",
+   "closest_skill": "extremal-play",
+   "source": "Dirichlet, 1834",
+   "science": "mathematics",
+   "discoverer": "Dirichlet",
+   "year": "1834",
+   "skills_used": [
+    "extremal-play",
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-ramsey-theory",
+   "name": "Ramsey theory",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "in the extreme of size, order is unavoidable"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Ramsey theory (Ramsey, 1930)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "in the extreme of size, order is unavoidable",
+   "closest_skill": "extremal-play",
+   "source": "Ramsey, 1930",
+   "science": "mathematics",
+   "discoverer": "Ramsey",
+   "year": "1930",
+   "skills_used": [
+    "extremal-play",
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-probabilistic-method",
+   "name": "Probabilistic method",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "show a random object works, so one exists"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Probabilistic method (Erdos, 1947)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "show a random object works, so one exists",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Erdos, 1947",
+   "science": "mathematics",
+   "discoverer": "Erdos",
+   "year": "1947",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "anomaly-hunting",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-turan-s-theorem-extremal-graph-theory",
+   "name": "Turan's theorem, extremal graph theory",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "find the largest structure avoiding a pattern"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Turan's theorem, extremal graph theory (Turan, 1941)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the largest structure avoiding a pattern",
+   "closest_skill": "extremal-play",
+   "source": "Turan, 1941",
+   "science": "mathematics",
+   "discoverer": "Turan",
+   "year": "1941",
+   "skills_used": [
+    "extremal-play",
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-szemeredi-s-theorem-on-arithmetic-progressions",
+   "name": "Szemeredi's theorem on arithmetic progressions",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "split structure from randomness and hunt each"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Szemeredi's theorem on arithmetic progressions (Szemeredi, 1975)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "split structure from randomness and hunt each",
+   "closest_skill": "anomaly-hunting",
+   "source": "Szemeredi, 1975",
+   "science": "mathematics",
+   "discoverer": "Szemeredi",
+   "year": "1975",
+   "skills_used": [
+    "anomaly-hunting",
+    "small-cases-pattern-hunting",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-generatingfunctionology-systematized",
+   "name": "Generatingfunctionology systematized",
+   "domain": "8. Combinatorics",
+   "triggers": [
+    "make one representation the default tool of a field"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Generatingfunctionology systematized (Wilf, 1990)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "make one representation the default tool of a field",
+   "closest_skill": "invent-a-representation",
+   "source": "Wilf, 1990",
+   "science": "mathematics",
+   "discoverer": "Wilf",
+   "year": "1990",
+   "skills_used": [
+    "invent-a-representation",
+    "analogy-transfer",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-expectation-from-the-problem-of-points",
+   "name": "Expectation from the problem of points",
+   "domain": "9. Probability",
+   "triggers": [
+    "invent the fair-division object: expected value"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Expectation from the problem of points (Pascal and Fermat, 1654)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the fair-division object: expected value",
+   "closest_skill": "invent-a-new-object",
+   "source": "Pascal and Fermat, 1654",
+   "science": "mathematics",
+   "discoverer": "Pascal and Fermat",
+   "year": "1654",
+   "skills_used": [
+    "invent-a-new-object",
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-law-of-large-numbers",
+   "name": "Law of large numbers",
+   "domain": "9. Probability",
+   "triggers": [
+    "averages stabilize, proved from small case behavior at scale"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Law of large numbers (Bernoulli, 1713)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "averages stabilize, proved from small case behavior at scale",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Bernoulli, 1713",
+   "science": "mathematics",
+   "discoverer": "Bernoulli",
+   "year": "1713",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "extremal-play",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-central-limit-theorem",
+   "name": "Central limit theorem",
+   "domain": "9. Probability",
+   "triggers": [
+    "one shape appears at the extreme of aggregation"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Central limit theorem (de Moivre, 1738; Laplace, 1810)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "one shape appears at the extreme of aggregation",
+   "closest_skill": "extremal-play",
+   "source": "de Moivre, 1738; Laplace, 1810",
+   "science": "mathematics",
+   "discoverer": "de Moivre and Laplace",
+   "year": "1738 and 1810",
+   "skills_used": [
+    "extremal-play",
+    "small-cases-pattern-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-probability-axiomatized-as-measure",
+   "name": "Probability axiomatized as measure",
+   "domain": "9. Probability",
+   "triggers": [
+    "unify probability with measure theory"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Probability axiomatized as measure (Kolmogorov, 1933)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify probability with measure theory",
+   "closest_skill": "unify-two-fields",
+   "source": "Kolmogorov, 1933",
+   "science": "mathematics",
+   "discoverer": "Kolmogorov",
+   "year": "1933",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "invent-a-representation"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-random-graphs-and-thresholds",
+   "name": "Random graphs and thresholds",
+   "domain": "9. Probability",
+   "triggers": [
+    "play with the random object itself as the example"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Random graphs and thresholds (Erdos and Renyi, 1959 to 1960)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "play with the random object itself as the example",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Erdos and Renyi, 1959 to 1960",
+   "science": "mathematics",
+   "discoverer": "Erdos and Renyi",
+   "year": "1959 to 1960",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "invent-a-new-object",
+    "vary-a-sacred-assumption"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-martingales-as-a-general-tool",
+   "name": "Martingales as a general tool",
+   "domain": "9. Probability",
+   "triggers": [
+    "find the quantity whose expected value never changes"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Martingales as a general tool (Doob, 1940s to 1953)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the quantity whose expected value never changes",
+   "closest_skill": "invariance-hunting",
+   "source": "Doob, 1940s to 1953",
+   "science": "mathematics",
+   "discoverer": "Doob",
+   "year": "1940s to 1953",
+   "skills_used": [
+    "invariance-hunting",
+    "analogy-transfer",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-percolation-and-critical-thresholds",
+   "name": "Percolation and critical thresholds",
+   "domain": "9. Probability",
+   "triggers": [
+    "vary the parameter until behavior flips, then study the flip point"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Percolation and critical thresholds (Broadbent and Hammersley, 1957)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the parameter until behavior flips, then study the flip point",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Broadbent and Hammersley, 1957",
+   "science": "mathematics",
+   "discoverer": "Broadbent and Hammersley",
+   "year": "1957",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-computability-and-the-halting-problem",
+   "name": "Computability and the halting problem",
+   "domain": "10. Computation",
+   "triggers": [
+    "build the machine that defeats the decider"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Computability and the halting problem (Turing, 1936; Church, 1936)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the machine that defeats the decider",
+   "closest_skill": "diagonal-invention",
+   "source": "Turing, 1936; Church, 1936",
+   "science": "mathematics",
+   "discoverer": "Turing and Church",
+   "year": "1936",
+   "skills_used": [
+    "diagonal-invention",
+    "invent-a-new-object",
+    "contradiction-as-exploration"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-godel-numbering-programs-as-numbers",
+   "name": "Godel numbering, programs as numbers",
+   "domain": "10. Computation",
+   "triggers": [
+    "encode a system inside itself"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Godel numbering, programs as numbers (Godel, 1931)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "encode a system inside itself",
+   "closest_skill": "invent-a-representation",
+   "source": "Godel, 1931",
+   "science": "mathematics",
+   "discoverer": "Godel",
+   "year": "1931",
+   "skills_used": [
+    "invent-a-representation",
+    "diagonal-invention",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-information-theory",
+   "name": "Information theory",
+   "domain": "10. Computation",
+   "triggers": [
+    "unify communication with probability through entropy"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Information theory (Shannon, 1948)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify communication with probability through entropy",
+   "closest_skill": "unify-two-fields",
+   "source": "Shannon, 1948",
+   "science": "mathematics",
+   "discoverer": "Shannon",
+   "year": "1948",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "invent-a-new-object"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-complexity-classes-and-np-completeness",
+   "name": "Complexity classes and NP-completeness",
+   "domain": "10. Computation",
+   "triggers": [
+    "transfer hardness between problems by reduction"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Complexity classes and NP-completeness (Cook, 1971; Karp, 1972)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer hardness between problems by reduction",
+   "closest_skill": "analogy-transfer",
+   "source": "Cook, 1971; Karp, 1972",
+   "science": "mathematics",
+   "discoverer": "Cook and Karp",
+   "year": "1971 and 1972",
+   "skills_used": [
+    "analogy-transfer",
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-public-key-cryptography",
+   "name": "Public key cryptography",
+   "domain": "10. Computation",
+   "triggers": [
+    "invent an object easy one way, hard back"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Public key cryptography (Diffie and Hellman, 1976; RSA, 1977)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent an object easy one way, hard back",
+   "closest_skill": "invent-a-new-object",
+   "source": "Diffie and Hellman, 1976; RSA, 1977",
+   "science": "mathematics",
+   "discoverer": "Diffie, Hellman and RSA",
+   "year": "1976 and 1977",
+   "skills_used": [
+    "invent-a-new-object",
+    "thought-experiment",
+    "analogy-transfer"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-zero-knowledge-proofs",
+   "name": "Zero knowledge proofs",
+   "domain": "10. Computation",
+   "triggers": [
+    "thought experiment about what a verifier learns"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Zero knowledge proofs (Goldwasser, Micali, Rackoff, 1985)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "thought experiment about what a verifier learns",
+   "closest_skill": "thought-experiment",
+   "source": "Goldwasser, Micali, Rackoff, 1985",
+   "science": "mathematics",
+   "discoverer": "Goldwasser, Micali and Rackoff",
+   "year": "1985",
+   "skills_used": [
+    "thought-experiment",
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-quantum-factoring",
+   "name": "Quantum factoring",
+   "domain": "10. Computation",
+   "triggers": [
+    "transfer factoring into period finding in a new representation"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Quantum factoring (Shor, 1994)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer factoring into period finding in a new representation",
+   "closest_skill": "invent-a-representation",
+   "source": "Shor, 1994",
+   "science": "mathematics",
+   "discoverer": "Shor",
+   "year": "1994",
+   "skills_used": [
+    "invent-a-representation",
+    "analogy-transfer",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-analytic-number-theory-zeta-function-and-prime-distribution",
+   "name": "Analytic number theory: zeta function and prime distribution",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "unify analysis with arithmetic"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Analytic number theory: zeta function and prime distribution (Riemann, 1859; Hadamard, 1896)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify analysis with arithmetic",
+   "closest_skill": "unify-two-fields",
+   "source": "Riemann, 1859; Hadamard, 1896",
+   "science": "mathematics",
+   "discoverer": "Riemann and Hadamard",
+   "year": "1859 and 1896",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "extremal-play"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-algebraic-geometry-schemes-unite-number-theory-and-geometry",
+   "name": "Algebraic geometry: schemes unite number theory and geometry",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "invent the shared object both fields needed"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Algebraic geometry: schemes unite number theory and geometry (Grothendieck, 1960s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the shared object both fields needed",
+   "closest_skill": "unify-two-fields",
+   "source": "Grothendieck, 1960s",
+   "science": "mathematics",
+   "discoverer": "Grothendieck",
+   "year": "1960s",
+   "skills_used": [
+    "unify-two-fields",
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-algebraic-topology-homology-unites-geometry-with-algebra",
+   "name": "Algebraic topology: homology unites geometry with algebra",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "translate shape into algebra"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Algebraic topology: homology unites geometry with algebra (Poincare, 1895; Eilenberg and Steenrod, 1945)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "translate shape into algebra",
+   "closest_skill": "unify-two-fields",
+   "source": "Poincare, 1895; Eilenberg and Steenrod, 1945",
+   "science": "mathematics",
+   "discoverer": "Poincare, Eilenberg and Steenrod",
+   "year": "1895 and 1945",
+   "skills_used": [
+    "unify-two-fields",
+    "analogy-transfer",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-geometric-group-theory-groups-studied-as-spaces",
+   "name": "Geometric group theory: groups studied as spaces",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "transfer geometry wholesale into algebra"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Geometric group theory: groups studied as spaces (Gromov, 1980s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer geometry wholesale into algebra",
+   "closest_skill": "analogy-transfer",
+   "source": "Gromov, 1980s",
+   "science": "mathematics",
+   "discoverer": "Gromov",
+   "year": "1980s",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-langlands-program-a-dictionary-between-number-theory-and-har",
+   "name": "Langlands program: a dictionary between number theory and harmonic analysis",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "build the dictionary and conjecture the translations"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Langlands program: a dictionary between number theory and harmonic analysis (Langlands, 1967 letter)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the dictionary and conjecture the translations",
+   "closest_skill": "analogy-transfer",
+   "source": "Langlands, 1967 letter",
+   "science": "mathematics",
+   "discoverer": "Langlands",
+   "year": "1967",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-new-object",
+    "unify-two-fields"
+   ],
+   "multi_fit": true,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-mirror-symmetry-string-physics-predicts-enumerative-geometry",
+   "name": "Mirror symmetry: string physics predicts enumerative geometry",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "transfer a computation across an unexpected duality"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Mirror symmetry: string physics predicts enumerative geometry (Candelas et al., 1991)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer a computation across an unexpected duality",
+   "closest_skill": "analogy-transfer",
+   "source": "Candelas et al., 1991",
+   "science": "mathematics",
+   "discoverer": "Candelas and collaborators",
+   "year": "1991",
+   "skills_used": [
+    "analogy-transfer",
+    "anomaly-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-tropical-geometry-algebra-over-a-semifield-shadows-classical",
+   "name": "Tropical geometry: algebra over a semifield shadows classical geometry",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "vary the arithmetic itself, keep the structure"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Tropical geometry: algebra over a semifield shadows classical geometry (Viro, 1980s; Mikhalkin, 2000s)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the arithmetic itself, keep the structure",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Viro, 1980s; Mikhalkin, 2000s",
+   "science": "mathematics",
+   "discoverer": "Viro and Mikhalkin",
+   "year": "1980s and 2000s",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-representation",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-probabilistic-combinatorics-randomness-as-a-proof-and-object",
+   "name": "Probabilistic combinatorics: randomness as a proof and object source",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "treat the random object as the canonical example"
+   ],
+   "stuck_state": "Breakthrough not yet a full skill: Probabilistic combinatorics: randomness as a proof and object source (Erdos, 1947 onward)",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "treat the random object as the canonical example",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Erdos, 1947 onward",
+   "science": "mathematics",
+   "discoverer": "Erdos",
+   "year": "1947 onward",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "extremal-play",
+    "analogy-transfer"
+   ],
+   "multi_fit": false,
+   "ledger": "DISCOVERIES.md"
+  },
+  {
+   "id": "cov-physics-area-mechanics",
+   "name": "Physics foundational area: Mechanics",
+   "domain": "Mechanics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Mechanics (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "unify-two-fields",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-electromagnetism",
+   "name": "Physics foundational area: Electromagnetism",
+   "domain": "Electromagnetism",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Electromagnetism (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "unify-two-fields",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-thermodynamics-and-statistical-mechanics",
+   "name": "Physics foundational area: Thermodynamics and statistical mechanics",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Thermodynamics and statistical mechanics (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invariance-hunting",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-relativity",
+   "name": "Physics foundational area: Relativity",
+   "domain": "Relativity",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Relativity (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-quantum-mechanics",
+   "name": "Physics foundational area: Quantum mechanics",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Quantum mechanics (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-representation",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-quantum-field-theory",
+   "name": "Physics foundational area: Quantum field theory",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Quantum field theory (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-particle-physics",
+   "name": "Physics foundational area: Particle physics",
+   "domain": "Particle physics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Particle physics (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-new-object",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-cosmology",
+   "name": "Physics foundational area: Cosmology",
+   "domain": "Cosmology",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Cosmology (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-physics-area-condensed-matter",
+   "name": "Physics foundational area: Condensed matter",
+   "domain": "Condensed matter",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Condensed matter (physics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/physics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invariance-hunting",
+   "source": "sciences/physics.md starter outline",
+   "science": "physics"
+  },
+  {
+   "id": "cov-astrophysics-area-celestial-mechanics-and-gravitation",
+   "name": "Astrophysics foundational area: Celestial mechanics and gravitation",
+   "domain": "Celestial mechanics and gravitation",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Celestial mechanics and gravitation (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-radiation-spectroscopy-and-classification",
+   "name": "Astrophysics foundational area: Radiation, spectroscopy, and classification",
+   "domain": "Radiation, spectroscopy, and classification",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Radiation, spectroscopy, and classification (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-representation",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-stellar-structure-and-evolution",
+   "name": "Astrophysics foundational area: Stellar structure and evolution",
+   "domain": "Stellar structure and evolution",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Stellar structure and evolution (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "analogy-transfer",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-galaxies-and-the-large-scale-universe",
+   "name": "Astrophysics foundational area: Galaxies and the large-scale universe",
+   "domain": "Galaxies and the large-scale universe",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Galaxies and the large-scale universe (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-cosmic-expansion-and-large-scale-structure",
+   "name": "Astrophysics foundational area: Cosmic expansion and large-scale structure",
+   "domain": "Cosmic expansion and large-scale structure",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Cosmic expansion and large-scale structure (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-compact-objects-and-high-energy-astrophysics",
+   "name": "Astrophysics foundational area: Compact objects and high-energy astrophysics",
+   "domain": "Compact objects and high-energy astrophysics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Compact objects and high-energy astrophysics (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-astrophysics-area-planetary-systems-and-exoplanets",
+   "name": "Astrophysics foundational area: Planetary systems and exoplanets",
+   "domain": "Planetary systems and exoplanets",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Planetary systems and exoplanets (astrophysics). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/astrophysics.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/astrophysics.md starter outline",
+   "science": "astrophysics"
+  },
+  {
+   "id": "cov-chemistry-area-atomic-theory-and-the-elements",
+   "name": "Chemistry foundational area: Atomic theory and the elements",
+   "domain": "Atomic theory and the elements",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Atomic theory and the elements (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-chemical-bonding-and-structure",
+   "name": "Chemistry foundational area: Chemical bonding and structure",
+   "domain": "Chemical bonding and structure",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Chemical bonding and structure (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-new-object",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-thermodynamics-of-reactions-and-equilibrium",
+   "name": "Chemistry foundational area: Thermodynamics of reactions and equilibrium",
+   "domain": "Thermodynamics of reactions and equilibrium",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Thermodynamics of reactions and equilibrium (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invariance-hunting",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-kinetics-and-mechanisms",
+   "name": "Chemistry foundational area: Kinetics and mechanisms",
+   "domain": "Kinetics and mechanisms",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Kinetics and mechanisms (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "extremal-play",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-acids-bases-and-electrochemistry",
+   "name": "Chemistry foundational area: Acids, bases, and electrochemistry",
+   "domain": "Acids, bases, and electrochemistry",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Acids, bases, and electrochemistry (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-representation",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-organic-synthesis-and-polymers",
+   "name": "Chemistry foundational area: Organic synthesis and polymers",
+   "domain": "Organic synthesis and polymers",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Organic synthesis and polymers (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-chemistry-area-quantum-chemistry-and-spectroscopy",
+   "name": "Chemistry foundational area: Quantum chemistry and spectroscopy",
+   "domain": "Quantum chemistry and spectroscopy",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Quantum chemistry and spectroscopy (chemistry). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/chemistry.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invariance-hunting",
+   "source": "sciences/chemistry.md starter outline",
+   "science": "chemistry"
+  },
+  {
+   "id": "cov-biology-area-cell-theory",
+   "name": "Biology foundational area: Cell theory",
+   "domain": "Cell theory",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Cell theory (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-representation",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-evolution",
+   "name": "Biology foundational area: Evolution",
+   "domain": "Evolution",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Evolution (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "analogy-transfer",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-heredity-and-genetics",
+   "name": "Biology foundational area: Heredity and genetics",
+   "domain": "Heredity and genetics",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Heredity and genetics (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-microbiology-and-germ-theory",
+   "name": "Biology foundational area: Microbiology and germ theory",
+   "domain": "Microbiology and germ theory",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Microbiology and germ theory (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "anomaly-hunting",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-molecular-biology",
+   "name": "Biology foundational area: Molecular biology",
+   "domain": "Molecular biology",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Molecular biology (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-new-object",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-physiology-and-homeostasis",
+   "name": "Biology foundational area: Physiology and homeostasis",
+   "domain": "Physiology and homeostasis",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Physiology and homeostasis (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invariance-hunting",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-biology-area-ecology-and-ecosystems",
+   "name": "Biology foundational area: Ecology and ecosystems",
+   "domain": "Ecology and ecosystems",
+   "triggers": [
+    "foundational area scaffolded, breakthroughs listed in starter file, mapping not yet done"
+   ],
+   "stuck_state": "Area not yet mapped: Ecology and ecosystems (biology). Breakthroughs are listed in the starter file and wait for move mapping per ADDING-A-SCIENCE.md",
+   "output_type": "coverage placeholder",
+   "file": "sciences/biology.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "not yet mapped",
+   "closest_skill": "invent-a-representation",
+   "source": "sciences/biology.md starter outline",
+   "science": "biology"
+  },
+  {
+   "id": "cov-laws-of-motion-and-universal-gravitation-unify-earth-and-sky",
+   "name": "Laws of motion and universal gravitation unify earth and sky",
+   "domain": "Mechanics and classical field theory",
+   "triggers": [
+    "unify two domains under one law"
+   ],
+   "stuck_state": "Mapped to an existing skill: Laws of motion and universal gravitation unify earth and sky (Newton, 1687) is an instance of unify-two-fields",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify two domains under one law",
+   "closest_skill": "unify-two-fields",
+   "source": "Newton, 1687",
+   "science": "physics",
+   "discoverer": "Newton",
+   "year": "1687",
+   "skills_used": [
+    "unify-two-fields",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-least-action-principle",
+   "name": "Least action principle",
+   "domain": "Mechanics and classical field theory",
+   "triggers": [
+    "find the one quantity nature extremizes, and rebuild the laws from it"
+   ],
+   "stuck_state": "Mapped to an existing skill: Least action principle (Maupertuis, Euler and Lagrange, 1744 to 1750s) is an instance of extremal-play",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the one quantity nature extremizes, and rebuild the laws from it",
+   "closest_skill": "extremal-play",
+   "source": "Maupertuis, Euler and Lagrange, 1744 to 1750s",
+   "science": "physics",
+   "discoverer": "Maupertuis, Euler and Lagrange",
+   "year": "1744 to 1750s",
+   "skills_used": [
+    "extremal-play",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-lagrangian-and-hamiltonian-reformulations",
+   "name": "Lagrangian and Hamiltonian reformulations",
+   "domain": "Mechanics and classical field theory",
+   "triggers": [
+    "change the representation until the structure shows"
+   ],
+   "stuck_state": "Mapped to an existing skill: Lagrangian and Hamiltonian reformulations (Lagrange and Hamilton, 1788 and 1834) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "change the representation until the structure shows",
+   "closest_skill": "invent-a-representation",
+   "source": "Lagrange and Hamilton, 1788 and 1834",
+   "science": "physics",
+   "discoverer": "Lagrange and Hamilton",
+   "year": "1788 and 1834",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-noethers-theorem-every-continuous-symmetry-gives-a-conserved-quantity",
+   "name": "Noether's theorem: every continuous symmetry gives a conserved quantity",
+   "domain": "Mechanics and classical field theory",
+   "triggers": [
+    "hunt what a transformation leaves unchanged, at the level of the action"
+   ],
+   "stuck_state": "Mapped to an existing skill: Noether's theorem: every continuous symmetry gives a conserved quantity (Noether, 1918) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "hunt what a transformation leaves unchanged, at the level of the action",
+   "closest_skill": "invariance-hunting",
+   "source": "Noether, 1918",
+   "science": "physics",
+   "discoverer": "Noether",
+   "year": "1918",
+   "skills_used": [
+    "invariance-hunting",
+    "unify-two-fields"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-klein-gordon-equation-the-first-relativistic-field-equation",
+   "name": "Klein-Gordon equation, the first relativistic field equation",
+   "domain": "Mechanics and classical field theory",
+   "triggers": [
+    "transfer the wave equation onto relativistic energy"
+   ],
+   "stuck_state": "Mapped to an existing skill: Klein-Gordon equation, the first relativistic field equation (Klein and Gordon, 1926) is an instance of analogy-transfer",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer the wave equation onto relativistic energy",
+   "closest_skill": "analogy-transfer",
+   "source": "Klein and Gordon, 1926",
+   "science": "physics",
+   "discoverer": "Klein and Gordon",
+   "year": "1926",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-electric-and-magnetic-fields-as-one-field",
+   "name": "Electric and magnetic fields as one field",
+   "domain": "Electromagnetism and gauge invariance",
+   "triggers": [
+    "unify two fields into one object with one set of equations"
+   ],
+   "stuck_state": "Mapped to an existing skill: Electric and magnetic fields as one field (Maxwell, 1865) is an instance of unify-two-fields",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify two fields into one object with one set of equations",
+   "closest_skill": "unify-two-fields",
+   "source": "Maxwell, 1865",
+   "science": "physics",
+   "discoverer": "Maxwell",
+   "year": "1865",
+   "skills_used": [
+    "unify-two-fields",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-displacement-current-added-so-that-charge-conservation-holds",
+   "name": "Displacement current added so that charge conservation holds",
+   "domain": "Electromagnetism and gauge invariance",
+   "triggers": [
+    "add the term the invariant requires"
+   ],
+   "stuck_state": "Mapped to an existing skill: Displacement current added so that charge conservation holds (Maxwell, 1861 to 1865) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "add the term the invariant requires",
+   "closest_skill": "invariance-hunting",
+   "source": "Maxwell, 1861 to 1865",
+   "science": "physics",
+   "discoverer": "Maxwell",
+   "year": "1861 to 1865",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-gauge-invariance-identified-as-the-organizing-symmetry-of-a-field-theo",
+   "name": "Gauge invariance identified as the organizing symmetry of a field theory",
+   "domain": "Electromagnetism and gauge invariance",
+   "triggers": [
+    "demand the theory stay unchanged under a local change, and let that demand force a new field into existence"
+   ],
+   "stuck_state": "Mapped to an existing skill: Gauge invariance identified as the organizing symmetry of a field theory (Weyl, 1918 and 1929) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "demand the theory stay unchanged under a local change, and let that demand force a new field into existence",
+   "closest_skill": "invariance-hunting",
+   "source": "Weyl, 1918 and 1929",
+   "science": "physics",
+   "discoverer": "Weyl",
+   "year": "1918 and 1929",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-aharonov-bohm-effect-the-potential-itself-is-physical",
+   "name": "Aharonov-Bohm effect: the potential itself is physical",
+   "domain": "Electromagnetism and gauge invariance",
+   "triggers": [
+    "vary the sacred assumption that only the field strengths are real"
+   ],
+   "stuck_state": "Mapped to an existing skill: Aharonov-Bohm effect: the potential itself is physical (Aharonov and Bohm, 1959) is an instance of vary-a-sacred-assumption",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the sacred assumption that only the field strengths are real",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Aharonov and Bohm, 1959",
+   "science": "physics",
+   "discoverer": "Aharonov and Bohm",
+   "year": "1959",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-entropy-and-the-second-law",
+   "name": "Entropy and the second law",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "find the quantity that can only move one way, and name it"
+   ],
+   "stuck_state": "Mapped to an existing skill: Entropy and the second law (Carnot and Clausius, 1824 and 1850 to 1865) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the quantity that can only move one way, and name it",
+   "closest_skill": "invent-a-new-object",
+   "source": "Carnot and Clausius, 1824 and 1850 to 1865",
+   "science": "physics",
+   "discoverer": "Carnot and Clausius",
+   "year": "1824 and 1850 to 1865",
+   "skills_used": [
+    "invent-a-new-object",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-statistical-explanation-of-entropy",
+   "name": "Statistical explanation of entropy",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "count the microstates behind a macrostate, and let the count define the quantity"
+   ],
+   "stuck_state": "Mapped to an existing skill: Statistical explanation of entropy (Boltzmann, 1872 to 1877) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "count the microstates behind a macrostate, and let the count define the quantity",
+   "closest_skill": "invent-a-new-object",
+   "source": "Boltzmann, 1872 to 1877",
+   "science": "physics",
+   "discoverer": "Boltzmann",
+   "year": "1872 to 1877",
+   "skills_used": [
+    "invent-a-new-object",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-gibbs-ensembles",
+   "name": "Gibbs ensembles",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "replace one system by an imagined ensemble of copies, and compute on the ensemble"
+   ],
+   "stuck_state": "Mapped to an existing skill: Gibbs ensembles (Gibbs, 1902) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "replace one system by an imagined ensemble of copies, and compute on the ensemble",
+   "closest_skill": "invent-a-representation",
+   "source": "Gibbs, 1902",
+   "science": "physics",
+   "discoverer": "Gibbs",
+   "year": "1902",
+   "skills_used": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-landau-theory-of-phase-transitions-the-order-parameter",
+   "name": "Landau theory of phase transitions: the order parameter",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "invent the one quantity whose value marks which phase the system is in"
+   ],
+   "stuck_state": "Mapped to an existing skill: Landau theory of phase transitions: the order parameter (Landau, 1937) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the one quantity whose value marks which phase the system is in",
+   "closest_skill": "invent-a-representation",
+   "source": "Landau, 1937",
+   "science": "physics",
+   "discoverer": "Landau",
+   "year": "1937",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-exact-solution-of-the-two-dimensional-ising-model",
+   "name": "Exact solution of the two-dimensional Ising model",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "solve the simplest case that still shows the transition, by transferring it to an algebra problem"
+   ],
+   "stuck_state": "Mapped to an existing skill: Exact solution of the two-dimensional Ising model (Onsager, 1944) is an instance of analogy-transfer",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "solve the simplest case that still shows the transition, by transferring it to an algebra problem",
+   "closest_skill": "analogy-transfer",
+   "source": "Onsager, 1944",
+   "science": "physics",
+   "discoverer": "Onsager",
+   "year": "1944",
+   "skills_used": [
+    "analogy-transfer",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-block-spins-group-sites-and-rescale",
+   "name": "Block spins: group sites and rescale",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "invent a representation where a block of the system acts as one site"
+   ],
+   "stuck_state": "Mapped to an existing skill: Block spins: group sites and rescale (Kadanoff, 1966) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a representation where a block of the system acts as one site",
+   "closest_skill": "invent-a-representation",
+   "source": "Kadanoff, 1966",
+   "science": "physics",
+   "discoverer": "Kadanoff",
+   "year": "1966",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-renormalization-group-explains-universality",
+   "name": "Renormalization group explains universality",
+   "domain": "Thermodynamics and statistical mechanics",
+   "triggers": [
+    "coarse-grain, rescale, and follow the flow of the couplings to its fixed points"
+   ],
+   "stuck_state": "Many scales coupled at once, and different systems sharing exponents with no shared mechanism",
+   "output_type": "see closest skill",
+   "file": "skills/renormalization-group-flow.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "coarse-grain, rescale, and follow the flow of the couplings to its fixed points",
+   "closest_skill": "renormalization-group-flow",
+   "source": "Wilson, 1971",
+   "science": "physics",
+   "discoverer": "Wilson",
+   "year": "1971",
+   "skills_used": [
+    "renormalization-group-flow",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "prerequisites": [
+    "invent-a-representation",
+    "invariance-hunting",
+    "small-cases-pattern-hunting"
+   ]
+  },
+  {
+   "id": "cov-special-relativity-from-two-postulates",
+   "name": "Special relativity from two postulates",
+   "domain": "Relativity",
+   "triggers": [
+    "take the null result seriously and rebuild kinematics on it"
+   ],
+   "stuck_state": "Mapped to an existing skill: Special relativity from two postulates (Einstein, 1905) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "take the null result seriously and rebuild kinematics on it",
+   "closest_skill": "anomaly-hunting",
+   "source": "Einstein, 1905",
+   "science": "physics",
+   "discoverer": "Einstein",
+   "year": "1905",
+   "skills_used": [
+    "anomaly-hunting",
+    "vary-a-sacred-assumption"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-equivalence-principle-leads-to-gravity-as-geometry",
+   "name": "Equivalence principle leads to gravity as geometry",
+   "domain": "Relativity",
+   "triggers": [
+    "extend an invariance until it forces geometry"
+   ],
+   "stuck_state": "Mapped to an existing skill: Equivalence principle leads to gravity as geometry (Einstein, 1907 to 1915) is an instance of vary-a-sacred-assumption",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "extend an invariance until it forces geometry",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Einstein, 1907 to 1915",
+   "science": "physics",
+   "discoverer": "Einstein",
+   "year": "1907 to 1915",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-schwarzschild-solution-and-black-hole-geometry",
+   "name": "Schwarzschild solution and black hole geometry",
+   "domain": "Relativity",
+   "triggers": [
+    "solve the symmetric case first"
+   ],
+   "stuck_state": "Mapped to an existing skill: Schwarzschild solution and black hole geometry (Schwarzschild, 1916) is an instance of small-cases-pattern-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "solve the symmetric case first",
+   "closest_skill": "small-cases-pattern-hunting",
+   "source": "Schwarzschild, 1916",
+   "science": "physics",
+   "discoverer": "Schwarzschild",
+   "year": "1916",
+   "skills_used": [
+    "small-cases-pattern-hunting",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-kerr-solution-for-rotating-black-holes",
+   "name": "Kerr solution for rotating black holes",
+   "domain": "Relativity",
+   "triggers": [
+    "guess the symmetric form of the answer, then check it solves the equations"
+   ],
+   "stuck_state": "Mapped to an existing skill: Kerr solution for rotating black holes (Kerr, 1963) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "guess the symmetric form of the answer, then check it solves the equations",
+   "closest_skill": "invent-a-representation",
+   "source": "Kerr, 1963",
+   "science": "physics",
+   "discoverer": "Kerr",
+   "year": "1963",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-singularity-theorems-from-energy-conditions-and-trapped-surfaces",
+   "name": "Singularity theorems from energy conditions and trapped surfaces",
+   "domain": "Relativity",
+   "triggers": [
+    "assume the opposite and derive that the geometry still traps itself"
+   ],
+   "stuck_state": "Mapped to an existing skill: Singularity theorems from energy conditions and trapped surfaces (Penrose; Hawking and Penrose, 1965 and 1970) is an instance of contradiction-as-exploration",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "assume the opposite and derive that the geometry still traps itself",
+   "closest_skill": "contradiction-as-exploration",
+   "source": "Penrose; Hawking and Penrose, 1965 and 1970",
+   "science": "physics",
+   "discoverer": "Penrose; Hawking and Penrose",
+   "year": "1965 and 1970",
+   "skills_used": [
+    "contradiction-as-exploration",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-kerr-stability-problem",
+   "name": "Kerr stability problem",
+   "domain": "Relativity",
+   "triggers": [
+    "bootstrap and decay estimates"
+   ],
+   "stuck_state": "Move named, no skill file yet: Kerr stability problem (Klainerman and collaborators, 2000s onward). Closest full skill: extremal-play",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "bootstrap and decay estimates",
+   "closest_skill": "extremal-play",
+   "source": "Klainerman and collaborators, 2000s onward",
+   "science": "physics",
+   "discoverer": "Klainerman and collaborators",
+   "year": "2000s onward",
+   "skills_used": [
+    "extremal-play",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-quantization-resolves-the-blackbody-spectrum",
+   "name": "Quantization resolves the blackbody spectrum",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "vary the sacred assumption that energy is continuous"
+   ],
+   "stuck_state": "Mapped to an existing skill: Quantization resolves the blackbody spectrum (Planck, 1900) is an instance of vary-a-sacred-assumption",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "vary the sacred assumption that energy is continuous",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Planck, 1900",
+   "science": "physics",
+   "discoverer": "Planck",
+   "year": "1900",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "anomaly-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-wave-particle-duality-and-the-schrodinger-equation",
+   "name": "Wave-particle duality and the Schrodinger equation",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "change the representation from particles to waves"
+   ],
+   "stuck_state": "Mapped to an existing skill: Wave-particle duality and the Schrodinger equation (de Broglie and Schrodinger, 1924 and 1926) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "change the representation from particles to waves",
+   "closest_skill": "invent-a-representation",
+   "source": "de Broglie and Schrodinger, 1924 and 1926",
+   "science": "physics",
+   "discoverer": "de Broglie and Schrodinger",
+   "year": "1924 and 1926",
+   "skills_used": [
+    "invent-a-representation",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-uncertainty-principle",
+   "name": "Uncertainty principle",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "prove a limit from the structure of the representation itself"
+   ],
+   "stuck_state": "A trade-off every method hits, believed as a slogan but not proved from the structure of the representation",
+   "output_type": "see closest skill",
+   "file": "skills/limit-from-structure.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "prove a limit from the structure of the representation itself",
+   "closest_skill": "limit-from-structure",
+   "source": "Heisenberg, 1927",
+   "science": "physics",
+   "discoverer": "Heisenberg",
+   "year": "1927",
+   "skills_used": [
+    "limit-from-structure",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "prerequisites": [
+    "invent-a-representation",
+    "invariance-hunting",
+    "contradiction-as-exploration"
+   ]
+  },
+  {
+   "id": "cov-dirac-equation-predicts-antimatter",
+   "name": "Dirac equation predicts antimatter",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "build the representation the symmetry requires, then trust it past its intent"
+   ],
+   "stuck_state": "Mapped to an existing skill: Dirac equation predicts antimatter (Dirac, 1928) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the representation the symmetry requires, then trust it past its intent",
+   "closest_skill": "invent-a-representation",
+   "source": "Dirac, 1928",
+   "science": "physics",
+   "discoverer": "Dirac",
+   "year": "1928",
+   "skills_used": [
+    "invent-a-representation",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-hilbert-space-formalism-for-quantum-mechanics",
+   "name": "Hilbert space formalism for quantum mechanics",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "give the theory one rigorous representation, states as vectors and observables as operators"
+   ],
+   "stuck_state": "Mapped to an existing skill: Hilbert space formalism for quantum mechanics (von Neumann, 1932) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "give the theory one rigorous representation, states as vectors and observables as operators",
+   "closest_skill": "invent-a-representation",
+   "source": "von Neumann, 1932",
+   "science": "physics",
+   "discoverer": "von Neumann",
+   "year": "1932",
+   "skills_used": [
+    "invent-a-representation",
+    "unify-two-fields"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-spectral-theory-of-self-adjoint-operators-stones-theorem",
+   "name": "Spectral theory of self-adjoint operators, Stone's theorem",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "represent an operator by its spectrum, so time evolution becomes multiplication"
+   ],
+   "stuck_state": "Mapped to an existing skill: Spectral theory of self-adjoint operators, Stone's theorem (Stone and von Neumann, 1930 to 1932) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "represent an operator by its spectrum, so time evolution becomes multiplication",
+   "closest_skill": "invent-a-representation",
+   "source": "Stone and von Neumann, 1930 to 1932",
+   "science": "physics",
+   "discoverer": "Stone and von Neumann",
+   "year": "1930 to 1932",
+   "skills_used": [
+    "invent-a-representation",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-symmetry-and-group-representations-in-quantum-mechanics",
+   "name": "Symmetry and group representations in quantum mechanics",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "hunt the invariances, then let the representation theory of the symmetry group do the classifying"
+   ],
+   "stuck_state": "Mapped to an existing skill: Symmetry and group representations in quantum mechanics (Wigner, 1931) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "hunt the invariances, then let the representation theory of the symmetry group do the classifying",
+   "closest_skill": "invariance-hunting",
+   "source": "Wigner, 1931",
+   "science": "physics",
+   "discoverer": "Wigner",
+   "year": "1931",
+   "skills_used": [
+    "invariance-hunting",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-particles-classified-as-representations-of-the-poincare-group",
+   "name": "Particles classified as representations of the Poincare group",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "define a particle as an irreducible representation of the spacetime symmetry group"
+   ],
+   "stuck_state": "Mapped to an existing skill: Particles classified as representations of the Poincare group (Wigner, 1939) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "define a particle as an irreducible representation of the spacetime symmetry group",
+   "closest_skill": "invariance-hunting",
+   "source": "Wigner, 1939",
+   "science": "physics",
+   "discoverer": "Wigner",
+   "year": "1939",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-path-integrals",
+   "name": "Path integrals",
+   "domain": "Quantum mechanics",
+   "triggers": [
+    "sum over all histories as the representation of one transition"
+   ],
+   "stuck_state": "Mapped to an existing skill: Path integrals (Feynman, 1948) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "sum over all histories as the representation of one transition",
+   "closest_skill": "invent-a-representation",
+   "source": "Feynman, 1948",
+   "science": "physics",
+   "discoverer": "Feynman",
+   "year": "1948",
+   "skills_used": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-quantization-of-the-radiation-field",
+   "name": "Quantization of the radiation field",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "promote the field itself to an operator, a new kind of object"
+   ],
+   "stuck_state": "Mapped to an existing skill: Quantization of the radiation field (Dirac, 1927) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "promote the field itself to an operator, a new kind of object",
+   "closest_skill": "invent-a-new-object",
+   "source": "Dirac, 1927",
+   "science": "physics",
+   "discoverer": "Dirac",
+   "year": "1927",
+   "skills_used": [
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-feynman-diagrams",
+   "name": "Feynman diagrams",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "invent a picture language where each picture is one term of the computation"
+   ],
+   "stuck_state": "Mapped to an existing skill: Feynman diagrams (Feynman, 1948) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a picture language where each picture is one term of the computation",
+   "closest_skill": "invent-a-representation",
+   "source": "Feynman, 1948",
+   "science": "physics",
+   "discoverer": "Feynman",
+   "year": "1948",
+   "skills_used": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-renormalization-makes-qed-predictions-finite-and-accurate",
+   "name": "Renormalization makes QED predictions finite and accurate",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "subtract the divergence systematically, and let measured values fix the constants"
+   ],
+   "stuck_state": "A theory whose computations diverge term by term, with divergences that repeat and nest in structured ways",
+   "output_type": "see closest skill",
+   "file": "skills/systematic-renormalization.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "subtract the divergence systematically, and let measured values fix the constants",
+   "closest_skill": "systematic-renormalization",
+   "source": "Feynman, Schwinger, Tomonaga and Dyson, 1947 to 1949",
+   "science": "physics",
+   "discoverer": "Feynman, Schwinger, Tomonaga and Dyson",
+   "year": "1947 to 1949",
+   "skills_used": [
+    "systematic-renormalization",
+    "invent-a-representation"
+   ],
+   "multi_fit": false,
+   "prerequisites": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ]
+  },
+  {
+   "id": "cov-yang-mills-theory-proposed-local-symmetry-made-non-abelian",
+   "name": "Yang-Mills theory proposed: local symmetry made non-abelian",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "generalize a symmetry: demand local invariance under a non-commuting group, and let it force the gauge field and its self-interaction"
+   ],
+   "stuck_state": "Mapped to an existing skill: Yang-Mills theory proposed: local symmetry made non-abelian (Yang and Mills, 1954) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "generalize a symmetry: demand local invariance under a non-commuting group, and let it force the gauge field and its self-interaction",
+   "closest_skill": "invariance-hunting",
+   "source": "Yang and Mills, 1954",
+   "science": "physics",
+   "discoverer": "Yang and Mills",
+   "year": "1954",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-faddeev-popov-quantization-of-gauge-fields",
+   "name": "Faddeev-Popov quantization of gauge fields",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "invent the object, ghost fields, that makes the path integral over gauge fields countable"
+   ],
+   "stuck_state": "Mapped to an existing skill: Faddeev-Popov quantization of gauge fields (Faddeev and Popov, 1967) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the object, ghost fields, that makes the path integral over gauge fields countable",
+   "closest_skill": "invent-a-new-object",
+   "source": "Faddeev and Popov, 1967",
+   "science": "physics",
+   "discoverer": "Faddeev and Popov",
+   "year": "1967",
+   "skills_used": [
+    "invent-a-new-object",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-yang-mills-theory-proved-renormalizable-with-dimensional-regularizatio",
+   "name": "Yang-Mills theory proved renormalizable, with dimensional regularization",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "invent a representation, dimension as a variable, where the divergences can be isolated without breaking the symmetry"
+   ],
+   "stuck_state": "Mapped to an existing skill: Yang-Mills theory proved renormalizable, with dimensional regularization ('t Hooft and Veltman, 1971 to 1972) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent a representation, dimension as a variable, where the divergences can be isolated without breaking the symmetry",
+   "closest_skill": "invent-a-representation",
+   "source": "'t Hooft and Veltman, 1971 to 1972",
+   "science": "physics",
+   "discoverer": "'t Hooft and Veltman",
+   "year": "1971 to 1972",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-asymptotic-freedom-makes-qcd-calculable-at-short-distance",
+   "name": "Asymptotic freedom makes QCD calculable at short distance",
+   "domain": "Quantum field theory",
+   "triggers": [
+    "compute the running coupling and take its unexpected sign seriously: the anomaly is the discovery"
+   ],
+   "stuck_state": "Mapped to an existing skill: Asymptotic freedom makes QCD calculable at short distance (Gross, Wilczek and Politzer, 1973) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "compute the running coupling and take its unexpected sign seriously: the anomaly is the discovery",
+   "closest_skill": "anomaly-hunting",
+   "source": "Gross, Wilczek and Politzer, 1973",
+   "science": "physics",
+   "discoverer": "Gross, Wilczek and Politzer",
+   "year": "1973",
+   "skills_used": [
+    "anomaly-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-lattice-gauge-theory-wilson-loops-and-the-strong-coupling-area-law",
+   "name": "Lattice gauge theory, Wilson loops, and the strong coupling area law",
+   "domain": "Lattice gauge theory",
+   "triggers": [
+    "discretize the continuum keeping the symmetry exact, and read confinement off the loop variable in the solvable strong coupling limit"
+   ],
+   "stuck_state": "Mapped to an existing skill: Lattice gauge theory, Wilson loops, and the strong coupling area law (Wilson, 1974) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "discretize the continuum keeping the symmetry exact, and read confinement off the loop variable in the solvable strong coupling limit",
+   "closest_skill": "invent-a-representation",
+   "source": "Wilson, 1974",
+   "science": "physics",
+   "discoverer": "Wilson",
+   "year": "1974",
+   "skills_used": [
+    "invent-a-representation",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-hamiltonian-lattice-gauge-theory",
+   "name": "Hamiltonian lattice gauge theory",
+   "domain": "Lattice gauge theory",
+   "triggers": [
+    "change the representation to a Hamiltonian on the lattice, so quantum mechanics applies directly"
+   ],
+   "stuck_state": "Mapped to an existing skill: Hamiltonian lattice gauge theory (Kogut and Susskind, 1975) is an instance of invent-a-representation",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "change the representation to a Hamiltonian on the lattice, so quantum mechanics applies directly",
+   "closest_skill": "invent-a-representation",
+   "source": "Kogut and Susskind, 1975",
+   "science": "physics",
+   "discoverer": "Kogut and Susskind",
+   "year": "1975",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-monte-carlo-computation-of-lattice-gauge-theory",
+   "name": "Monte Carlo computation of lattice gauge theory",
+   "domain": "Lattice gauge theory",
+   "triggers": [
+    "transfer the sampling methods of statistical mechanics onto gauge fields"
+   ],
+   "stuck_state": "Mapped to an existing skill: Monte Carlo computation of lattice gauge theory (Creutz, 1980) is an instance of analogy-transfer",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer the sampling methods of statistical mechanics onto gauge fields",
+   "closest_skill": "analogy-transfer",
+   "source": "Creutz, 1980",
+   "science": "physics",
+   "discoverer": "Creutz",
+   "year": "1980",
+   "skills_used": [
+    "analogy-transfer",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-sobolev-spaces-weak-solutions-become-first-class-objects",
+   "name": "Sobolev spaces: weak solutions become first class objects",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "widen what counts as a solution until the variational problem has one"
+   ],
+   "stuck_state": "Mapped to an existing skill: Sobolev spaces: weak solutions become first class objects (Sobolev, 1935 to 1938) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "widen what counts as a solution until the variational problem has one",
+   "closest_skill": "invent-a-new-object",
+   "source": "Sobolev, 1935 to 1938",
+   "science": "physics",
+   "discoverer": "Sobolev",
+   "year": "1935 to 1938",
+   "skills_used": [
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-wightman-axioms-state-what-a-quantum-field-theory-is",
+   "name": "Wightman axioms state what a quantum field theory is",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "state the axioms a theory must satisfy before building one, and let the axioms define the target"
+   ],
+   "stuck_state": "Mapped to an existing skill: Wightman axioms state what a quantum field theory is (Wightman, with Garding, 1950s to 1964) is an instance of vary-a-sacred-assumption",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "state the axioms a theory must satisfy before building one, and let the axioms define the target",
+   "closest_skill": "vary-a-sacred-assumption",
+   "source": "Wightman, with Garding, 1950s to 1964",
+   "science": "physics",
+   "discoverer": "Wightman, with Garding",
+   "year": "1950s to 1964",
+   "skills_used": [
+    "vary-a-sacred-assumption",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-osterwalder-schrader-reconstruction-euclidean-data-rebuilds-the-relati",
+   "name": "Osterwalder-Schrader reconstruction: Euclidean data rebuilds the relativistic theory",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "transfer the problem to Euclidean space, where probability methods work, and prove the way back"
+   ],
+   "stuck_state": "Mapped to an existing skill: Osterwalder-Schrader reconstruction: Euclidean data rebuilds the relativistic theory (Osterwalder and Schrader, 1973 to 1975) is an instance of analogy-transfer",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "transfer the problem to Euclidean space, where probability methods work, and prove the way back",
+   "closest_skill": "analogy-transfer",
+   "source": "Osterwalder and Schrader, 1973 to 1975",
+   "science": "physics",
+   "discoverer": "Osterwalder and Schrader",
+   "year": "1973 to 1975",
+   "skills_used": [
+    "analogy-transfer",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-constructive-field-theory-interacting-theories-built-rigorously-in-two",
+   "name": "Constructive field theory: interacting theories built rigorously in two and three dimensions",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "build the theory with cutoffs in place, then remove the cutoffs under uniform estimates"
+   ],
+   "stuck_state": "The target theory exists only as a limit of cutoff versions, and every good property might depend on the cutoff",
+   "output_type": "see closest skill",
+   "file": "skills/constructive-limit.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the theory with cutoffs in place, then remove the cutoffs under uniform estimates",
+   "closest_skill": "constructive-limit",
+   "source": "Glimm and Jaffe, 1968 to 1977",
+   "science": "physics",
+   "discoverer": "Glimm and Jaffe",
+   "year": "1968 to 1977",
+   "skills_used": [
+    "constructive-limit",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false,
+   "prerequisites": [
+    "small-cases-pattern-hunting",
+    "invent-a-new-object",
+    "renormalization-group-flow"
+   ]
+  },
+  {
+   "id": "cov-existence-of-a-four-dimensional-yang-mills-theory-as-a-scaling-limit",
+   "name": "Existence of a four-dimensional Yang-Mills theory as a scaling limit",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "constructive limit existence"
+   ],
+   "stuck_state": "A limit object everyone reasons about, whose existence as a mathematical object had never been proved",
+   "output_type": "see closest skill",
+   "file": "skills/constructive-limit-existence.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "constructive limit existence",
+   "closest_skill": "constructive-limit-existence",
+   "source": "OpenAI submission, assessed by the Gross panel, 2026",
+   "science": "physics",
+   "discoverer": "OpenAI submission, assessed by the Gross panel",
+   "year": "2026",
+   "skills_used": [
+    "constructive-limit-existence",
+    "constructive-limit"
+   ],
+   "multi_fit": false,
+   "prerequisites": [
+    "constructive-limit",
+    "invent-a-new-object"
+   ]
+  },
+  {
+   "id": "cov-mass-gap-delta-greater-than-0",
+   "name": "Mass gap, Delta greater than 0",
+   "domain": "Functional analysis and PDE for fields",
+   "triggers": [
+    "target problem, not a discovery"
+   ],
+   "stuck_state": "Open problem, not a discovery: the target the Yang-Mills chain points at",
+   "output_type": "open problem",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "target problem, not a discovery",
+   "closest_skill": null,
+   "source": "Jaffe and Witten, 2000",
+   "science": "physics",
+   "discoverer": "Jaffe and Witten",
+   "year": "2000",
+   "skills_used": [],
+   "multi_fit": false,
+   "note": "Clay Millennium Problem statement; counted as queued in this index, listed as open problem in COVERAGE-PHYSICS.md"
+  },
+  {
+   "id": "cov-dirac-monopole-one-monopole-anywhere-forces-charge-quantization",
+   "name": "Dirac monopole: one monopole anywhere forces charge quantization",
+   "domain": "Topology in physics",
+   "triggers": [
+    "invent the object whose consistency condition, an unobservable string, quantizes charge"
+   ],
+   "stuck_state": "Mapped to an existing skill: Dirac monopole: one monopole anywhere forces charge quantization (Dirac, 1931) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the object whose consistency condition, an unobservable string, quantizes charge",
+   "closest_skill": "invent-a-new-object",
+   "source": "Dirac, 1931",
+   "science": "physics",
+   "discoverer": "Dirac",
+   "year": "1931",
+   "skills_used": [
+    "invent-a-new-object",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-non-abelian-monopoles-as-smooth-field-solutions",
+   "name": "Non-abelian monopoles as smooth field solutions",
+   "domain": "Topology in physics",
+   "triggers": [
+    "build the finite energy object the topology of the vacuum forces to exist"
+   ],
+   "stuck_state": "Mapped to an existing skill: Non-abelian monopoles as smooth field solutions ('t Hooft and Polyakov, 1974) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "build the finite energy object the topology of the vacuum forces to exist",
+   "closest_skill": "invent-a-new-object",
+   "source": "'t Hooft and Polyakov, 1974",
+   "science": "physics",
+   "discoverer": "'t Hooft and Polyakov",
+   "year": "1974",
+   "skills_used": [
+    "invent-a-new-object",
+    "extremal-play"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-instantons-finite-action-solutions-of-the-euclidean-gauge-equations",
+   "name": "Instantons: finite action solutions of the Euclidean gauge equations",
+   "domain": "Topology in physics",
+   "triggers": [
+    "find the object that minimizes the action inside one topological sector"
+   ],
+   "stuck_state": "Mapped to an existing skill: Instantons: finite action solutions of the Euclidean gauge equations (Belavin, Polyakov, Schwarz and Tyupkin, 1975) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "find the object that minimizes the action inside one topological sector",
+   "closest_skill": "invent-a-new-object",
+   "source": "Belavin, Polyakov, Schwarz and Tyupkin, 1975",
+   "science": "physics",
+   "discoverer": "Belavin, Polyakov, Schwarz and Tyupkin",
+   "year": "1975",
+   "skills_used": [
+    "invent-a-new-object",
+    "extremal-play"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-atiyah-singer-index-theorem-at-work-in-gauge-theory",
+   "name": "Atiyah-Singer index theorem at work in gauge theory",
+   "domain": "Topology in physics",
+   "triggers": [
+    "unify analysis with topology, then read the count of solutions off the unified object"
+   ],
+   "stuck_state": "Mapped to an existing skill: Atiyah-Singer index theorem at work in gauge theory (Atiyah and Singer, 1963) is an instance of unify-two-fields",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify analysis with topology, then read the count of solutions off the unified object",
+   "closest_skill": "unify-two-fields",
+   "source": "Atiyah and Singer, 1963",
+   "science": "physics",
+   "discoverer": "Atiyah and Singer",
+   "year": "1963",
+   "skills_used": [
+    "unify-two-fields",
+    "invariance-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-theta-vacuum-and-the-strong-cp-problem-from-instantons",
+   "name": "Theta vacuum and the strong CP problem, from instantons",
+   "domain": "Topology in physics",
+   "triggers": [
+    "take the anomaly seriously: the U(1) problem forces a new vacuum structure"
+   ],
+   "stuck_state": "Mapped to an existing skill: Theta vacuum and the strong CP problem, from instantons ('t Hooft, 1976) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "take the anomaly seriously: the U(1) problem forces a new vacuum structure",
+   "closest_skill": "anomaly-hunting",
+   "source": "'t Hooft, 1976",
+   "science": "physics",
+   "discoverer": "'t Hooft",
+   "year": "1976",
+   "skills_used": [
+    "anomaly-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-quark-model-organizes-the-hadron-zoo",
+   "name": "Quark model organizes the hadron zoo",
+   "domain": "Particle physics",
+   "triggers": [
+    "classify by representation of the symmetry group"
+   ],
+   "stuck_state": "Mapped to an existing skill: Quark model organizes the hadron zoo (Gell-Mann and Zweig, 1964) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "classify by representation of the symmetry group",
+   "closest_skill": "invariance-hunting",
+   "source": "Gell-Mann and Zweig, 1964",
+   "science": "physics",
+   "discoverer": "Gell-Mann and Zweig",
+   "year": "1964",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-electroweak-unification-and-the-higgs-mechanism",
+   "name": "Electroweak unification and the Higgs mechanism",
+   "domain": "Particle physics",
+   "triggers": [
+    "break the symmetry with a new field, and let the masses follow"
+   ],
+   "stuck_state": "Move named, no skill file yet: Electroweak unification and the Higgs mechanism (Glashow; Higgs, Englert and Brout; Weinberg; Salam, 1961 to 1968). Closest full skill: unify-two-fields",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "queued",
+   "kind": "coverage",
+   "move": "break the symmetry with a new field, and let the masses follow",
+   "closest_skill": "unify-two-fields",
+   "source": "Glashow; Higgs, Englert and Brout; Weinberg; Salam, 1961 to 1968",
+   "science": "physics",
+   "discoverer": "Glashow; Higgs, Englert and Brout; Weinberg; Salam",
+   "year": "1961 to 1968",
+   "skills_used": [
+    "unify-two-fields",
+    "vary-a-sacred-assumption"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-neutrino-oscillation-proves-neutrinos-have-mass",
+   "name": "Neutrino oscillation proves neutrinos have mass",
+   "domain": "Particle physics",
+   "triggers": [
+    "let two careful counts disagree, and follow the disagreement"
+   ],
+   "stuck_state": "Mapped to an existing skill: Neutrino oscillation proves neutrinos have mass (Super-Kamiokande and SNO collaborations, 1998 and 2001) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "let two careful counts disagree, and follow the disagreement",
+   "closest_skill": "anomaly-hunting",
+   "source": "Super-Kamiokande and SNO collaborations, 1998 and 2001",
+   "science": "physics",
+   "discoverer": "Super-Kamiokande and SNO collaborations",
+   "year": "1998 and 2001",
+   "skills_used": [
+    "anomaly-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-expanding-universe-solutions-and-hubbles-observations",
+   "name": "Expanding universe solutions and Hubble's observations",
+   "domain": "Cosmology",
+   "triggers": [
+    "read the unwanted solution of the equations as a prediction"
+   ],
+   "stuck_state": "Mapped to an existing skill: Expanding universe solutions and Hubble's observations (Friedmann, Lemaitre and Hubble, 1922 to 1929) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "read the unwanted solution of the equations as a prediction",
+   "closest_skill": "anomaly-hunting",
+   "source": "Friedmann, Lemaitre and Hubble, 1922 to 1929",
+   "science": "physics",
+   "discoverer": "Friedmann, Lemaitre and Hubble",
+   "year": "1922 to 1929",
+   "skills_used": [
+    "anomaly-hunting",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-cosmic-microwave-background-predicted-then-found",
+   "name": "Cosmic microwave background predicted, then found",
+   "domain": "Cosmology",
+   "triggers": [
+    "an old prediction meets a new instrument, and a noise anomaly becomes the signal"
+   ],
+   "stuck_state": "Mapped to an existing skill: Cosmic microwave background predicted, then found (Gamow, Alpher and Herman; Penzias and Wilson, 1948 and 1965) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "an old prediction meets a new instrument, and a noise anomaly becomes the signal",
+   "closest_skill": "anomaly-hunting",
+   "source": "Gamow, Alpher and Herman; Penzias and Wilson, 1948 and 1965",
+   "science": "physics",
+   "discoverer": "Gamow, Alpher and Herman; Penzias and Wilson",
+   "year": "1948 and 1965",
+   "skills_used": [
+    "anomaly-hunting",
+    "small-cases-pattern-hunting"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-inflation-proposed-to-explain-flatness-and-horizon-problems",
+   "name": "Inflation proposed to explain flatness and horizon problems",
+   "domain": "Cosmology",
+   "triggers": [
+    "add a phase to the early universe that sets the initial conditions"
+   ],
+   "stuck_state": "Mapped to an existing skill: Inflation proposed to explain flatness and horizon problems (Guth, 1981) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "add a phase to the early universe that sets the initial conditions",
+   "closest_skill": "invent-a-new-object",
+   "source": "Guth, 1981",
+   "science": "physics",
+   "discoverer": "Guth",
+   "year": "1981",
+   "skills_used": [
+    "invent-a-new-object",
+    "vary-a-sacred-assumption"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-accelerating-expansion-from-supernova-distances",
+   "name": "Accelerating expansion from supernova distances",
+   "domain": "Cosmology",
+   "triggers": [
+    "trust the distance ladder when it contradicts the expected deceleration"
+   ],
+   "stuck_state": "Mapped to an existing skill: Accelerating expansion from supernova distances (Riess et al. and Perlmutter et al., 1998) is an instance of anomaly-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "trust the distance ladder when it contradicts the expected deceleration",
+   "closest_skill": "anomaly-hunting",
+   "source": "Riess et al. and Perlmutter et al., 1998",
+   "science": "physics",
+   "discoverer": "Riess et al. and Perlmutter et al.",
+   "year": "1998",
+   "skills_used": [
+    "anomaly-hunting",
+    "invent-a-representation"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-bcs-theory-of-superconductivity",
+   "name": "BCS theory of superconductivity",
+   "domain": "Condensed matter",
+   "triggers": [
+    "pair the instability: let the electrons bind into the new object that carries the current"
+   ],
+   "stuck_state": "Mapped to an existing skill: BCS theory of superconductivity (Bardeen, Cooper and Schrieffer, 1957) is an instance of invent-a-new-object",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "pair the instability: let the electrons bind into the new object that carries the current",
+   "closest_skill": "invent-a-new-object",
+   "source": "Bardeen, Cooper and Schrieffer, 1957",
+   "science": "physics",
+   "discoverer": "Bardeen, Cooper and Schrieffer",
+   "year": "1957",
+   "skills_used": [
+    "invent-a-new-object",
+    "analogy-transfer"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-integer-quantum-hall-effect-and-topological-order",
+   "name": "Integer quantum Hall effect and topological order",
+   "domain": "Condensed matter",
+   "triggers": [
+    "extract the topological invariant the conductance is secretly counting"
+   ],
+   "stuck_state": "Mapped to an existing skill: Integer quantum Hall effect and topological order (von Klitzing; Thouless et al., 1980 and 1982) is an instance of invariance-hunting",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-PHYSICS.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "extract the topological invariant the conductance is secretly counting",
+   "closest_skill": "invariance-hunting",
+   "source": "von Klitzing; Thouless et al., 1980 and 1982",
+   "science": "physics",
+   "discoverer": "von Klitzing; Thouless et al.",
+   "year": "1980 and 1982",
+   "skills_used": [
+    "invariance-hunting",
+    "invent-a-new-object"
+   ],
+   "multi_fit": false
+  },
+  {
+   "id": "cov-sobolev-spaces-analysis",
+   "name": "Sobolev spaces: weak solutions become first-class objects",
+   "domain": "6. Analysis",
+   "triggers": [
+    "widen what counts as a solution until the variational problem has one"
+   ],
+   "stuck_state": "Variational problems whose minimizing sequences have no classical limit to converge to",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "widen what counts as a solution until the variational problem has one, then read the regularity back off the weak solution",
+   "closest_skill": "invent-a-new-object",
+   "source": "Sobolev, 1935 to 1938",
+   "science": "mathematics",
+   "discoverer": "Sobolev",
+   "year": "1935 to 1938",
+   "skills_used": [
+    "invent-a-new-object"
+   ],
+   "multi_fit": false,
+   "note": "Foundation for the Yang-Mills chain; note file at foundations/sobolev-spaces.md. The physics-side entry is cov-sobolev-spaces-weak-solutions-become-first-class-objects."
+  },
+  {
+   "id": "cov-connections-on-fiber-bundles",
+   "name": "Connections on fiber bundles: how to compare fibers at different points",
+   "domain": "5. Geometry",
+   "triggers": [
+    "invent the rule, parallel transport along a path, that says how a fiber is carried from point to point"
+   ],
+   "stuck_state": "Foundation entry: a bundle alone gives no way to compare fibers at different points, and gauge theory is impossible to state without that rule",
+   "output_type": "foundation",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "invent the rule, parallel transport along a path, that says how a fiber is carried from point to point; the curvature of the rule is the field",
+   "closest_skill": "invent-a-representation",
+   "source": "Ehresmann, 1950; Kobayashi and Nomizu, 1963",
+   "science": "mathematics",
+   "discoverer": "Ehresmann",
+   "year": "1950",
+   "skills_used": [
+    "invent-a-representation",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "note": "Foundation entry, not a single breakthrough: the geometry every gauge field lives in. Note file at foundations/connections-on-fiber-bundles.md."
+  },
+  {
+   "id": "cov-atiyah-singer-index-theorem",
+   "name": "Index theorem: an analytic count equals a topological count",
+   "domain": "11. Bridges between domains",
+   "triggers": [
+    "unify analysis with topology: count solutions of an elliptic operator by the geometry of its bundle"
+   ],
+   "stuck_state": "Zero modes of elliptic operators had to be counted by solving equations, case by case, with no deformation-proof answer",
+   "output_type": "see closest skill",
+   "file": "COVERAGE-MATH.md",
+   "status": "full",
+   "kind": "coverage",
+   "move": "unify analysis with topology: the analytic index of an elliptic operator equals its topological index",
+   "closest_skill": "unify-two-fields",
+   "source": "Atiyah and Singer, 1963",
+   "science": "mathematics",
+   "discoverer": "Atiyah and Singer",
+   "year": "1963",
+   "skills_used": [
+    "unify-two-fields",
+    "invariance-hunting"
+   ],
+   "multi_fit": false,
+   "note": "Foundation for the Yang-Mills chain; note file at foundations/atiyah-singer-index-theorem.md. The physics-side entry is cov-atiyah-singer-index-theorem-at-work-in-gauge-theory."
+  }
+ ],
+ "counts": {
+  "full_skills": 17,
+  "coverage_items": 181,
+  "total_entries": 198,
+  "full": 156,
+  "queued": 42,
+  "by_science": {
+   "mathematics": 102,
+   "physics": 75,
+   "astrophysics": 7,
+   "chemistry": 7,
+   "biology": 7
+  },
+  "placeholders_added": 30,
+  "ledger_multi_fit": 24,
+  "ledger_full_sequences": 87,
+  "ledger_single_skill": 0,
+  "ledger_discoveries": 87,
+  "physics_breakthroughs_mapped": 61,
+  "physics_chain_entries": 47,
+  "physics_chain_full": 46,
+  "physics_chain_queued": 0,
+  "physics_chain_open_problem": 1
+ }
+}

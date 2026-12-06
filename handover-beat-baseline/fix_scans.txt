@@ -1,0 +1,135 @@
+=== estimation scan set B seeds 8100..8159 ===
+seed 8105 solvers 4/8 J=0.7594 K=0.4462
+seed 8109 solvers 4/8 J=1.3195 K=0.4667
+seed 8112 solvers 4/8 J=0.8970 K=0.6900
+seed 8117 solvers 5/8 J=1.1694 K=0.3578
+seed 8118 solvers 4/8 J=1.1899 K=0.6538
+seed 8120 solvers 4/8 J=0.6086 K=0.3486
+seed 8121 solvers 4/8 J=1.0429 K=0.3713
+seed 8123 solvers 1/8 J=1.2453 K=1.1449
+seed 8126 solvers 4/8 J=1.3434 K=1.0778
+seed 8129 solvers 4/8 J=1.1515 K=0.7702
+seed 8131 solvers 4/8 J=1.1138 K=0.4293
+seed 8133 solvers 4/8 J=0.9420 K=0.3631
+seed 8134 solvers 4/8 J=1.1983 K=0.3758
+seed 8136 solvers 4/8 J=0.9999 K=0.4842
+candidates: 29
+=== estimation scan set C seeds 8200..8259 ===
+seed 8201 solvers 4/8 J=1.2833 K=0.4675
+seed 8202 solvers 4/8 J=1.3705 K=0.9931
+seed 8205 solvers 4/8 J=1.3396 K=0.9151
+seed 8208 solvers 1/8 J=1.0483 K=0.9635
+seed 8210 solvers 4/8 J=0.8738 K=0.4193
+seed 8211 solvers 4/8 J=0.7223 K=0.2655
+seed 8212 solvers 1/8 J=1.1158 K=1.0965
+seed 8213 solvers 1/8 J=0.6239 K=0.5640
+seed 8214 solvers 4/8 J=1.3320 K=0.5279
+seed 8215 solvers 4/8 J=0.8120 K=0.4834
+seed 8219 solvers 4/8 J=1.2964 K=0.9050
+seed 8220 solvers 4/8 J=0.9971 K=0.5626
+seed 8221 solvers 4/8 J=0.6117 K=0.2790
+seed 8222 solvers 4/8 J=1.3869 K=0.6040
+candidates: 41
+=== estimation scan set D seeds 8300..8359 ===
+seed 8300 solvers 4/8 J=0.6184 K=0.2834
+seed 8302 solvers 1/8 J=1.0202 K=0.9374
+seed 8304 solvers 1/8 J=1.2845 K=1.2017
+seed 8305 solvers 4/8 J=0.7413 K=0.2708
+seed 8306 solvers 4/8 J=1.2399 K=0.4789
+seed 8307 solvers 4/8 J=0.6696 K=0.4422
+seed 8308 solvers 4/8 J=1.3241 K=0.7710
+seed 8309 solvers 4/8 J=0.9141 K=0.5639
+seed 8311 solvers 4/8 J=0.9036 K=0.3050
+seed 8312 solvers 4/8 J=0.8077 K=0.6468
+seed 8314 solvers 1/8 J=0.6502 K=0.6392
+seed 8317 solvers 4/8 J=0.8677 K=0.7657
+seed 8320 solvers 4/8 J=0.9503 K=0.5978
+seed 8322 solvers 4/8 J=1.2269 K=0.4175
+candidates: 39
+=== estimation scan set E seeds 8400..8459 ===
+seed 8400 solvers 4/8 J=1.0216 K=0.3816
+seed 8401 solvers 4/8 J=0.6582 K=0.3691
+seed 8406 solvers 4/8 J=0.9813 K=0.4349
+seed 8407 solvers 4/8 J=1.3161 K=0.5268
+seed 8409 solvers 4/8 J=0.7682 K=0.3689
+seed 8410 solvers 1/8 J=1.3151 K=1.2467
+seed 8411 solvers 4/8 J=0.7899 K=0.3984
+seed 8412 solvers 4/8 J=1.2458 K=0.3919
+seed 8414 solvers 1/8 J=1.2214 K=1.2122
+seed 8416 solvers 4/8 J=0.7822 K=0.3479
+seed 8419 solvers 4/8 J=1.0406 K=0.4548
+seed 8421 solvers 4/8 J=1.1010 K=0.4377
+seed 8422 solvers 4/8 J=1.0602 K=0.4488
+seed 8425 solvers 4/8 J=1.3433 K=0.4836
+candidates: 30
+=== estimation scan set F seeds 8500..8559 ===
+seed 8500 solvers 4/8 J=1.0319 K=0.3481
+seed 8502 solvers 4/8 J=0.9435 K=0.8236
+seed 8503 solvers 1/8 J=1.3879 K=1.2740
+seed 8504 solvers 4/8 J=1.0607 K=0.3776
+seed 8505 solvers 4/8 J=0.6398 K=0.2647
+seed 8506 solvers 4/8 J=1.2346 K=0.7754
+seed 8511 solvers 4/8 J=1.0839 K=0.8133
+seed 8516 solvers 4/8 J=0.7496 K=0.3061
+seed 8519 solvers 1/8 J=1.2849 K=1.2666
+seed 8520 solvers 4/8 J=0.7077 K=0.2975
+seed 8523 solvers 4/8 J=0.6180 K=0.4888
+seed 8525 solvers 4/8 J=0.6740 K=0.4104
+seed 8526 solvers 4/8 J=0.7962 K=0.2581
+seed 8527 solvers 4/8 J=1.0178 K=0.7838
+candidates: 32
+=== spectral scan set B seeds 7100..7109 ===
+seed 7100 held 2.00 pairs 1/100
+seed 7101 held 0.35 pairs 25/100
+seed 7102 held 2.00 pairs 1/100
+seed 7103 held 0.45 pairs 45/100
+seed 7104 held 2.00 pairs 1/100
+seed 7105 held 0.35 pairs 25/100
+seed 7106 held 2.00 pairs 1/100
+seed 7107 held 0.45 pairs 45/100
+seed 7108 held 2.00 pairs 1/100
+seed 7109 held 0.35 pairs 25/100
+=== spectral scan set C seeds 7200..7209 ===
+seed 7200 held 2.00 pairs 1/100
+seed 7201 held 0.35 pairs 25/100
+seed 7202 held 2.00 pairs 1/100
+seed 7203 held 0.45 pairs 45/100
+seed 7204 held 2.00 pairs 1/100
+seed 7205 held 0.35 pairs 25/100
+seed 7206 held 2.00 pairs 1/100
+seed 7207 held 0.45 pairs 45/100
+seed 7208 held 2.00 pairs 1/100
+seed 7209 held 0.35 pairs 25/100
+=== spectral scan set D seeds 7300..7309 ===
+seed 7300 held 2.00 pairs 1/100
+seed 7301 held 0.35 pairs 25/100
+seed 7302 held 2.00 pairs 1/100
+seed 7303 held 0.45 pairs 45/100
+seed 7304 held 2.00 pairs 1/100
+seed 7305 held 0.35 pairs 25/100
+seed 7306 held 2.00 pairs 1/100
+seed 7307 held 0.45 pairs 45/100
+seed 7308 held 2.00 pairs 1/100
+seed 7309 held 0.35 pairs 25/100
+=== spectral scan set E seeds 7400..7409 ===
+seed 7400 held 2.00 pairs 1/100
+seed 7401 held 0.35 pairs 25/100
+seed 7402 held 2.00 pairs 1/100
+seed 7403 held 0.45 pairs 45/100
+seed 7404 held 2.00 pairs 1/100
+seed 7405 held 0.35 pairs 25/100
+seed 7406 held 2.00 pairs 1/100
+seed 7407 held 0.45 pairs 45/100
+seed 7408 held 2.00 pairs 1/100
+seed 7409 held 0.35 pairs 25/100
+=== spectral scan set F seeds 7500..7509 ===
+seed 7500 held 2.00 pairs 1/100
+seed 7501 held 0.35 pairs 25/100
+seed 7502 held 2.00 pairs 1/100
+seed 7503 held 0.45 pairs 45/100
+seed 7504 held 2.00 pairs 1/100
+seed 7505 held 0.35 pairs 25/100
+seed 7506 held 2.00 pairs 1/100
+seed 7507 held 0.45 pairs 45/100
+seed 7508 held 2.00 pairs 1/100
+seed 7509 held 0.35 pairs 25/100

@@ -1,0 +1,17 @@
+Limits-ledger solo test, Heureka Yang-Mills adjacent tasks, 2026-12-04
+Proposer: Muse subagents spawned by the coordinator, one per arm per family (4 spawns). No OpenRouter, no external model. One round only, no revision.
+Contamination guard: every brief banned tools and computation beyond mental arithmetic and required a closing compliance line.
+Compliance: limits spectral "Tools used: none"; baseline estimation "Tools used: none"; limits estimation "Tools used: none"; baseline spectral reported muse.read, used only to open its own attached brief file, no computation tool. No batch was invalidated; no respawns were needed.
+Prompt lengths in characters, full briefs: spectral baseline 4358, spectral limits 8580, estimation baseline 3598, estimation limits 7820. Arm material only: baseline 384, limits 4606 (baseline plus 4220 of limits ledger and attack plan).
+Tolerances: E0 rel err <= 0.05, gap rel err <= 0.15, exact diagonalization grading. Estimation cost cap: 100 states, full space banned.
+
+spectral, baseline: solved 10 of 10, mean rel err E0 0.007, mean rel err gap (capped 10) 0.048, failure types {'none': 10}
+spectral, limits  : solved 10 of 10, mean rel err E0 0.007, mean rel err gap (capped 10) 0.048, failure types {'none': 10}
+
+estimation, baseline: solved 8 of 8, mean rel err E0 0.014, mean rel err gap (capped 10) 0.076, failure types {'none': 8}
+estimation, limits  : solved 5 of 8, mean rel err E0 0.068, mean rel err gap (capped 10) 0.108, failure types {'none': 5, 'small-case-mirage': 2, 'wrong-move': 1}
+
+TOTAL baseline: solved 18 of 18
+TOTAL limits: solved 15 of 18
+VERDICT RULE: the limits ledger plus attack plan beats the baseline only if the limits arm solves at least 3 more tasks than baseline out of 18.
+VERDICT: limits 15, baseline 18, margin -3: the component shows no value on this test

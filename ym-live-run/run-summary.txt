@@ -1,0 +1,22 @@
+H3N live run on the Yang-Mills mass gap problem, 2026-12-06.
+Exploratory and UNGRADED. No claim of progress on the Clay problem.
+
+Spawns: 5 of 8 budget used.
+- 4 proposers: (i) continuum-limit construction, (ii) uniform bounds,
+  (iii) measure and Euclidean side, (iv) transfer from finite results.
+- 1 judge: novelty and checkability, saw only the candidates and the
+  recorded limits and gaps lists.
+- 0 respawns needed. All returns well formed.
+
+Candidates produced: 12 (3 per proposer).
+Judge rulings: 12 NEW, 0 RESTATED, 0 UNCHECKABLE.
+Overlap flagged by the judge: I-1 and II-1 share one core claim, so
+11 distinct new claims.
+
+Files in this folder:
+- RESULTS-YM-LIVE.md: the assembled report.
+- proposer-i-continuum-limit.md, proposer-ii-uniform-bounds.md,
+  proposer-iii-measure-euclidean.md, proposer-iv-transfer.md:
+  the four proposer returns, verbatim.
+- judge.md: the judge return, verbatim.
+- run-summary.txt: this file.

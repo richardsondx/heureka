@@ -1,0 +1,264 @@
+{
+ "estimation_bands": {
+  "E2 strong electric (<0.5)": {
+   "n": 134,
+   "any_solve": 134,
+   "default_wins": 134,
+   "sole_solvers": {},
+   "n_solvers_hist": {
+    "4": 125,
+    "5": 9
+   }
+  },
+  "M1 magnetic (1.25-2)": {
+   "n": 132,
+   "any_solve": 0,
+   "default_wins": 0,
+   "sole_solvers": {},
+   "n_solvers_hist": {
+    "0": 132
+   }
+  },
+  "NB near-balanced (0.8-1.25)": {
+   "n": 100,
+   "any_solve": 79,
+   "default_wins": 79,
+   "sole_solvers": {
+    "single_plaquette/electric": 55
+   },
+   "n_solvers_hist": {
+    "0": 21,
+    "1": 55,
+    "4": 24
+   }
+  },
+  "M2 strong magnetic (>2)": {
+   "n": 120,
+   "any_solve": 0,
+   "default_wins": 0,
+   "sole_solvers": {},
+   "n_solvers_hist": {
+    "0": 120
+   }
+  },
+  "E1 electric (0.5-0.8)": {
+   "n": 114,
+   "any_solve": 114,
+   "default_wins": 114,
+   "sole_solvers": {},
+   "n_solvers_hist": {
+    "4": 114
+   }
+  }
+ },
+ "spectral_held_ratio": {
+  "0.2": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "25": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.3": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "25": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.35": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "25": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.45": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "45": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.5": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "54": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.6": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "54": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "0.8": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "81": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "1.0": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "81": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "1.25": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "81": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "1.6": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "30": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "2.0": {
+   "n": 5,
+   "default_solves": 5,
+   "any_solves": 5,
+   "n_pairs_hist": {
+    "1": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "2.5": {
+   "n": 5,
+   "default_solves": 0,
+   "any_solves": 0,
+   "n_pairs_hist": {
+    "0": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  },
+  "3.0": {
+   "n": 5,
+   "default_solves": 0,
+   "any_solves": 0,
+   "n_pairs_hist": {
+    "0": 5
+   },
+   "solving_pairs_when_default_fails": {}
+  }
+ },
+ "graph_baserates": {
+  "edge_count_even": 0.5,
+  "has_vertex_degree_at_least_3": 0.2787,
+  "edge_count_at_least_n": 0.2553,
+  "has_cycle": 0.3159,
+  "is_complete": 0.0083,
+  "bipartite": 0.7213,
+  "has_triangle": 0.2787,
+  "connected": 0.4978,
+  "all_even_degrees": 0.1255,
+  "has_leaf": 0.8053,
+  "is_tree": 0.2426,
+  "always_true": 1.0,
+  "always_false": 0.0
+ },
+ "graph_consistency": {
+  "n": 400,
+  "unique_fit_truth": 259,
+  "multi_fit": 141,
+  "no_fit": 0,
+  "tiebreak_acc_multi": 40,
+  "tiebreak_n_multi": 141,
+  "firstfit_acc_multi": 28,
+  "degenerate_trap": 49,
+  "tiebreak_acc_all": 299
+ },
+ "extremal_no3ap": {
+  "10": {
+   "optimum": 5,
+   "digits01_size": 5,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "11": {
+   "optimum": 6,
+   "digits01_size": 6,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "12": {
+   "optimum": 6,
+   "digits01_size": 6,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "13": {
+   "optimum": 7,
+   "digits01_size": 7,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "14": {
+   "optimum": 8,
+   "digits01_size": 8,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "15": {
+   "optimum": 8,
+   "digits01_size": 8,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "16": {
+   "optimum": 8,
+   "digits01_size": 8,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "17": {
+   "optimum": 8,
+   "digits01_size": 8,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  },
+  "18": {
+   "optimum": 8,
+   "digits01_size": 8,
+   "digits01_valid": true,
+   "digits02_size": 4,
+   "digits02_valid": true
+  }
+ }
+}

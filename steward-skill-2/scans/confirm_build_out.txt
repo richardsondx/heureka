@@ -1,0 +1,18 @@
+c1a estimation n 20 default_winning 20 slices {'electric_tax': 3, 'nb_hard': 14, 'nb_mixed': 3}
+c1a spectral n 18 default_winning 9 slices {'std_held20': 9, 'wide_far': 9}
+c1b estimation n 20 default_winning 20 slices {'electric_tax': 3, 'nb_hard': 14, 'nb_mixed': 3}
+c1b spectral n 18 default_winning 9 slices {'std_held045': 9, 'wide_far': 9}
+c1m graph n 24 default_winning 20 slices {'multi': 4, 'unique': 20}
+c1m sequence n 12 default_winning 6 slices {'standard': 12}
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1a_B_estimation.txt 4115
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1a_B_spectral.txt 6068
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1b_B_estimation.txt 4115
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1b_B_spectral.txt 6051
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1m_B_graph.txt 11623
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1m_B_sequence.txt 2444
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1a_H3N_estimation.txt 5624
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1a_H3N_spectral.txt 6910
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1b_H3N_estimation.txt 5625
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1b_H3N_spectral.txt 6893
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1m_H3N_graph.txt 12554
+brief /home/hatch/workspace/heureka/steward-skill-2/briefs/c1m_H3N_sequence.txt 2825

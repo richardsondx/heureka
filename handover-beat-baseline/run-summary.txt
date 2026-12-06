@@ -1,0 +1,122 @@
+Beat-the-baseline run summary (Handover, Stage 1 v01 / Stage 2 v01)
+Predicate: Heureka solves at least 3 more tasks than baseline out of
+18 fresh tasks, or the run fails. The bar never moves.
+Proposer: google/gemini-4-neon only. Call cap: 200 total, counted in
+calls_state.json. Calls spent so far: 0.
+
+Timing (wall seconds between recorded epoch stamps, session start
+stamp 1796401013; stamp-to-stamp, so inter-step gaps are included):
+- Unit 0 evidence intake: 20 s (stamp 1796401013 to evidence.md done)
+- Unit 2 magnetic guidance repair: 34 s (to heureka-material-v2.md done)
+- Unit 1 inspect repair: 62 s (to unit1-dryrun.txt done)
+- Unit 3 first scored run: not started, waits on the beat-placebo run
+- Wait for the placebo run: about 45 minutes of checks in this session
+  (epoch stamps 1796401013 to 1796403662 cover Units 0 to 2, the set
+  scans, and the wait; the wait alone ran from the first log check to
+  epoch 1796403662)
+
+PROGRESS NOTE (this session ends here, per the run brief):
+- Unit 3 waits on the beat-placebo run. It has not finished.
+- Placebo state at the last check (17:01 UTC): its restarted runner is
+  alive and its log holds 5 of 54 records. RESULTS-PLACEBO.md and
+  engine/ym_placebo_run.txt still carry the earlier blocked report.
+- Why it is slow, from its own infra log: its first attempt at
+  max-tokens 4000 got empty replies from Neon on every call (also at
+  8000 and 12000; 24000 returned content), so it restarted at
+  max-tokens 24000. Each of its runs now takes minutes.
+- Risk for the continuation of this run, flagged, not acted on: this
+  run's brief fixes max-tokens 4000 for Neon. The placebo run's
+  diagnostic says Neon returned empty content at 4000 on every call.
+  The continuation must face that fact before Unit 3 spends calls: an
+  empty reply is an infrastructure block, never a proposer result.
+- To resume: wait until the placebo log stops growing and
+  RESULTS-PLACEBO.md carries results. Then append the placebo result
+  to evidence.md (Unit 0 completion), run the affordability probe
+  (runner_v2.py probe, 1 call), then Unit 3 set A:
+  python3 runner_v2.py scored A 7000,7001,7002,7003,7004,7005,7006,
+  7007,7008,7009 8003,8014,8028,8038,8000,8002,8030,8043
+  then python3 recount.py, then Unit 4 fix attempts if the bar fails
+  (fresh sets from fix_scans.txt: spectral 7100s and up, estimation
+  8100s and up; candidate counts per range are in fix_scans.txt),
+  then Unit 5.
+- Calls spent by this run so far: 0. No log records written yet:
+  run-log.jsonl is created by the first scored run.
+
+Unit 0: done (partial, placebo result still in flight at intake time).
+- evidence.md written. Every number re-read from its source file.
+- One-card log re-parsed: card 8 of 12, generic 8 of 12, placebo 5 of 12.
+- Pilot obstruction task ids recorded: att-0003, att-0015, att-0018,
+  att-0024, att-0027, att-0033, att-0042, att-0054, att-0057, att-0069.
+
+Unit 1: done.
+- runner_v2.py written. Inspect step tests two sizes: single plaquette
+  and the full 2 by 2 system at visible couplings (estimation), shown
+  fit plus a visible validation coupling (spectral).
+- Dry run on 2 known tasks, no proposer calls: unit1-dryrun.txt shows
+  both sizes in the feedback record. Result: pass.
+
+Unit 2: done.
+- heureka-material-v2.md written: the card, the pilot magnetic
+  obstruction record with all 10 task ids, the degenerate manifold
+  warning, the two-size inspect rule.
+- Check: the material names the obstruction task ids from the pilot
+  log. Result: pass.
+
+Bad-case gate (before Unit 3, no proposer calls): PASS.
+- invalid basis proposal: scored as failure (bad basis)
+- invalid spectral forms proposal: scored as failure (forms must be
+  from the list)
+- over-cap full space proposal (cost 256 over cap 100): scored as
+  failure
+
+Set A task design (offline scan, no proposer calls):
+- Spectral seeds 7000 to 7009: held ratio 2.00 (magnetic, 5 tasks) has
+  exactly 1 solving form pair of 100; held 0.35 has 25 of 100; held
+  0.45 has 45 of 100.
+- Estimation seeds 8003, 8014, 8028, 8038, 8000, 8002, 8030, 8043
+  (all electric, cap 100 menu of 8): menu solver counts 1, 1, 1, 5, 4,
+  4, 4, 4 of 8. No task is solved by all 8 or by none.
+
+CONTINUATION SESSION (Units 3 to 5, after the placebo run finished):
+- Unit 0 completed in this session: the placebo result was appended
+  to evidence.md. The placebo run finished partial: credits ran out
+  mid-run, 14 of 54 runs recorded, all spectral. Baseline 5 of 5,
+  placebo 3 of 4, Heureka 3 of 4 on completed runs; every solved run
+  in every arm chose the identical form pair. Its bar was not judged.
+- Token probe, faced before Unit 3 spent anything: runner_v2.py now
+  uses max-tokens 24000 (operational setting, not part of the
+  predicate; the placebo run showed Neon returns empty content at
+  4000, 8000, and 12000 on these prompts, content only at 24000).
+- Probe result (probe_setA.py, one real set A task prompt, baseline
+  spectral draft, seeds 7000 to 7004): HTTP 402, insufficient credits,
+  on the first attempt at 24000 and on the one re-ask at 32000. Both
+  attempts counted: calls spent by this run now 2 of 200. A 402 is
+  infrastructure, recorded here, never a proposer result. No scored
+  call has been spent. Unit 3 waits on credits, with probe retries
+  spaced inside this session.
+- Credit retries in this session: one spaced probe check at 18:10 UTC
+  returned the same 402 (2 more counted calls). The retry loop process
+  was then killed by a session limit (SIGTERM) before its later
+  checks. A final probe_setA.py attempt at 18:23 UTC returned the
+  same 402 on both the 24000 attempt and the 32000 re-ask (2 more
+  counted calls). Total calls spent by this run: 6 of 200, every one
+  an infrastructure probe, zero scored calls, zero proposer results.
+- Unit 3: NOT RUN. The OpenRouter key has insufficient credits. The
+  same exhaustion stopped the beat-placebo run mid-run. No scored
+  set exists, so the predicate was never tested in this run and no
+  ruling of pass or fail on the bar is possible.
+- Unit 4: not entered. Fix attempts apply only after a scored fail.
+- Unit 5: RESULTS-BEAT-BASELINE.md written as a dead-end report,
+  target not met, cause infrastructure (credits), with the resume
+  commands below unchanged.
+- Continuation session timing: session ran from epoch 1796403780 to
+  epoch 1796408602 (about 4822 s of wall time, most of it the wait
+  for the placebo run and the spaced credit checks).
+
+Infrastructure section:
+- No proposer calls spent yet by this run. No 402 hit this run.
+- The beat-placebo run (separate agent) is in flight on the same key.
+  Its first Neon attempt at max-tokens 4000 returned empty content on
+  every call; it restarted at max-tokens 24000 and is producing
+  records slowly (5 of 54 at the last check). Its results files still
+  carry the earlier blocked report. Unit 3 waits for it, per Stage 2.

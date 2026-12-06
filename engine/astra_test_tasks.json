@@ -1,0 +1,182 @@
+[
+ {
+  "seed": 16002,
+  "J": 0.8575,
+  "K": 0.8426,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16004,
+  "J": 0.7201,
+  "K": 0.7122,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16009,
+  "J": 1.2568,
+  "K": 1.2152,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16013,
+  "J": 0.8791,
+  "K": 0.8727,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16027,
+  "J": 1.1144,
+  "K": 1.1365,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16036,
+  "J": 0.763,
+  "K": 0.7922,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16044,
+  "J": 1.2125,
+  "K": 1.2629,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16055,
+  "J": 0.6661,
+  "K": 0.6103,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16060,
+  "J": 0.7902,
+  "K": 0.8401,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16072,
+  "J": 1.3742,
+  "K": 1.2942,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16082,
+  "J": 0.74,
+  "K": 0.6859,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16091,
+  "J": 0.7147,
+  "K": 0.7644,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16095,
+  "J": 0.9745,
+  "K": 0.947,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16122,
+  "J": 1.2545,
+  "K": 1.2879,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16124,
+  "J": 1.175,
+  "K": 1.0869,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16135,
+  "J": 0.7124,
+  "K": 0.6767,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16136,
+  "J": 0.7176,
+  "K": 0.6765,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16140,
+  "J": 0.8458,
+  "K": 0.8851,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16178,
+  "J": 1.2269,
+  "K": 1.1384,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ },
+ {
+  "seed": 16187,
+  "J": 1.2384,
+  "K": 1.2523,
+  "solver": {
+   "basis": "single_plaquette",
+   "sp_branch": "electric"
+  }
+ }
+]

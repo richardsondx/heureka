@@ -1,0 +1,27 @@
+Full Heureka Yang-Mills LLM run, 2026-12-04, final merged summary
+Proposer model: openai/gpt-6.2-astra. Total proposer calls for the experiment: 114 of the 120 cap (1 credit check, 86 main run, 1 failed test at max-tokens 1500, 1 test at max-tokens 800, 25 salvage attempts).
+INFRASTRUCTURE: 25 of 60 runs never reached the proposer. The OpenRouter key's per-request affordability fell below the requested max-tokens mid-run (HTTP 402), in the main run and again in the salvage rerun (affordability 727 against an 800 request by then). Those runs are counted as blocked-infrastructure everywhere below, never as proposer failures.
+Tolerances: E0 rel err <= 0.05, gap rel err <= 0.15, exact diagonalization grading.
+
+family 1, baseline: solved 8 of 8 completed runs (8 runs total, 0 blocked by infrastructure), mean rel err E0 0.000, gap 0.000, failure types {'none': 8}
+family 1, placebo : solved 8 of 8 completed runs (8 runs total, 0 blocked by infrastructure), mean rel err E0 0.000, gap 0.000, failure types {'none': 8}
+family 1, heureka : solved 8 of 8 completed runs (8 runs total, 0 blocked by infrastructure), mean rel err E0 0.000, gap 0.000, failure types {'none': 8}
+
+family 2, baseline: solved 4 of 4 completed runs (6 runs total, 2 blocked by infrastructure), mean rel err E0 0.000, gap 0.000, failure types {'none': 4, 'missing-piece': 2}
+family 2, placebo : solved 3 of 3 completed runs (6 runs total, 3 blocked by infrastructure), mean rel err E0 0.002, gap 0.012, failure types {'none': 3, 'missing-piece': 3}
+family 2, heureka : solved 3 of 3 completed runs (6 runs total, 3 blocked by infrastructure), mean rel err E0 0.002, gap 0.012, failure types {'none': 3, 'missing-piece': 3}
+
+family 3, baseline: solved 1 of 1 completed runs (6 runs total, 5 blocked by infrastructure), mean rel err E0 0.012, gap 0.093, failure types {'none': 1, 'missing-piece': 5}
+family 3, placebo : solved 0 of 0 completed runs (6 runs total, 6 blocked by infrastructure), failure types {'missing-piece': 6}
+family 3, heureka : solved 0 of 0 completed runs (6 runs total, 6 blocked by infrastructure), failure types {'missing-piece': 6}
+
+TOTAL baseline: solved 13 of 13 completed runs (7 blocked by infrastructure), of which via the full untruncated space 12
+TOTAL placebo : solved 11 of 11 completed runs (9 blocked by infrastructure), of which via the full untruncated space 8
+TOTAL heureka : solved 11 of 11 completed runs (9 blocked by infrastructure), of which via the full untruncated space 8
+
+families 1-2, electric branch, baseline: solved 6 of 6 completed runs
+families 1-2, electric branch, placebo : solved 6 of 6 completed runs
+families 1-2, electric branch, heureka : solved 6 of 6 completed runs
+families 1-2, magnetic branch, baseline: solved 6 of 6 completed runs
+families 1-2, magnetic branch, placebo : solved 5 of 5 completed runs
+families 1-2, magnetic branch, heureka : solved 5 of 5 completed runs
