@@ -1,0 +1,32 @@
+Steward run: discovery skill vs baseline, 2026-12-05
+Coordinator: Muse subagent (Steward). Proposers: Muse subagents. No OpenRouter, no external model.
+
+SPAWNS: 27 of 80 used.
+- Stage 1 phase 1: 16 (8 arms x 2 families)
+- Stage 1 phase 2 (D1 commit, D4 check): 4
+- Stage 2: 6 (B, FP, H2 x 2 families)
+- Judge: 1
+
+RESULTS
+Stage 1 (20 tasks, bar +3 and 0 losses): B 17, FP 20 (survives), D1 17, D2 16, D3 17, D4 16, H1 17, H2 20 (survives).
+Stage 2 (40 fresh tasks, bar +5 and at most 1 loss): B 32, FP 39 (+7, 0 losses, passes), H2 40 (+8, 0 losses, passes).
+Judge ruling: PASS for H2.
+Claim earned: "this version of the skill beats the baseline on Yang-Mills adjacent tasks, at the stated sample, with a Muse subagent proposer."
+Winning variant: H2 (hybrid: two ladder steps plus default-lock, applied selectively on near-balanced tasks by a mechanical ratio rule).
+No pure discovery variant survived Stage 1.
+
+CONTAMINATION: none. 0 of 27 batches reported computation or code execution. Compliance lines seen: "none", "muse.read", "read" (the read values are the brief-read delivery route, not contamination). No respawns needed.
+
+LOG: log.jsonl holds 280 graded records (160 Stage 1, 120 Stage 2), attempts format, prompt lengths recorded per arm.
+
+FILES IN steward-skill/
+- VARIANTS.md: every variant's exact text and source, with the FP reconstruction disclosure.
+- SEED-LEDGER.md: both stages registered before running, with offline discrimination counts.
+- RESULTS-STEWARD-SKILL.md: stage tables, divergences with both choices, judge ruling, winning variant in full.
+- log.jsonl: all graded records.
+- run-summary.txt: this file.
+- harness.py, grade_stage.py, dump_variants.py: the run machinery.
+- briefs/: all brief files (s1_*, s2_*, phase-2 briefs).
+- replies/: all proposer replies, verbatim.
+- stage1_est_selection.json, stage2_est_selection.json, stage2_est_scan.json: task selection records.
+- judge-packet.md: exactly what the judge saw.

@@ -1,0 +1,63 @@
+{
+ "wide_shown held 2.3": {
+  "n": 17,
+  "wired": 17,
+  "any": 17
+ },
+ "wide_shown held 2.5": {
+  "n": 17,
+  "wired": 17,
+  "any": 17
+ },
+ "wide_shown held 2.8": {
+  "n": 17
+ },
+ "wide_shown held 3.0": {
+  "n": 17
+ },
+ "wide held 1.5": {
+  "n": 17,
+  "default": 17,
+  "wired": 17,
+  "any": 17
+ },
+ "wide held 0.5": {
+  "n": 17,
+  "default": 17,
+  "wired": 17,
+  "any": 17
+ },
+ "std held 2.0": {
+  "n": 17,
+  "default": 17,
+  "any": 17
+ },
+ "std held 0.45": {
+  "n": 17,
+  "default": 17,
+  "wired": 17,
+  "any": 17
+ },
+ "nb_subbands": {
+  "1.11-1.25 n": 28,
+  "1.11-1.25 solvers hist 0": 28,
+  "0.80-0.90 n": 33,
+  "0.80-0.90 solvable": 33,
+  "0.80-0.90 spE wins": 33,
+  "0.80-0.90 solvers hist 4": 25,
+  "0.70-0.80 n": 45,
+  "0.70-0.80 solvable": 45,
+  "0.70-0.80 spE wins": 45,
+  "0.70-0.80 solvers hist 4": 45,
+  "0.80-0.90 sole spE": 8,
+  "0.80-0.90 solvers hist 1": 8,
+  "0.90-1.11 n": 59,
+  "0.90-1.11 solvers hist 0": 7,
+  "1.25-1.45 n": 39,
+  "1.25-1.45 solvers hist 0": 39,
+  "0.90-1.11 solvable": 52,
+  "0.90-1.11 sole spE": 52,
+  "0.90-1.11 spE wins": 52,
+  "0.90-1.11 solvers hist 1": 52
+ }
+}

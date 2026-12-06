@@ -1,0 +1,1615 @@
+[
+ {
+  "seed": 33000,
+  "J": 1.2263,
+  "K": 1.0894,
+  "branch": "electric",
+  "ratio": 0.888363369485444,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33001,
+  "J": 0.7277,
+  "K": 1.6359,
+  "branch": "magnetic",
+  "ratio": 2.248041775456919,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33002,
+  "J": 0.9841,
+  "K": 1.6433,
+  "branch": "magnetic",
+  "ratio": 1.6698506249364902,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33003,
+  "J": 0.9237,
+  "K": 0.5699,
+  "branch": "electric",
+  "ratio": 0.616975208400996,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33004,
+  "J": 1.1108,
+  "K": 2.5321,
+  "branch": "magnetic",
+  "ratio": 2.279528267915016,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33005,
+  "J": 1.0071,
+  "K": 0.6698,
+  "branch": "electric",
+  "ratio": 0.665077946579287,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33006,
+  "J": 0.8263,
+  "K": 0.4189,
+  "branch": "electric",
+  "ratio": 0.5069587316955101,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33007,
+  "J": 0.9407,
+  "K": 0.4764,
+  "branch": "electric",
+  "ratio": 0.5064313808865738,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33008,
+  "J": 1.1712,
+  "K": 1.6882,
+  "branch": "magnetic",
+  "ratio": 1.4414275956284153,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33009,
+  "J": 0.8965,
+  "K": 1.0139,
+  "branch": "magnetic",
+  "ratio": 1.1309537088678194,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33010,
+  "J": 0.6231,
+  "K": 0.2603,
+  "branch": "electric",
+  "ratio": 0.41774995987802915,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33011,
+  "J": 0.8782,
+  "K": 0.3103,
+  "branch": "electric",
+  "ratio": 0.3533363698474152,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33012,
+  "J": 0.6896,
+  "K": 0.2115,
+  "branch": "electric",
+  "ratio": 0.306699535962877,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric",
+   "single_plaquette/magnetic"
+  ],
+  "n_solvers": 5,
+  "default_wins": true
+ },
+ {
+  "seed": 33013,
+  "J": 0.9149,
+  "K": 0.4492,
+  "branch": "electric",
+  "ratio": 0.490982621051481,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33014,
+  "J": 1.3998,
+  "K": 1.4433,
+  "branch": "magnetic",
+  "ratio": 1.0310758679811403,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33015,
+  "J": 1.2188,
+  "K": 0.6029,
+  "branch": "electric",
+  "ratio": 0.49466688546110926,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33016,
+  "J": 0.9141,
+  "K": 1.5847,
+  "branch": "magnetic",
+  "ratio": 1.7336177661087409,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33017,
+  "J": 1.351,
+  "K": 1.2195,
+  "branch": "electric",
+  "ratio": 0.9026646928201333,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33018,
+  "J": 0.9243,
+  "K": 0.8618,
+  "branch": "electric",
+  "ratio": 0.9323812614951855,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33019,
+  "J": 1.2127,
+  "K": 0.4869,
+  "branch": "electric",
+  "ratio": 0.40150078337593803,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33020,
+  "J": 0.7882,
+  "K": 0.9934,
+  "branch": "magnetic",
+  "ratio": 1.2603400152245623,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33021,
+  "J": 0.6479,
+  "K": 0.3229,
+  "branch": "electric",
+  "ratio": 0.4983793795338787,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33022,
+  "J": 1.3343,
+  "K": 0.8767,
+  "branch": "electric",
+  "ratio": 0.6570486397361913,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33023,
+  "J": 0.6945,
+  "K": 0.2669,
+  "branch": "electric",
+  "ratio": 0.3843052555795537,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33024,
+  "J": 1.3654,
+  "K": 0.5382,
+  "branch": "electric",
+  "ratio": 0.39417020653288415,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33025,
+  "J": 1.3013,
+  "K": 3.2715,
+  "branch": "magnetic",
+  "ratio": 2.5140244371013605,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33026,
+  "J": 1.3761,
+  "K": 0.7882,
+  "branch": "electric",
+  "ratio": 0.5727781411234648,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33027,
+  "J": 0.9003,
+  "K": 0.2929,
+  "branch": "electric",
+  "ratio": 0.3253359991114073,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33028,
+  "J": 1.2164,
+  "K": 0.4948,
+  "branch": "electric",
+  "ratio": 0.4067740874712266,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33029,
+  "J": 1.0056,
+  "K": 2.3395,
+  "branch": "magnetic",
+  "ratio": 2.326471758154336,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33030,
+  "J": 1.3189,
+  "K": 1.5807,
+  "branch": "magnetic",
+  "ratio": 1.1984987489574646,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33031,
+  "J": 1.2535,
+  "K": 1.1479,
+  "branch": "electric",
+  "ratio": 0.9157558835261267,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33032,
+  "J": 0.7442,
+  "K": 1.9273,
+  "branch": "magnetic",
+  "ratio": 2.5897608169846817,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33033,
+  "J": 0.7532,
+  "K": 0.3833,
+  "branch": "electric",
+  "ratio": 0.5088953797132235,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33034,
+  "J": 1.3996,
+  "K": 1.2916,
+  "branch": "electric",
+  "ratio": 0.9228350957416406,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33035,
+  "J": 1.0219,
+  "K": 0.9526,
+  "branch": "electric",
+  "ratio": 0.9321851453175457,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33036,
+  "J": 1.3806,
+  "K": 0.7874,
+  "branch": "electric",
+  "ratio": 0.5703317398232652,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33037,
+  "J": 0.8076,
+  "K": 1.6503,
+  "branch": "magnetic",
+  "ratio": 2.0434621099554238,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33038,
+  "J": 1.259,
+  "K": 1.2569,
+  "branch": "electric",
+  "ratio": 0.9983320095313741,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33039,
+  "J": 1.0265,
+  "K": 1.5973,
+  "branch": "magnetic",
+  "ratio": 1.5560642961519726,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33040,
+  "J": 1.3234,
+  "K": 2.1729,
+  "branch": "magnetic",
+  "ratio": 1.6419072087048512,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33041,
+  "J": 0.7376,
+  "K": 0.8238,
+  "branch": "magnetic",
+  "ratio": 1.1168655097613882,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33042,
+  "J": 1.2792,
+  "K": 0.8993,
+  "branch": "electric",
+  "ratio": 0.7030175109443403,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33043,
+  "J": 1.0511,
+  "K": 0.4966,
+  "branch": "electric",
+  "ratio": 0.47245742555418135,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33044,
+  "J": 0.7559,
+  "K": 1.3678,
+  "branch": "magnetic",
+  "ratio": 1.8094986109273712,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33045,
+  "J": 1.106,
+  "K": 0.5029,
+  "branch": "electric",
+  "ratio": 0.4547016274864376,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33046,
+  "J": 0.9989,
+  "K": 1.5548,
+  "branch": "magnetic",
+  "ratio": 1.5565121633797177,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33047,
+  "J": 0.9882,
+  "K": 0.4512,
+  "branch": "electric",
+  "ratio": 0.4565877352762599,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33048,
+  "J": 0.8473,
+  "K": 1.5468,
+  "branch": "magnetic",
+  "ratio": 1.8255635548211966,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33049,
+  "J": 1.1823,
+  "K": 1.707,
+  "branch": "magnetic",
+  "ratio": 1.443795990865263,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33050,
+  "J": 1.3386,
+  "K": 0.5121,
+  "branch": "electric",
+  "ratio": 0.3825638727028238,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33051,
+  "J": 1.3453,
+  "K": 1.8042,
+  "branch": "magnetic",
+  "ratio": 1.341113506281127,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33052,
+  "J": 0.9674,
+  "K": 1.6087,
+  "branch": "magnetic",
+  "ratio": 1.6629108951829645,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33053,
+  "J": 0.706,
+  "K": 1.6576,
+  "branch": "magnetic",
+  "ratio": 2.3478753541076487,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33054,
+  "J": 0.8781,
+  "K": 1.5724,
+  "branch": "magnetic",
+  "ratio": 1.790684432297005,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33055,
+  "J": 0.6581,
+  "K": 1.672,
+  "branch": "magnetic",
+  "ratio": 2.5406473180367724,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33056,
+  "J": 0.8224,
+  "K": 0.2722,
+  "branch": "electric",
+  "ratio": 0.33098249027237353,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33057,
+  "J": 0.7172,
+  "K": 0.3939,
+  "branch": "electric",
+  "ratio": 0.5492191857222533,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33058,
+  "J": 0.9918,
+  "K": 0.419,
+  "branch": "electric",
+  "ratio": 0.42246420649324457,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33059,
+  "J": 0.7711,
+  "K": 1.5789,
+  "branch": "magnetic",
+  "ratio": 2.047594345739852,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33060,
+  "J": 0.6262,
+  "K": 0.5308,
+  "branch": "electric",
+  "ratio": 0.8476525071862026,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33061,
+  "J": 0.6128,
+  "K": 0.7129,
+  "branch": "magnetic",
+  "ratio": 1.1633485639686683,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33062,
+  "J": 1.0076,
+  "K": 0.8567,
+  "branch": "electric",
+  "ratio": 0.8502381897578404,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33063,
+  "J": 1.0731,
+  "K": 1.0109,
+  "branch": "electric",
+  "ratio": 0.942037088808126,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33064,
+  "J": 1.3673,
+  "K": 1.3129,
+  "branch": "electric",
+  "ratio": 0.9602135595699554,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33065,
+  "J": 1.2646,
+  "K": 0.4536,
+  "branch": "electric",
+  "ratio": 0.35869049501818756,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33066,
+  "J": 1.2781,
+  "K": 3.7202,
+  "branch": "magnetic",
+  "ratio": 2.9107268601830842,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33067,
+  "J": 0.8493,
+  "K": 1.0084,
+  "branch": "magnetic",
+  "ratio": 1.1873307429647944,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33068,
+  "J": 1.2976,
+  "K": 1.4843,
+  "branch": "magnetic",
+  "ratio": 1.1438810110974105,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33069,
+  "J": 0.8969,
+  "K": 0.4965,
+  "branch": "electric",
+  "ratio": 0.5535734195562493,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33070,
+  "J": 1.2618,
+  "K": 1.3764,
+  "branch": "magnetic",
+  "ratio": 1.0908226343319067,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33071,
+  "J": 1.3838,
+  "K": 1.664,
+  "branch": "magnetic",
+  "ratio": 1.2024859083682613,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33072,
+  "J": 1.1671,
+  "K": 0.9752,
+  "branch": "electric",
+  "ratio": 0.8355753577242738,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33073,
+  "J": 0.9881,
+  "K": 1.4639,
+  "branch": "magnetic",
+  "ratio": 1.4815302094929663,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33074,
+  "J": 0.7525,
+  "K": 2.1571,
+  "branch": "magnetic",
+  "ratio": 2.866578073089701,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33075,
+  "J": 1.3668,
+  "K": 3.7109,
+  "branch": "magnetic",
+  "ratio": 2.7150278021656424,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33076,
+  "J": 1.2804,
+  "K": 2.7044,
+  "branch": "magnetic",
+  "ratio": 2.112152452358638,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33077,
+  "J": 0.9093,
+  "K": 2.343,
+  "branch": "magnetic",
+  "ratio": 2.576707357307819,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33078,
+  "J": 0.8096,
+  "K": 0.8259,
+  "branch": "magnetic",
+  "ratio": 1.020133399209486,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33079,
+  "J": 0.6826,
+  "K": 0.3441,
+  "branch": "electric",
+  "ratio": 0.5041019630823323,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33080,
+  "J": 1.239,
+  "K": 0.4514,
+  "branch": "electric",
+  "ratio": 0.3643260694108152,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33081,
+  "J": 0.9889,
+  "K": 1.6921,
+  "branch": "magnetic",
+  "ratio": 1.7110931337850135,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33082,
+  "J": 0.891,
+  "K": 1.2313,
+  "branch": "magnetic",
+  "ratio": 1.3819304152637486,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33083,
+  "J": 0.7141,
+  "K": 0.4155,
+  "branch": "electric",
+  "ratio": 0.5818512813331467,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33084,
+  "J": 1.2057,
+  "K": 1.1513,
+  "branch": "electric",
+  "ratio": 0.9548809820021564,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33085,
+  "J": 0.9824,
+  "K": 2.7789,
+  "branch": "magnetic",
+  "ratio": 2.8286848534201954,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33086,
+  "J": 0.8056,
+  "K": 0.6918,
+  "branch": "electric",
+  "ratio": 0.858738828202582,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33087,
+  "J": 0.6482,
+  "K": 0.6057,
+  "branch": "electric",
+  "ratio": 0.9344338167232336,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33088,
+  "J": 0.7757,
+  "K": 0.2568,
+  "branch": "electric",
+  "ratio": 0.33105582054918137,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33089,
+  "J": 0.6214,
+  "K": 0.3836,
+  "branch": "electric",
+  "ratio": 0.6173157386546508,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33090,
+  "J": 1.2799,
+  "K": 1.4833,
+  "branch": "magnetic",
+  "ratio": 1.1589186655207437,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33091,
+  "J": 1.1148,
+  "K": 0.4415,
+  "branch": "electric",
+  "ratio": 0.3960351632579835,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33092,
+  "J": 1.0865,
+  "K": 0.7069,
+  "branch": "electric",
+  "ratio": 0.6506212609295904,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33093,
+  "J": 1.1185,
+  "K": 1.7268,
+  "branch": "magnetic",
+  "ratio": 1.5438533750558783,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33094,
+  "J": 1.3044,
+  "K": 0.6098,
+  "branch": "electric",
+  "ratio": 0.4674946335479914,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33095,
+  "J": 1.203,
+  "K": 1.5612,
+  "branch": "magnetic",
+  "ratio": 1.2977556109725685,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33096,
+  "J": 1.3542,
+  "K": 1.2013,
+  "branch": "electric",
+  "ratio": 0.8870920100428297,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33097,
+  "J": 1.3499,
+  "K": 0.638,
+  "branch": "electric",
+  "ratio": 0.47262760204459586,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33098,
+  "J": 0.8415,
+  "K": 2.325,
+  "branch": "magnetic",
+  "ratio": 2.7629233511586455,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33099,
+  "J": 1.0069,
+  "K": 0.684,
+  "branch": "electric",
+  "ratio": 0.6793127420796505,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33100,
+  "J": 0.6388,
+  "K": 1.3107,
+  "branch": "magnetic",
+  "ratio": 2.0518159048215403,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33101,
+  "J": 1.3885,
+  "K": 1.4556,
+  "branch": "magnetic",
+  "ratio": 1.0483255311487216,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33102,
+  "J": 0.7633,
+  "K": 0.7935,
+  "branch": "magnetic",
+  "ratio": 1.039565046508581,
+  "near_balanced": true,
+  "solvers": [
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 1,
+  "default_wins": true
+ },
+ {
+  "seed": 33103,
+  "J": 0.9982,
+  "K": 1.6325,
+  "branch": "magnetic",
+  "ratio": 1.6354437988379082,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33104,
+  "J": 1.3557,
+  "K": 1.6663,
+  "branch": "magnetic",
+  "ratio": 1.229106734528288,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33105,
+  "J": 1.2386,
+  "K": 2.5904,
+  "branch": "magnetic",
+  "ratio": 2.0913935088002584,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33106,
+  "J": 0.6139,
+  "K": 0.6767,
+  "branch": "magnetic",
+  "ratio": 1.1022967910083075,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33107,
+  "J": 0.7196,
+  "K": 1.7569,
+  "branch": "magnetic",
+  "ratio": 2.4414952751528625,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33108,
+  "J": 0.9365,
+  "K": 1.5759,
+  "branch": "magnetic",
+  "ratio": 1.6827549386011746,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33109,
+  "J": 1.2803,
+  "K": 0.919,
+  "branch": "electric",
+  "ratio": 0.7178005155041788,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33110,
+  "J": 0.7294,
+  "K": 0.9666,
+  "branch": "magnetic",
+  "ratio": 1.3251987935289278,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33111,
+  "J": 0.811,
+  "K": 0.9771,
+  "branch": "magnetic",
+  "ratio": 1.2048088779284831,
+  "near_balanced": true,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33112,
+  "J": 0.7607,
+  "K": 0.3145,
+  "branch": "electric",
+  "ratio": 0.41343499408439593,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33113,
+  "J": 0.8284,
+  "K": 0.5647,
+  "branch": "electric",
+  "ratio": 0.6816755190729116,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33114,
+  "J": 0.8197,
+  "K": 0.6994,
+  "branch": "electric",
+  "ratio": 0.8532389898743443,
+  "near_balanced": true,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33115,
+  "J": 0.6833,
+  "K": 0.261,
+  "branch": "electric",
+  "ratio": 0.38196985218791163,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33116,
+  "J": 0.981,
+  "K": 0.4671,
+  "branch": "electric",
+  "ratio": 0.4761467889908257,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33117,
+  "J": 1.1129,
+  "K": 1.7207,
+  "branch": "magnetic",
+  "ratio": 1.5461407134513432,
+  "near_balanced": false,
+  "solvers": [],
+  "n_solvers": 0,
+  "default_wins": false
+ },
+ {
+  "seed": 33118,
+  "J": 0.6801,
+  "K": 0.2702,
+  "branch": "electric",
+  "ratio": 0.3972945155124246,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ },
+ {
+  "seed": 33119,
+  "J": 0.6991,
+  "K": 0.2495,
+  "branch": "electric",
+  "ratio": 0.3568874266914604,
+  "near_balanced": false,
+  "solvers": [
+   "electric_x keep 1",
+   "electric_x keep 2",
+   "electric_x keep 3",
+   "single_plaquette/electric"
+  ],
+  "n_solvers": 4,
+  "default_wins": true
+ }
+]

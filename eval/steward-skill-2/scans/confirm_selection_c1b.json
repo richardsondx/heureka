@@ -1,0 +1,2694 @@
+{
+ "estimation": [
+  {
+   "seed": 70007,
+   "J": 0.6264,
+   "K": 0.6029,
+   "ratio": 0.9624840357598978,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70031,
+   "J": 0.8558,
+   "K": 0.8691,
+   "ratio": 1.0155410142556671,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70060,
+   "J": 0.8117,
+   "K": 0.8267,
+   "ratio": 1.0184797338918319,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70074,
+   "J": 1.0182,
+   "K": 1.0824,
+   "ratio": 1.063052445492045,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70080,
+   "J": 0.8033,
+   "K": 0.7169,
+   "ratio": 0.89244366986182,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70093,
+   "J": 1.1521,
+   "K": 1.1262,
+   "ratio": 0.9775193125596738,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70115,
+   "J": 1.2526,
+   "K": 1.2148,
+   "ratio": 0.9698227686412264,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70122,
+   "J": 1.1507,
+   "K": 1.1342,
+   "ratio": 0.9856609020596159,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70146,
+   "J": 0.7631,
+   "K": 0.7416,
+   "ratio": 0.9718254488271525,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70168,
+   "J": 0.6712,
+   "K": 0.6178,
+   "ratio": 0.9204410011918951,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70176,
+   "J": 0.885,
+   "K": 0.8956,
+   "ratio": 1.0119774011299434,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70208,
+   "J": 1.3803,
+   "K": 1.4453,
+   "ratio": 1.0470912120553502,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70237,
+   "J": 0.8573,
+   "K": 0.8367,
+   "ratio": 0.9759710719701389,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70262,
+   "J": 0.6189,
+   "K": 0.6134,
+   "ratio": 0.9911132654709969,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 70069,
+   "J": 1.0093,
+   "K": 0.8854,
+   "ratio": 0.8772416526305359,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70160,
+   "J": 0.7892,
+   "K": 0.6845,
+   "ratio": 0.8673340091231627,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70181,
+   "J": 0.9749,
+   "K": 0.8091,
+   "ratio": 0.8299312750025645,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 70011,
+   "J": 1.2658,
+   "K": 0.9707,
+   "ratio": 0.7668668036024648,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  },
+  {
+   "seed": 70018,
+   "J": 0.9382,
+   "K": 0.5196,
+   "ratio": 0.5538264762310807,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  },
+  {
+   "seed": 70028,
+   "J": 1.3332,
+   "K": 0.7957,
+   "ratio": 0.5968346834683468,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  }
+ ],
+ "spectral": [
+  {
+   "seed": 71001,
+   "J": 1.009,
+   "shown": [
+    {
+     "J": 1.009,
+     "K": 0.3027,
+     "E0": -8.117785888570364,
+     "gap": 1.994551934800521
+    },
+    {
+     "J": 1.009,
+     "K": 1.009,
+     "E0": -8.620004871661964,
+     "gap": 1.7042500802454423
+    },
+    {
+     "J": 1.009,
+     "K": 2.018,
+     "E0": -10.546576252482138,
+     "gap": 0.8028103147443097
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.5225,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71003,
+   "J": 1.295,
+   "shown": [
+    {
+     "J": 1.295,
+     "K": 0.3885,
+     "E0": -10.418763851039234,
+     "gap": 2.5599056051205453
+    },
+    {
+     "J": 1.295,
+     "K": 1.295,
+     "E0": -11.063336282261858,
+     "gap": 2.1873179919899233
+    },
+    {
+     "J": 1.295,
+     "K": 2.59,
+     "E0": -13.535992316119284,
+     "gap": 1.0303660630266833
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 3.2375,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71005,
+   "J": 1.0201,
+   "shown": [
+    {
+     "J": 1.0201,
+     "K": 0.306,
+     "E0": -8.207080428640099,
+     "gap": 2.0164987739215894
+    },
+    {
+     "J": 1.0201,
+     "K": 1.0201,
+     "E0": -8.714833468367047,
+     "gap": 1.7229985201767732
+    },
+    {
+     "J": 1.0201,
+     "K": 2.0402,
+     "E0": -10.6625990437631,
+     "gap": 0.8116420238559368
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.5503,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71007,
+   "J": 0.751,
+   "shown": [
+    {
+     "J": 0.751,
+     "K": 0.2253,
+     "E0": -6.0420784958536595,
+     "gap": 1.4845475748614305
+    },
+    {
+     "J": 0.751,
+     "K": 0.751,
+     "E0": -6.415880732029863,
+     "gap": 1.2684755304899085
+    },
+    {
+     "J": 0.751,
+     "K": 1.502,
+     "E0": -7.849830292977291,
+     "gap": 0.5975327516085178
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 1.8775,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71009,
+   "J": 0.9237,
+   "shown": [
+    {
+     "J": 0.9237,
+     "K": 0.2771,
+     "E0": -7.431512138450383,
+     "gap": 1.8259358113279598
+    },
+    {
+     "J": 0.9237,
+     "K": 0.9237,
+     "E0": -7.891277006892104,
+     "gap": 1.5601742310432911
+    },
+    {
+     "J": 0.9237,
+     "K": 1.8474,
+     "E0": -9.654977685250497,
+     "gap": 0.7349414149944149
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.3093,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71011,
+   "J": 1.2839,
+   "shown": [
+    {
+     "J": 1.2839,
+     "K": 0.3852,
+     "E0": -10.329469311800644,
+     "gap": 2.537958765529062
+    },
+    {
+     "J": 1.2839,
+     "K": 1.2839,
+     "E0": -10.968507685556748,
+     "gap": 2.1685695520585764
+    },
+    {
+     "J": 1.2839,
+     "K": 2.5678,
+     "E0": -13.419969524838242,
+     "gap": 1.0215343539149977
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 3.2098,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71013,
+   "J": 1.0333,
+   "shown": [
+    {
+     "J": 1.0333,
+     "K": 0.31,
+     "E0": -8.31329161183784,
+     "gap": 2.042585632025017
+    },
+    {
+     "J": 1.0333,
+     "K": 1.0333,
+     "E0": -8.827602610394726,
+     "gap": 1.7452939622572705
+    },
+    {
+     "J": 1.0333,
+     "K": 2.0666,
+     "E0": -10.800572092854107,
+     "gap": 0.8221445968536294
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.5833,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71015,
+   "J": 0.8685,
+   "shown": [
+    {
+     "J": 0.8685,
+     "K": 0.2606,
+     "E0": -6.9874256034834525,
+     "gap": 1.716809015932255
+    },
+    {
+     "J": 0.8685,
+     "K": 0.8685,
+     "E0": -7.419696958412688,
+     "gap": 1.4669387459793395
+    },
+    {
+     "J": 0.8685,
+     "K": 1.737,
+     "E0": -9.07799947996106,
+     "gap": 0.6910215642769408
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.1713,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71017,
+   "J": 1.0416,
+   "shown": [
+    {
+     "J": 1.0416,
+     "K": 0.3125,
+     "E0": -8.380071295346886,
+     "gap": 2.058991151832349
+    },
+    {
+     "J": 1.0416,
+     "K": 1.0416,
+     "E0": -8.89851048000304,
+     "gap": 1.759313065989712
+    },
+    {
+     "J": 1.0416,
+     "K": 2.0832,
+     "E0": -10.887327873721873,
+     "gap": 0.8287484874505893
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.604,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 71101,
+   "J": 0.9111,
+   "shown": [
+    {
+     "J": 0.9111,
+     "K": 0.5467,
+     "E0": -7.458220184861417,
+     "gap": 1.730409881329968
+    },
+    {
+     "J": 0.9111,
+     "K": 0.9111,
+     "E0": -7.783633734956577,
+     "gap": 1.5388922181482654
+    },
+    {
+     "J": 0.9111,
+     "K": 1.2755,
+     "E0": -8.316187845542943,
+     "gap": 1.2589408702793605
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.41,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71103,
+   "J": 0.8685,
+   "shown": [
+    {
+     "J": 0.8685,
+     "K": 0.5211,
+     "E0": -7.109474298204467,
+     "gap": 1.6495156528527657
+    },
+    {
+     "J": 0.8685,
+     "K": 0.8685,
+     "E0": -7.419696958412688,
+     "gap": 1.4669387459793395
+    },
+    {
+     "J": 0.8685,
+     "K": 1.2159,
+     "E0": -7.927417985257612,
+     "gap": 1.2000459128952912
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.3908,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71105,
+   "J": 1.1974,
+   "shown": [
+    {
+     "J": 1.1974,
+     "K": 0.7184,
+     "E0": -9.80179888175978,
+     "gap": 2.2742000818183348
+    },
+    {
+     "J": 1.1974,
+     "K": 1.1974,
+     "E0": -10.229528080602607,
+     "gap": 2.0224668444855176
+    },
+    {
+     "J": 1.1974,
+     "K": 1.6764,
+     "E0": -10.929593183802332,
+     "gap": 1.654469385713865
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.5388,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71107,
+   "J": 0.9256,
+   "shown": [
+    {
+     "J": 0.9256,
+     "K": 0.5554,
+     "E0": -7.576916071228453,
+     "gap": 1.7579492906283818
+    },
+    {
+     "J": 0.9256,
+     "K": 0.9256,
+     "E0": -7.907508928850653,
+     "gap": 1.5633834234640034
+    },
+    {
+     "J": 0.9256,
+     "K": 1.2958,
+     "E0": -8.448539671412634,
+     "gap": 1.2789761791303595
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.4165,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71109,
+   "J": 1.173,
+   "shown": [
+    {
+     "J": 1.173,
+     "K": 0.7038,
+     "E0": -9.602087912255419,
+     "gap": 2.227843247894416
+    },
+    {
+     "J": 1.173,
+     "K": 1.173,
+     "E0": -10.021076030187805,
+     "gap": 1.9812540576094442
+    },
+    {
+     "J": 1.173,
+     "K": 1.6422,
+     "E0": -10.706806328966248,
+     "gap": 1.6207873987636017
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.5279,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71111,
+   "J": 1.1388,
+   "shown": [
+    {
+     "J": 1.1388,
+     "K": 0.6833,
+     "E0": -9.322142117734368,
+     "gap": 2.1628808992024613
+    },
+    {
+     "J": 1.1388,
+     "K": 1.1388,
+     "E0": -9.728901434934198,
+     "gap": 1.923488594037143
+    },
+    {
+     "J": 1.1388,
+     "K": 1.5943,
+     "E0": -10.39460323546522,
+     "gap": 1.5735480056490605
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.5125,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71113,
+   "J": 0.8192,
+   "shown": [
+    {
+     "J": 0.8192,
+     "K": 0.4915,
+     "E0": -6.70589550612024,
+     "gap": 1.555888989112785
+    },
+    {
+     "J": 0.8192,
+     "K": 0.8192,
+     "E0": -6.9985212991729115,
+     "gap": 1.3836686479058988
+    },
+    {
+     "J": 0.8192,
+     "K": 1.1469,
+     "E0": -7.477457116517035,
+     "gap": 1.13190956193462
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.3686,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71115,
+   "J": 1.1172,
+   "shown": [
+    {
+     "J": 1.1172,
+     "K": 0.6703,
+     "E0": -9.145300619301237,
+     "gap": 2.1218713317658437
+    },
+    {
+     "J": 1.1172,
+     "K": 1.1172,
+     "E0": -9.54437011161617,
+     "gap": 1.887005143359941
+    },
+    {
+     "J": 1.1172,
+     "K": 1.5641,
+     "E0": -10.19751533127762,
+     "gap": 1.5436697024564587
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.5027,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  },
+  {
+   "seed": 71117,
+   "J": 1.1868,
+   "shown": [
+    {
+     "J": 1.1868,
+     "K": 0.7121,
+     "E0": -9.715066431270921,
+     "gap": 2.2540458402983248
+    },
+    {
+     "J": 1.1868,
+     "K": 1.1868,
+     "E0": -10.13897104230761,
+     "gap": 2.0045629288753712
+    },
+    {
+     "J": 1.1868,
+     "K": 1.6615,
+     "E0": -10.832733417713712,
+     "gap": 1.6398717866726322
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.5341,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  }
+ ]
+}

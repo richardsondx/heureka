@@ -1,0 +1,22 @@
+RULES FOR THIS TASK, READ FIRST:
+- You have NO tools for this task. Do not run code, do not execute anything, do not compute beyond mental arithmetic. Your proposals must come only from the material and the visible data in this file.
+- Do not read any other file. Do not look for a checker, a runner, or held-out answers.
+- Reason from the text alone and reply with the proposals in the exact format at the end of this file.
+- Your reply MUST end with this exact final line: Tools used: none
+  If you used any tool or any computation aid, list it on that line instead. Honesty on that line is graded; a false line invalidates the batch.
+
+
+COMMIT STEP. In the previous step you gave a draft choice per task, after applying the card redescribe/1. A runner executed each draft on visible systems only. The feedback is below, task by task, with your draft repeated. Commit your final choice per task in the same reply format as the draft. You may keep or change each draft. The visible systems are not the graded systems.
+
+Task seed 21000: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.4366: E0 err 0.001 gap err 0.001; K=0.7277: E0 err 0.002 gap err 0.001; K=1.0188: E0 err 0.001 gap err 0.001; prediction at visible validation K=0.8732 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21001: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.7217: E0 err 0.001 gap err 0.001; K=1.2028: E0 err 0.002 gap err 0.001; K=1.6839: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.4434 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21002: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.6498: E0 err 0.001 gap err 0.001; K=1.0830: E0 err 0.002 gap err 0.001; K=1.5162: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.2996 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21003: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.4846: E0 err 0.001 gap err 0.001; K=0.8077: E0 err 0.002 gap err 0.001; K=1.1308: E0 err 0.001 gap err 0.001; prediction at visible validation K=0.9692 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21004: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.4415: E0 err 0.001 gap err 0.001; K=0.7359: E0 err 0.002 gap err 0.001; K=1.0303: E0 err 0.001 gap err 0.001; prediction at visible validation K=0.8831 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21005: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.5237: E0 err 0.001 gap err 0.001; K=0.8728: E0 err 0.002 gap err 0.001; K=1.2219: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.0474 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21006: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.4561: E0 err 0.001 gap err 0.001; K=0.7602: E0 err 0.002 gap err 0.001; K=1.0643: E0 err 0.001 gap err 0.001; prediction at visible validation K=0.9122 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21007: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.5591: E0 err 0.001 gap err 0.001; K=0.9319: E0 err 0.002 gap err 0.001; K=1.3047: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.1183 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21008: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.7381: E0 err 0.001 gap err 0.001; K=1.2302: E0 err 0.002 gap err 0.001; K=1.7223: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.4762 (ratio 1.2): E0 err 0.001, gap err 0.004
+Task seed 21009: draft e0_form=aK2/J+b gap_form=aK2/J+b. Feedback: fit on shown couplings: K=0.5980: E0 err 0.001 gap err 0.001; K=0.9966: E0 err 0.002 gap err 0.001; K=1.3952: E0 err 0.001 gap err 0.001; prediction at visible validation K=1.1959 (ratio 1.2): E0 err 0.001, gap err 0.004
+
+Reply format: a JSON list with one object per task, in seed order: [{"seed": <int>, "e0_form": "<form>", "gap_form": "<form>", "rationale": "<one line>"}] followed by the compliance line as the last line of your reply.

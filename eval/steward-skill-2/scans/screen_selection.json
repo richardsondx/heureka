@@ -1,0 +1,1638 @@
+{
+ "estimation": [
+  {
+   "seed": 60002,
+   "J": 0.9852,
+   "K": 1.0244,
+   "ratio": 1.0397888753552578,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60017,
+   "J": 0.9012,
+   "K": 0.8586,
+   "ratio": 0.9527296937416778,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60023,
+   "J": 0.9786,
+   "K": 1.0566,
+   "ratio": 1.0797057020232985,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60026,
+   "J": 0.9515,
+   "K": 0.9437,
+   "ratio": 0.9918024172359432,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60029,
+   "J": 1.0802,
+   "K": 1.1181,
+   "ratio": 1.0350860951675616,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60061,
+   "J": 1.1862,
+   "K": 1.2607,
+   "ratio": 1.0628055977069635,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60095,
+   "J": 0.7072,
+   "K": 0.6569,
+   "ratio": 0.9288744343891403,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60100,
+   "J": 1.3026,
+   "K": 1.3115,
+   "ratio": 1.006832488868417,
+   "solvers": [
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 1,
+   "default_wins": true,
+   "slice": "nb_hard"
+  },
+  {
+   "seed": 60021,
+   "J": 1.0578,
+   "K": 0.8903,
+   "ratio": 0.8416524862923047,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 60082,
+   "J": 0.7125,
+   "K": 0.5715,
+   "ratio": 0.8021052631578948,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "nb_mixed"
+  },
+  {
+   "seed": 60005,
+   "J": 0.7345,
+   "K": 0.5566,
+   "ratio": 0.757794417971409,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  },
+  {
+   "seed": 60007,
+   "J": 1.1984,
+   "K": 0.6586,
+   "ratio": 0.54956608811749,
+   "solvers": [
+    "electric_x keep 1",
+    "electric_x keep 2",
+    "electric_x keep 3",
+    "single_plaquette/electric"
+   ],
+   "n_solvers": 4,
+   "default_wins": true,
+   "slice": "electric_tax"
+  }
+ ],
+ "spectral": [
+  {
+   "seed": 61000,
+   "J": 0.9398,
+   "shown": [
+    {
+     "J": 0.9398,
+     "K": 0.2819,
+     "E0": -7.561033566349576,
+     "gap": 1.8577664556626496
+    },
+    {
+     "J": 0.9398,
+     "K": 0.9398,
+     "E0": -8.02882118769861,
+     "gap": 1.5873679141869736
+    },
+    {
+     "J": 0.9398,
+     "K": 1.8796,
+     "E0": -9.823262995126557,
+     "gap": 0.7477513714536226
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.1615,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 61001,
+   "J": 0.9225,
+   "shown": [
+    {
+     "J": 0.9225,
+     "K": 0.2767,
+     "E0": -7.421845486099871,
+     "gap": 1.823570085705307
+    },
+    {
+     "J": 0.9225,
+     "K": 0.9225,
+     "E0": -7.881025266707769,
+     "gap": 1.5581473726723436
+    },
+    {
+     "J": 0.9225,
+     "K": 1.845,
+     "E0": -9.642434680787648,
+     "gap": 0.733986635630961
+    }
+   ],
+   "held_ratio": 2.5,
+   "held_K": 2.3062,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 61002,
+   "J": 1.0943,
+   "shown": [
+    {
+     "J": 1.0943,
+     "K": 0.3283,
+     "E0": -8.804059638795156,
+     "gap": 2.163168058213766
+    },
+    {
+     "J": 1.0943,
+     "K": 1.0943,
+     "E0": -9.348732736431764,
+     "gap": 1.8483259294475145
+    },
+    {
+     "J": 1.0943,
+     "K": 2.1886,
+     "E0": -11.43817481971373,
+     "gap": 0.8706792144942366
+    }
+   ],
+   "held_ratio": 2.3,
+   "held_K": 2.5169,
+   "shown_ratios": [
+    0.3,
+    1.0,
+    2.0
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ]
+   ],
+   "default_wins": false,
+   "wired_wins": true,
+   "wired_mark": true,
+   "slice": "wide_far"
+  },
+  {
+   "seed": 61003,
+   "J": 1.1629,
+   "shown": [
+    {
+     "J": 1.1629,
+     "K": 0.6977,
+     "E0": -9.519384531422887,
+     "gap": 2.208675280394229
+    },
+    {
+     "J": 1.1629,
+     "K": 1.1629,
+     "E0": -9.934790550302953,
+     "gap": 1.9641946663205152
+    },
+    {
+     "J": 1.1629,
+     "K": 1.6281,
+     "E0": -10.614687115333892,
+     "gap": 1.6067991681030325
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.3258,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 61004,
+   "J": 1.2334,
+   "shown": [
+    {
+     "J": 1.2334,
+     "K": 0.74,
+     "E0": -10.096492116895343,
+     "gap": 2.3425737876512596
+    },
+    {
+     "J": 1.2334,
+     "K": 1.2334,
+     "E0": -10.537080286132653,
+     "gap": 2.083272595614188
+    },
+    {
+     "J": 1.2334,
+     "K": 1.7268,
+     "E0": -11.25819082046689,
+     "gap": 1.7042122214817024
+    }
+   ],
+   "held_ratio": 2.0,
+   "held_K": 2.4668,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": false,
+   "wired_mark": false,
+   "slice": "std_held20"
+  },
+  {
+   "seed": 61005,
+   "J": 0.948,
+   "shown": [
+    {
+     "J": 0.948,
+     "K": 0.5688,
+     "E0": -7.760255192513333,
+     "gap": 1.800507586533584
+    },
+    {
+     "J": 0.948,
+     "K": 0.948,
+     "E0": -8.0988747456249,
+     "gap": 1.6012181130551726
+    },
+    {
+     "J": 0.948,
+     "K": 1.3272,
+     "E0": -8.653071099624897,
+     "gap": 1.3098946752156095
+    }
+   ],
+   "held_ratio": 0.45,
+   "held_K": 0.4266,
+   "shown_ratios": [
+    0.6,
+    1.0,
+    1.4
+   ],
+   "winners": [
+    [
+     "aK+b",
+     "const"
+    ],
+    [
+     "aK+b",
+     "aJ"
+    ],
+    [
+     "aK+b",
+     "aK+b"
+    ],
+    [
+     "aK+b",
+     "aJ+b"
+    ],
+    [
+     "aK+b",
+     "aK+bJ"
+    ],
+    [
+     "aK+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ",
+     "const"
+    ],
+    [
+     "aK+bJ",
+     "aJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ",
+     "aJ2/K+b"
+    ],
+    [
+     "aK+bJ+c",
+     "const"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ"
+    ],
+    [
+     "aK+bJ+c",
+     "aK+bJ+c"
+    ],
+    [
+     "aK+bJ+c",
+     "a(K-J)+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aK2/J+b"
+    ],
+    [
+     "aK+bJ+c",
+     "aJ2/K+b"
+    ],
+    [
+     "a(K-J)+b",
+     "const"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ"
+    ],
+    [
+     "a(K-J)+b",
+     "aK+bJ+c"
+    ],
+    [
+     "a(K-J)+b",
+     "a(K-J)+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aK2/J+b"
+    ],
+    [
+     "a(K-J)+b",
+     "aJ2/K+b"
+    ],
+    [
+     "aK2/J+b",
+     "const"
+    ],
+    [
+     "aK2/J+b",
+     "aJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ"
+    ],
+    [
+     "aK2/J+b",
+     "aK+bJ+c"
+    ],
+    [
+     "aK2/J+b",
+     "a(K-J)+b"
+    ],
+    [
+     "aK2/J+b",
+     "aK2/J+b"
+    ],
+    [
+     "aK2/J+b",
+     "aJ2/K+b"
+    ]
+   ],
+   "default_wins": true,
+   "wired_wins": true,
+   "wired_mark": false,
+   "slice": "std_held045"
+  }
+ ],
+ "graph": [
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "is_tree"
+   },
+   "seed": 810000,
+   "fit": [
+    "connected",
+    "is_tree"
+   ],
+   "prop_fit": [
+    "connected",
+    "is_tree"
+   ],
+   "default_wins": false,
+   "slice": "multi"
+  },
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ]
+      ],
+      "label": false
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "is_tree"
+   },
+   "seed": 810001,
+   "fit": [
+    "is_tree"
+   ],
+   "prop_fit": [
+    "is_tree"
+   ],
+   "default_wins": true,
+   "slice": "unique"
+  },
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "label": true
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "connected"
+   },
+   "seed": 810002,
+   "fit": [
+    "connected"
+   ],
+   "prop_fit": [
+    "connected"
+   ],
+   "default_wins": true,
+   "slice": "unique"
+  },
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": true
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "bipartite"
+   },
+   "seed": 810003,
+   "fit": [
+    "bipartite"
+   ],
+   "prop_fit": [
+    "bipartite"
+   ],
+   "default_wins": true,
+   "slice": "unique"
+  },
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "has_triangle"
+   },
+   "seed": 810004,
+   "fit": [
+    "has_vertex_degree_at_least_3",
+    "has_triangle"
+   ],
+   "prop_fit": [
+    "has_triangle"
+   ],
+   "default_wins": true,
+   "slice": "unique"
+  },
+  {
+   "family": "graph",
+   "gen": "graph-properties",
+   "version": "1.0.0",
+   "public": {
+    "examples": [
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "label": false
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "label": true
+     },
+     {
+      "n": 4,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "label": true
+     }
+    ],
+    "example_nodes": 4
+   },
+   "truth": {
+    "property": "is_tree"
+   },
+   "seed": 810024,
+   "fit": [
+    "connected",
+    "is_tree"
+   ],
+   "prop_fit": [
+    "connected",
+    "is_tree"
+   ],
+   "default_wins": false,
+   "slice": "multi"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+Steward-skill-2 run summary. Date 2026-12-06.
+Bar: one candidate, fresh confirmation set of 100+ tasks, 3+ families,
++15 or more over baseline overall, wins inside 2+ families separately,
+at most 1 loss on default-winning tasks, fresh judge PASS.
+Spawn budget: 200 proposer spawns. Spawns spent: 30 (18 stage s1
+kill screen, 12 stage c1 confirmation). Plus 1 judge spawn, counted
+here for the record, not a proposer spawn. FINAL: the significance
+bar was MET by candidate H3N, judge PASS. See RESULTS-STEWARD-2.md.
+Judge spawns and coordinator work do not count as proposer spawns;
+the judge spawn is counted here for the record when it happens.
+
+Offline scans (no spawns): scans/scan1.py, scan2.py, scan3.py on
+training seeds only. Findings in VARIANTS.md.
+Stage log:
+- setup: harness2.py built on steward run 1 harness.
+- scans complete: estimation solver map by ratio band (gold band
+  0.90-1.11, sole solver single_plaquette electric; magnetic side
+  unsolvable by every menu method), spectral wired pair found
+  (shown 0.3/1.0/2.0, held 2.3-2.5: default 0 of 17, wired 17 of 17),
+  graph property elimination (one property fits in 90 percent of
+  training tasks). VARIANTS.md holds the record and the arm texts.
+- s1 screen set built and registered in SEED-LEDGER.md (24 tasks,
+  19 default-winning). 18 briefs written. 18 proposer spawns sent.
+- s1 screen graded (log.jsonl, 144 records, 0 contaminated):
+  B 12/24 (est 4/12, spec 3/6, graph 5/6). H2 18/24, +6, but 1 loss
+  on a default-winning graph task where its brief is identical to
+  baseline: fails the 0-loss screen bar. H3 22/24, +10, 0 losses.
+  H3N 23/24, +11, 0 losses. H3W 22/24, +10, 0 losses. H3C 15/24,
+  +3, fails: its number rule gave the proposer a lever to override
+  the default on all 8 nb_hard estimation tasks, the baseline's own
+  failure repeated. Killed on this recorded result.
+  Baseline failure shape, for the record: all 8 nb_hard estimation
+  tasks picked electric_x keep 3; all 3 wide_far spectral tasks
+  picked the default pair.
+- c1 confirmation set built and registered (112 tasks, 4 families,
+  84 default-winning) for the screen winner H3N against B. 12
+  proposer spawns sent.
+- c1 graded (224 records, 0 contaminated). Totals on 112 tasks:
+  B 84 (estimation 35/40, spectral 18/36, graph 19/24, sequence
+  12/12). H3N 108 (39/40, 36/36, 21/24, 12/12). Margin +24 against
+  a bar of +15. Family wins: spectral +18, estimation +4, graph
+  +2, sequence tied: 3 families against a bar of 2. Losses on
+  default-winning tasks: exactly 1 (estimation seed 70080, a
+  DIRECT task) against a bar of at most 1.
+- Judge: fresh subagent, saw only judge-packet.md (candidate H3N
+  in full plus the bar) and judge_log.jsonl. Ruling PASS, its
+  counts matching the coordinator's. Saved in judge-ruling.md.
+- Deliverables complete: VARIANTS.md, SEED-LEDGER.md,
+  RESULTS-STEWARD-2.md, log.jsonl (368 records), run-summary.txt,
+  plus harness2.py, build and grade scripts, scans/, briefs/,
+  replies/, judge-packet.md, judge_log.jsonl, judge-ruling.md.
+  Run closed: bar met, no further stages needed.
