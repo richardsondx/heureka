@@ -4,7 +4,21 @@ Repeatable workflows for finding new ideas, taken from how the people who built 
 
 Named for Archimedes' word at the moment of discovery: heureka, I have found it. Built with Steward, an agent coordination method that separates proposer, grader, and judge. This repo was previously called Discovery Skills.
 
-## Status, stated plainly
+## Status: DEPRECATED (Dec 7, 2026)
+
+**This project is deprecated as a general discovery system. No further coverage work will be done, and coverage will not be expanded to other sciences.**
+
+A fresh pre-registered test on Dec 7, 2026 (30 new tasks, including a family no rule was built for, exact checkers, baseline run twice) found: baseline 51 of 60 pooled, Heureka prose before a choice 26 of 30 (no gain), Heureka prose after a choice 26 of 30 (0 answers changed), and the generic H3N procedure without its pocket-specific rules 48 of 60 pooled. That repeats every earlier test: the discovery moves in `skills/` tied or lost against a plain baseline in every completed test.
+
+What stays, and why:
+
+- The evaluation record in `eval/` stays. It is a clean negative result, graded by exact checkers, and it is the valuable part of this project.
+- H3N in `eval/steward-skill-2/` stays as a narrow, labeled artifact. Its one win (108 of 112 against baseline 84 of 112) came from specific rules for specific task pockets found by scanning the task generator. It is not evidence for a general discovery method.
+- The coverage maps in `coverage/` stay as historical source material. They are not a claim that more coverage improves an agent.
+
+What would reopen this project: a pre-registered win, by a bar fixed before the run, on task families the method was not designed for, repeated by a second model type. For any new science, a checker-graded win on tasks from that science would have to come before any mapping work.
+
+## Status before deprecation, stated plainly
 
 This repo contains two different things, and they have different evidence behind them. Read this section before citing either.
 
@@ -73,6 +87,8 @@ The testing in this repo adds one rule to that loop: a move earns a place in the
 Historical moves are the seed set. New workflows may be invented and logged as candidates, per `INNOVATE.md`. A candidate is promoted only by beating the baseline under the evaluation standard above.
 
 ## Sciences
+
+Coverage work is stopped (see the deprecation notice above). No new sciences will be added.
 
 - Covered: mathematics. The coverage map is `coverage/COVERAGE-MATH.md`: 87 breakthroughs mapped to the skills in `skills/`.
 - Mapped: physics. `coverage/COVERAGE-PHYSICS.md` is a breakthrough coverage map: 62 entries, each mapped to the skill it used. It is a map, nothing more.
