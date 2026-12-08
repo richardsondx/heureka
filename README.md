@@ -13,7 +13,7 @@ A fresh pre-registered test on Dec 7, 2026 (30 new tasks, including a family no 
 What stays, and why:
 
 - The evaluation record in `eval/` stays. It is a clean negative result, graded by exact checkers, and it is the valuable part of this project.
-- H3N in `eval/steward-skill-2/` stays as a narrow, labeled artifact. Its one win (108 of 112 against baseline 84 of 112) came from specific rules for specific task pockets found by scanning the task generator. It is not evidence for a general discovery method.
+- H3N is promoted, as a narrow, labeled tool only, at `tools/h3n-pocket-check/TOOL.md` (promoted Dec 8, 2026). Its win (108 of 112 against baseline 84 of 112, judge PASS, replicated at +22 on a fresh set) came from specific rules for specific task pockets found by scanning the task generator. The promotion covers that tool, with its limits attached. It is not evidence for a general discovery method, and it does not change the deprecation above. The full test record stays in `eval/steward-skill-2/`.
 - The coverage maps in `coverage/` stay as historical source material. They are not a claim that more coverage improves an agent.
 
 What would reopen this project: a pre-registered win, by a bar fixed before the run, on task families the method was not designed for, repeated by a second model type. For any new science, a checker-graded win on tasks from that science would have to come before any mapping work.
@@ -23,7 +23,7 @@ What would reopen this project: a pre-registered win, by a bar fixed before the 
 This repo contains two different things, and they have different evidence behind them. Read this section before citing either.
 
 1. **A library of discovery moves** (in `skills/`): structured workflows extracted from named historical breakthroughs. As guidance material for an AI agent, these moves were tested repeatedly against a plain baseline and did **not** beat it. The negative record is in `eval/`.
-2. **H3N, a tested hybrid procedure** (in `eval/steward-skill-2/`): a short reasoning procedure built from the failure evidence. It uses a locked default, a two-step check in a mechanically defined band, and specific rules for specific task pockets. H3N passed a controlled internal evaluation, described below.
+2. **H3N, a tested hybrid procedure** (promoted as a narrow tool at `tools/h3n-pocket-check/TOOL.md`, test record in `eval/steward-skill-2/`): a short reasoning procedure built from the failure evidence. It uses a locked default, a two-step check in a mechanically defined band, and specific rules for specific task pockets. H3N passed a controlled internal evaluation, described below.
 
 Two source rules hold throughout: a move counts as historical only when it rests on real, named breakthroughs, and an invented move is always marked as a candidate. Failures are published in `eval/` alongside the wins, in `eval/FAILURES.md` and the result files.
 
@@ -108,6 +108,7 @@ The root holds only the entry files. Everything else sits in one of five folders
 - `coverage/`: the mathematics and physics coverage maps, the discovery ledger, and the sequence record
 - `engine/`: the general simulation engine, its generators, its checkers, and its sample and mathematics run records
 - `eval/`: the evaluation record that supports the claims in this README, including both steward runs, the result summaries, the failure library, and the attempt log format
+- `tools/`: promoted tools. Currently one: `tools/h3n-pocket-check/`, the H3N pocket check, promoted as a narrow, labeled tool on Dec 8, 2026
 - `design/`: the architecture, the utilization guide, the independent review summary, and the design review syntheses
 
 ## Author
