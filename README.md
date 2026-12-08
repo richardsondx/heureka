@@ -1,12 +1,12 @@
 # Heureka
 
-Repeatable workflows for finding new ideas, taken from how the people who built mathematics actually found theirs.
+An archive of discovery moves taken from how the people who built mathematics found theirs, the test record that judged them, and one narrow tool that passed.
 
 Named for Archimedes' word at the moment of discovery: heureka, I have found it. Built with Steward, an agent coordination method that separates proposer, grader, and judge. This repo was previously called Discovery Skills.
 
-## Status: DEPRECATED (Dec 7, 2026)
+## Status: the general discovery system is deprecated (Dec 7, 2026)
 
-**This project is deprecated as a general discovery system. No further coverage work will be done, and coverage will not be expanded to other sciences.**
+**Heureka as a general discovery system is deprecated. No further coverage work will be done, and coverage will not be expanded to other sciences. The evaluation record and the promoted H3N tool stay as they are.**
 
 A fresh pre-registered test on Dec 7, 2026 (30 new tasks, including a family no rule was built for, exact checkers, baseline run twice) found: baseline 51 of 60 pooled, Heureka prose before a choice 26 of 30 (no gain), Heureka prose after a choice 26 of 30 (0 answers changed), and the generic H3N procedure without its pocket-specific rules 48 of 60 pooled. That repeats every earlier test: the discovery moves in `skills/` tied or lost against a plain baseline in every completed test.
 
@@ -18,7 +18,7 @@ What stays, and why:
 
 What would reopen this project: a pre-registered win, by a bar fixed before the run, on task families the method was not designed for, repeated by a second model type. For any new science, a checker-graded win on tasks from that science would have to come before any mapping work.
 
-## Status before deprecation, stated plainly
+## What is in this repo, stated plainly
 
 This repo contains two different things, and they have different evidence behind them. Read this section before citing either.
 
