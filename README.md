@@ -1,21 +1,23 @@
 # Heureka
 
-Heureka holds two narrow tools for AI agents, plus the test record that shaped them.
+I built Heureka to test a simple idea: would an AI agent solve harder problems if I gave it the tricks that famous mathematicians used? I ran the tests, and the answer was mostly no. The tricks did not beat a plain agent working on its own.
 
-Named for Archimedes' word at the moment of discovery: heureka, I have found it. Built with Steward, an agent coordination method that separates proposer, grader, and judge.
+Two tools survived the tests, and they are what this repo holds now, along with the full test record, failures included.
+
+The name comes from Archimedes' word at the moment of discovery: heureka, I have found it. The work was built with Steward, a way of running agents where one agent proposes, a separate checker grades, and a judge settles disputes.
 
 ## How Heureka works now
 
-Each tool is opt-in. A tool runs only when its stated trigger fires on a named task.
+An agent uses a tool here only for a task the tool was made for. Each tool says in plain terms which tasks it fits.
 
-1. The agent names the task, or one open leaf of a larger goal.
-2. The agent checks the tool triggers against that task.
-3. When no trigger fires, the agent uses its plain default and the tools stay silent.
-4. When a trigger fires, the agent runs the tool steps inside the stated scope.
-5. A separate checker or verifier grades the result.
-6. A partial result saves one exact next step, and the parent goal stays unresolved.
+1. The agent names the task. For a big goal, the agent names one open step of it.
+2. The agent reads the tool's description of the tasks it fits, and checks the task against it.
+3. When the task does not fit, the agent works in its usual way and the tool stays out of it.
+4. When the task fits, the agent follows the tool's steps, and stays inside the limits the tool states.
+5. A separate checker grades what the tool produced.
+6. When a step finishes and the larger goal is still open, the agent writes down the exact next step. The goal stays open until its own proof or answer passes a separate check.
 
-That is the whole system today. The earlier general discovery system is gone from this repo. The section below gives the reason and the date.
+That is the whole system today. The earlier version of Heureka, a general set of discovery tricks for any problem, is gone from this repo. A section below gives the reason and the date.
 
 ## The two tools
 
@@ -35,8 +37,8 @@ That is the whole system today. The earlier general discovery system is gone fro
 - Status: candidate, merged Dec 9, 2026. Promotion needs a fresh baseline win under a bar set before the run.
 - Trigger: a named proof step stays open because the current measurement cannot decide it. The block can be a blind spot, an uncontrolled error, a wrong regime, a prohibitive cost, or a missing theorem.
 - What it does: it runs a perfect-instrument question first. When a perfect measurement still leaves the step open, the tool names the missing theorem and attacks that statement. When a measurement can decide the step, the tool specifies the smallest instrument that removes the blind spot, with inputs, coverage, error budget, and refusal cases stated before any build.
-- Gate: `tools/forge-the-missing-instrument/scripts/referee.py` checks each cycle record. The gate refuses a final report while eligible work remains. A budget stop or a missing prerequisite must save an exact resume step, and the parent goal stays unresolved.
-- Controls run at merge: the referee test file passed all 5 test groups. The two-stage Wilson replay routed to build, then to attack the theorem, and the finalization gate refused a terminal report on both records.
+- Checker: a script at `tools/forge-the-missing-instrument/scripts/referee.py` reads the record of each work cycle. The script will not accept a final report while work the record shows as doable remains undone. When the budget runs out or a needed input is missing, the record must name the exact step to resume with, and the larger goal stays open.
+- Controls run at merge: the checker's test file passed all 5 test groups. The two-stage Wilson replay sent the work first to building a measurement, then to attacking a theorem, and the checker refused to close either record as finished.
 - Limits: the Wilson replay is one retrospective control. It gives the candidate no baseline win and no promotion. The replay covers one finite open square and one named missing input. It says nothing about the Yang-Mills problem itself.
 
 ## Why the repo changed
