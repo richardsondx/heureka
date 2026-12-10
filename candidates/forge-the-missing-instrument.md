@@ -63,3 +63,4 @@ A scoped instrument, instrument contract, or theorem attack plus a concrete witn
 - mutation type: combine
 - invented on: The instrument chain in the Infinite Cube Wilson Yang–Mills investigation, where improving the discarded-state guard exposed a missing retained-spectrum measurement.
 - first-use result: Replayed the open-square Wilson contrast with a signed enclosure and identified the next missing connected-volume input. This is one retrospective control, not a fresh baseline win or evidence to promote the candidate.
+- note added Dec 9, 2026: the parent moves named above came from the discovery-moves library. That library was deprecated on Dec 7, 2026 and removed from this repo on Dec 9, 2026. It stays reachable in git history at commit 0810442. This candidate stands on its own through the tool folder linked above.

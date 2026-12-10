@@ -2,7 +2,7 @@
 
 **Status: PROMOTED, NARROW TOOL (Dec 8, 2026)**
 
-This is the one part of Heureka that earned a promotion. It is a labeled, narrow tool. It is not a general discovery method, and this promotion does not change the Dec 7, 2026 deprecation of Heureka as a general discovery system.
+This tool earned a promotion on Dec 8, 2026. It is a labeled, narrow tool. The general discovery system it came from was deprecated on Dec 7, 2026 and removed from this repo on Dec 9, 2026. The test record for both the promotion and the removal stays in `eval/`.
 
 ## What it is
 
