@@ -41,6 +41,15 @@ That is the whole system today. The earlier version of Heureka, a general set of
 - Controls run at merge: the checker's test file passed all 5 test groups. The two-stage Wilson replay sent the work first to building a measurement, then to attacking a theorem, and the checker refused to close either record as finished.
 - Limits: the Wilson replay is one retrospective control. It gives the candidate no baseline win and no promotion. The replay covers one finite open square and one named missing input. It says nothing about the Yang-Mills problem itself.
 
+## Proof-move pilots
+
+Two opt-in procedures are available as **unpromoted candidates**, not additional validated tools:
+
+- [Smallest Faithful Counterexample](tools/smallest-faithful-counterexample/SKILL.md): test the inference on a small exact case without changing the law or the required claim.
+- [Structural Requirement Removal](tools/structural-requirement-removal/SKILL.md): work backward from a proof step and replace an assumption only when an exact implication still reaches the target.
+
+The [paired pilot](eval/proof-move-pilot/RESULTS.md) tied a plain baseline, 6/6 in both arms. It shows no accuracy advantage. The procedures are separate from the discontinued general discovery engine.
+
 ## Why the repo changed
 
 Heureka began as a general discovery system: a library of discovery moves taken from historical breakthroughs, coverage maps for mathematics and physics, and a loop that picked a move by trigger signs.
