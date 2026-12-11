@@ -80,11 +80,71 @@ def finalization(r):
         raise ValueError("unsettled goal with eligible work: terminal report refused")
     return {"action":action,"terminal_allowed":False,"next_action":r["next_action"]}
 
+CHANGE_KINDS = {"mechanism", "input", "coverage"}
+REPORT_KINDS = {"changed", "retired", "build", "blocker"}
+
+def _nonempty(obj, keys):
+    return all(isinstance(obj.get(k), str) and obj[k].strip() for k in keys)
+
+def progress(r, history):
+    """Check one progress record against all earlier admitted checkpoints.
+
+    This checks declared deltas, not semantic identity or scientific merit.
+    """
+    p = r.get("progress")
+    if not isinstance(p, dict) or not _nonempty(p, (
+            "id", "run_id", "blocker_id", "decision", "kind")):
+        raise ValueError("missing progress checkpoint fields")
+    p = dict(p, **{k: p[k].strip() for k in ("id","run_id","blocker_id","decision","kind")})
+    if p["id"] in {h["id"] for h in history}:
+        raise ValueError("duplicate checkpoint id")
+    if p["kind"] not in {"research", "control"}:
+        raise ValueError("progress kind must be research or control")
+    counts=p.get("counts")
+    if not isinstance(counts,dict) or set(counts)!={"research_completed","controls_completed"} or any(
+        type(n) is not int or n < 0 for n in counts.values()
+    ):
+        raise ValueError("record separate nonnegative completed research and control counts")
+    if any(counts.values()) and not _nonempty(r, ("execution_receipt",)):
+        raise ValueError("completed counts require an execution receipt")
+    if p["kind"] == "control" and counts["research_completed"]:
+        raise ValueError("controls cannot count as original research")
+    if p["kind"] == "control" and (r.get("close_leaf") or r.get("verified_goal")):
+        raise ValueError("a control checkpoint cannot close a proof step")
+    claims = [h for h in history if h["blocker_id"] == p["blocker_id"] and h["kind"] == "research"]
+    delta = p.get("delta")
+    if p["kind"] == "research" and claims:
+        if not isinstance(delta, dict) or not _nonempty(delta, (
+                "against", "kind", "before", "after", "receipt", "decision_effect")):
+            raise ValueError("same blocker: no decision-changing delta; replan before launching")
+        if delta["against"] != claims[-1]["id"] or delta["kind"] not in CHANGE_KINDS:
+            raise ValueError("compare with the latest research checkpoint; need mechanism, input or coverage")
+        if delta["before"].strip() == delta["after"].strip():
+            raise ValueError("relabeling is not a decision-changing delta")
+        if any((h.get("delta") or {}).get("receipt") == delta["receipt"] for h in claims):
+            raise ValueError("delta receipt already used for this blocker")
+    elif delta is not None:
+        raise ValueError("delta requires an earlier research checkpoint for this blocker")
+    out={"checkpoint":p["id"],"blocker":p["blocker_id"],"kind":p["kind"],"counts":counts}
+    report = p.get("report")
+    if report is not None:
+        if not isinstance(report,dict) or not _nonempty(report,(
+                "kind","finding","action","proof_effect","receipt")) or report["kind"] not in REPORT_KINDS:
+            raise ValueError("incomplete meaningful update")
+        if p["kind"] == "control" and report["kind"] != "blocker":
+            raise ValueError("control-only checkpoints cannot promote a research update")
+        if report["receipt"] not in {(h.get("report") or {}).get("receipt") for h in history}:
+            out["report"]=report
+    history.append(p)
+    return out
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("records",help="JSON Lines records to validate")
     p.add_argument("--finalization",action="store_true",help="enforce continuation/terminal gate")
+    p.add_argument("--progress",action="store_true",help="require cross-run progress checkpoints in the ordered ledger")
     a=p.parse_args()
+    history=[]
     result=0
     with open(a.records) as f:
         for n,line in enumerate(f,1):
@@ -92,7 +152,12 @@ def main():
             try:
                 r=json.loads(line)
                 if not isinstance(r,dict):raise ValueError("record must be an object")
-                print(json.dumps({"line":n,**(finalization(r) if a.finalization else {"action":check(r)})}))
+                outcome=finalization(r) if a.finalization else {"action":check(r)}
+                if a.progress:
+                    if result:
+                        raise ValueError("earlier checkpoint rejected; repair the ledger before continuing")
+                    outcome["progress"]=progress(r,history)
+                print(json.dumps({"line":n,**outcome}))
             except (ValueError,TypeError,AttributeError,KeyError) as e:
                 print(json.dumps({"line":n,"rejected":str(e)}))
                 result=1

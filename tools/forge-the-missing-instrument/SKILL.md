@@ -22,6 +22,17 @@ The caller owns the execution loop: record the attempt, run `python scripts/refe
 
 Use [the deterministic referee](scripts/referee.py) for closure and repeat checks. It validates record consistency, not mathematical truth or authenticity of evidence. Only an independently verified same-scope implication can close a target. The runtime does not replace Heureka's separate proof verification stage.
 
+## Progress Referee: cross-run checkpoint
+Before a new research batch, check the project’s **same ordered JSONL ledger**, appending across runs rather than resetting its history. Use `python scripts/referee.py --finalization --progress RECORDS.jsonl`. Historical ledgers without the new fields can still use `--finalization` alone; start one progress ledger with an honest baseline for each known live blocker.
+
+Each row keeps the ordinary referee fields and adds a `progress` object:
+- `id` (unique checkpoint), `run_id`, `blocker_id` (stable ID for the actual missing fact, reused even when the leaf, method name, or run changes), `decision`, and `kind` (`research` or `control`).
+- `counts: {"research_completed": 0, "controls_completed": 0}` are increments for work actually completed at this checkpoint; use zero for a preflight. A nonzero count requires an execution receipt. Do not count fixture sweeps, arithmetic checks, or repetitions as distinct original probes.
+- A subsequent research checkpoint on the same blocker needs a `delta`: `against` (latest research checkpoint ID), `kind` (`mechanism`, `input`, or `coverage`), `before`, `after`, a fresh `receipt`, and `decision_effect` (what result would change the decision). A changed title, larger control budget, new tolerance alone, or a hypothetical input not obtained does not qualify. Inspect the evidence and stop or replan before scaling a blocked batch. If a prior authorized checkpoint is now being reconciled, update its counts and receipt in place, keeping its design and identity fixed; its execution is not a new research checkpoint.
+- Add an optional `report` only when a human should see a meaningful change: `kind` (`changed`, `retired`, `build`, or `blocker`), `finding`, `action`, `proof_effect`, and `receipt`. A repeated report receipt is suppressed. Communicate the assumption that broke, what it changes in the plan, and what remains open. Routine control receipts need not become updates.
+
+This check compares caller-maintained IDs and declared evidence; it cannot recognize disguised restatements, establish a result, or replace proof verification. A rejected checkpoint requests replanning, not a parent-goal verdict. Keep both the continuation and closure gates.
+
 ## Yang–Mills calibration
 
 The proof-facing working target is one positive contraction margin at fixed **physical** time across a dense vacuum-free family in the same admissible continuum theory. The discarded-direction guard and the retained-spectrum check cover different mathematical obligations. A hidden eigenmode can pass every finite-span plot, or appear only after eliminating cross terms. Opening a block and changing the law, holding the number of time steps fixed under refinement, or matching smooth-field Taylor jets alone does not give the desired inference. A low-energy witness for one construction does not rule out alternatives. See the [official statement](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf).

@@ -1,6 +1,11 @@
 from copy import deepcopy
 import unittest
-from referee import check, finalization
+from pathlib import Path
+import json
+import subprocess
+import sys
+import tempfile
+from referee import check, finalization, progress
 
 SCOPE=dict(law="Wilson SU(2)",quantifier="one matched matrix",regime="finite",limit_order="none")
 def record(**changes):
@@ -67,5 +72,62 @@ class TestReferee(unittest.TestCase):
             finalization(dict(verification,verified_goal=proof))
         proof["target_id"]="clay"
         self.assertEqual("finish_verified_goal",finalization(dict(verification,verified_goal=proof))["action"])
+
+def checkpoint(id="c1", run="run-a", kind="research", **kwargs):
+    return record(next_action="test the predeclared estimate", progress=dict(
+        id=id,run_id=run,kind=kind,blocker_id="wilson:released-collar:maximal-correlation",
+        decision="Which bound survives a physically fixed collar?",
+        counts=dict(research_completed=0,controls_completed=0),**kwargs))
+
+class TestProgress(unittest.TestCase):
+    def test_cross_run_relabel(self):
+        a=checkpoint(); h=[]
+        progress(a,h)
+        b=checkpoint("c2","run-b")
+        b["fingerprint"]="renamed mechanism"; b["leaf"]="A new-looking leaf"
+        with self.assertRaisesRegex(ValueError,"same blocker"):progress(b,h)
+
+    def test_new_input_and_replayed_delta(self):
+        h=[];progress(checkpoint(),h)
+        delta=dict(against="c1",kind="input",before="two-dimensional control",
+                  after="matched four-dimensional certified collar table",receipt="artifact:matched-table",
+                  decision_effect="apply the uniform margin threshold to the matched law")
+        b=checkpoint("c2","run-b",delta=delta)
+        self.assertEqual("c2",progress(b,h)["checkpoint"])
+        with self.assertRaisesRegex(ValueError,"already used"):
+            progress(checkpoint("c3","run-c",delta=dict(delta,against="c2")),h)
+
+    def test_control_only_scale_up(self):
+        h=[];progress(checkpoint(),h)
+        a=checkpoint("c2","run-b")
+        a["progress"]["counts"]["controls_completed"]=1000
+        a["execution_receipt"]="exact arithmetic log"
+        with self.assertRaisesRegex(ValueError,"same blocker"):progress(a,h)
+        a["progress"]["kind"]="control"
+        self.assertEqual(dict(research_completed=0,controls_completed=1000),progress(a,h)["counts"])
+        b=checkpoint("c3","run-c",kind="control")
+        b["execution_receipt"]="arithmetic log with new label"
+        b["progress"]["counts"]["research_completed"]=1
+        with self.assertRaisesRegex(ValueError,"cannot count"):progress(b,h)
+
+    def test_cli_preserves_referee_and_optional_meaningful_updates(self):
+        report=dict(kind="blocker",finding="simulated tape lacks physical scope",
+                    action="obtain matched input",proof_effect="target open",receipt="scope-mismatch")
+        a=checkpoint(report=report); b=checkpoint("c2","run-b",kind="control",report=report)
+        c=checkpoint("c3","run-c")
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/"history.jsonl"
+            path.write_text("".join(json.dumps(r)+"\n" for r in (a,b,c)))
+            tool=Path(__file__).parent/"referee.py"
+            new=subprocess.run([sys.executable,str(tool),"--finalization","--progress",str(path)],
+                               check=False,capture_output=True,text=True)
+            old=subprocess.run([sys.executable,str(tool),"--finalization",str(path)],
+                               check=False,capture_output=True,text=True)
+        rows=[json.loads(line) for line in new.stdout.splitlines()]
+        self.assertEqual(1,new.returncode);self.assertEqual(0,old.returncode)
+        self.assertIs(rows[0]["terminal_allowed"],False)
+        self.assertEqual(report,rows[0]["progress"]["report"])
+        self.assertNotIn("report",rows[1]["progress"])
+        self.assertIn("same blocker",rows[2]["rejected"])
 
 if __name__=="__main__": unittest.main()
